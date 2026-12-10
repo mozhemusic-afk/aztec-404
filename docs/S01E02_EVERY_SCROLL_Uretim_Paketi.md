@@ -25,22 +25,11 @@ v2 duygusal bir hikâyeydi: Sun God'un ilk gün batımı. v3 tamamen farklı bir
 - **B01'e bağlanıyor.** B01'de evren yetersiz bir bütçeyle yeniden başlatılıyor ve güneş sahanda yumurtaya dönüşüyor. Sezon planına göre Teko'nun kazaları evrene kalıcı "hata kayıtları" bırakıyor. Camdaki çatlak bunlardan biri: ucuz yeniden başlatma dördüncü duvarı da çatlatmış. Yumurta güneş, sezon kuralı gereği her dış mekân sahnesinde görünüyor.
 - **Sezona bir iplik atıyor.** Teko izleyicinin akışına düşüyor, izleyicinin başparmağı kile dönüyor. Bu, sezon boyunca kullanılabilecek bir oyuna dönüşüyor (bkz. Q · Bölümler arası etkileşim planı).
 
-> **Sezon planı kararı:** DEATH NOT FOUND 3. bölüme kaydı. Yeni sıralamanın başı:
+> **Sezon planı kararları:** DEATH NOT FOUND 3. bölüme kaydı ve videosu henüz üretilmedi. Sezon 11 bölüm. Önerilen tam sıralama ve açık sorular için: `docs/Sezon1_Siralama.md`.
 >
-> | Bölüm | Başlık | Durum |
-> |---|---|---|
-> | S01E01 | THE SUN DIDN'T RISE | Kanon |
-> | S01E02 | **EVERY SCROLL** | Bu paket |
-> | S01E03 | DEATH NOT FOUND | Kanon, 2. bölümden kaydı; ölüm aboneliği ipliği B07 için korunuyor |
-> | S01E04 ve sonrası | Açık | Aşağıdaki sorulara bağlı |
+> **DEATH NOT FOUND'a eklenmesi gerekenler (Q bölümündeki iplikler):** Teko'nun alt kenardan, camdaki delikten geri tırmandığı bir soğuk açılış; knock knock esprisinin devamı; kadrajın bir köşesinde 1–2 saniyelik gizli bir Teko silüeti. Camdaki delik kalıcı olduğu için DEATH NOT FOUND'da da görünmeli.
 >
-> **Bu kararla açılan sorular:**
-> 1. **SMOKING MIRROR nereye gidiyor?** TEZCA sezon planında B03'te tanıtılıyor ve B10'da SOL-6'nın yatırımcısı olarak dönüyor. En erken 4. bölüm olabilir; ama EVERY SCROLL'la aynı temayı işlediği için 2. bölümden en az iki bölüm uzakta, yani 5. bölüm ya da sonrası daha iyi olur.
-> 2. **GODGPT'nin numarası.** EP03 GODGPT paketi 3. bölüm olarak yazılmıştı; 3. bölüm artık DEATH NOT FOUND. GODGPT'nin yeri de belirlenmeli (önceki önerim: B06 THE ORACLE IS DOWN'ın yerine).
-> 3. **Sezon kaç bölüm?** EVERY SCROLL eklendiği için sezon 11 bölüme çıkıyor. 10'da kalacaksa bir bölüm çıkmalı ya da 2. sezona taşınmalı.
-> 4. **DEATH NOT FOUND'ın videosu hazır mı?** Hazırsa, Q bölümündeki iplikler (Teko'nun dönüşü, knock knock'un devamı) 3. bölüme eklenemez ve 4. bölüme kayar.
-> 5. **4. duvar bütçesi.** Sezon planında dördüncü duvarı yalnızca B03 (TEZCA) ve B10 (Xolo) yıkıyor. 2. bölümün tamamı dördüncü duvarı yıktığı için bu iki punchline'ın etkisi azalır. Ya bu kural güncellenmeli ya da TEZCA'nın punchline'ı değişmeli.
-> 6. **Thumbnail numarası.** Mevcut thumbnail'da "S02 EP01" yazıyor; "EP 02" olarak değişmeli.
+> **Hâlâ açık:** Mevcut thumbnail'da "S02 EP01" yazıyor; "EP 02" olarak değişmeli. Dördüncü duvar bütçesi `Sezon1_Siralama.md` dosyasında.
 
 ---
 
@@ -558,9 +547,9 @@ v3'ün etkileşimi yalnızca bu bölümde kalmıyor; Sezon 1'in sonraki bölüml
 
 | İplik | Bu bölümde | Sonraki bölümlerde |
 |---|---|---|
-| **Knock knock** | Teko şakayı başlatıyor, cevap alamıyor; sabitlenmiş yorum izleyicileri "Who's there?" yazmaya çağırıyor | S01E03'ün (DEATH NOT FOUND) soğuk açılışında Teko yorumları "duymuş" gibi şakanın devamını getiriyor. Esprinin sonu önceden yazılmalı (henüz yazılmadı). DEATH NOT FOUND'ın videosu hazırsa 4. bölüme kayar. |
+| **Knock knock** | Teko şakayı başlatıyor, cevap alamıyor; sabitlenmiş yorum izleyicileri "Who's there?" yazmaya çağırıyor | S01E03'ün (DEATH NOT FOUND) soğuk açılışında Teko yorumları "duymuş" gibi şakanın devamını getiriyor. Esprinin sonu önceden yazılmalı (henüz yazılmadı). |
 | **Teko'yu bul** | Teko izleyicinin akışına düşüyor | S01E03, S01E04 ve S01E05'te kadrajın bir köşesine 1–2 saniyelik, küçük bir Teko silüeti gizleniyor. İzleyiciler yorumlarda zaman kodu paylaşıyor. Topluluk sekmesinde "Did you find him?" gönderisi. |
-| **Teko'nun dönüşü** | Döngüde Teko camın arkasında, sanki geri dönmüş gibi | S01E03 (DEATH NOT FOUND), Teko'nun alt kenardan, delikten geri tırmanmasıyla açılıyor; video hazırsa 4. bölüm. Kanon: Teko geri döndü ama camdaki delik kaldı. |
+| **Teko'nun dönüşü** | Döngüde Teko camın arkasında, sanki geri dönmüş gibi | S01E03 (DEATH NOT FOUND), Teko'nun alt kenardan, delikten geri tırmanmasıyla açılıyor. Kanon: Teko geri döndü ama camdaki delik kaldı. |
 | **Kil başparmak** | İzleyicinin başparmağı kile dönüyor: "Now it's in the show." | İleride izleyici, dizinin "görünmez karakteri" olarak kullanılabilir. Sezon boyunca en fazla bir kez daha. |
 
 ---
@@ -613,5 +602,5 @@ Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcraf
 | Başparmağın kile dönüşmesi | Test edilmeli | Model başaramazsa CapCut maskesiyle (O.5) |
 | Döngü | Test edilmeli | KF01 ile son karenin geçişi telefonda izlenmeli |
 | Prompt'lar yazısız mı? | Evet | Hepsinde açık "no text" negatif listesi var |
-| Sezon planıyla uyum | Kısmen | DEATH NOT FOUND 3. bölüme kaydı; SMOKING MIRROR, GODGPT, bölüm sayısı ve 4. duvar bütçesi açık (0 bölümü) |
+| Sezon planıyla uyum | Kısmen | DEATH NOT FOUND 3. bölüm, sezon 11 bölüm; tam sıralama ve 4. duvar bütçesi onay bekliyor (Sezon1_Siralama.md) |
 | Buzzy uyumu | Test edilmeli | Klip süresi ve referans görsel desteği (J bölümü) |
