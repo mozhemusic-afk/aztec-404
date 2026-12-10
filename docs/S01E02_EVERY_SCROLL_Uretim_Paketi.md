@@ -1,8 +1,9 @@
-# AZTEC 404 — S02 EP01 EVERY SCROLL · Üretim Paketi (v3: camı kıran bölüm)
+# AZTEC 404 — S01 EP02 EVERY SCROLL · Üretim Paketi (v3: camı kıran bölüm)
 
-**Kaynaklar:** Konsept Havuzu (EVERY SCROLL), Sezon 1 Planı (B10 finali dahil), karakter sayfaları (Sun God, Xolo, Teko), S02 EP01 thumbnail'ı, EP03 Sanat Yönetimi Paketi (Style Lock ve karakter kilitleri).
+**Kaynaklar:** Konsept Havuzu (EVERY SCROLL), Sezon 1 Planı (B01 kanonu ve sezon iplikleri), karakter sayfaları (Sun God, Xolo, Teko), mevcut EVERY SCROLL thumbnail'ı, EP03 Sanat Yönetimi Paketi (Style Lock ve karakter kilitleri).
 **Format:** 9:16 dikey, 1080×1920, 24 fps, 90 saniye (15 sahne × 6 saniye).
-**Konum:** Sezon 2'nin açılış bölümü.
+**Konum:** Sezon 1, Bölüm 2.
+**Üretim aracı:** Buzzy (video). Ayrıntılar J bölümünde.
 
 ---
 
@@ -19,22 +20,26 @@ v2 duygusal bir hikâyeydi: Sun God'un ilk gün batımı. v3 tamamen farklı bir
 | Son | Güneş batıp yeniden doğuyor | "Teko'yu bul" oyunu sezona yayılıyor |
 | Korunanlar | — | Dikey dünya yasası, başparmak, cam, döngü |
 
-**Sezon açılışı olarak düşünülenler:**
-- **Üçlü ilk 30 saniyede yeniden tanıtılıyor.** Yeni izleyici hiçbir şey bilmeden girse bile Teko'nun kaosu, Xolo'nun her şeyi bilip umursamaması ve Sun God'un tembelliği birer sahnede okunuyor (Sezon 1 planındaki "Teko kaos yaratır, Xolo anlar, tanrılar yönetir" üçgeni).
-- **Sezon 1 finaline bağlanıyor.** B10'da SOL-6 glitch'lerle parçalanıp çöküyor ve Xolo kameraya "Season renewed. Budget not." diyor. v3'te bu çöküşün bir izi kalıyor: dördüncü duvar artık çatlak. Sezon 2, camın kırıldığı sezon.
-- **Sezon 2'ye bir iplik atıyor.** Teko izleyicinin akışına düşüyor, izleyicinin başparmağı kile dönüyor. Yani izleyici artık "dizinin içinde". Bu, sezon boyunca kullanılabilecek bir oyuna dönüşüyor (bkz. Q · Bölümler arası etkileşim planı).
+**Sezon 1'in 2. bölümü olarak düşünülenler:**
+- **Üçlü ilk 30 saniyede tanıtılıyor.** Dizi henüz çok yeni; izleyicilerin çoğu karakterleri ilk kez görüyor olabilir. Teko'nun kaosu, Xolo'nun her şeyi bilip umursamaması ve Sun God'un tembelliği birer sahnede okunuyor (Sezon 1 planındaki "Teko kaos yaratır, Xolo anlar, tanrılar yönetir" üçgeni).
+- **B01'e bağlanıyor.** B01'de evren yetersiz bir bütçeyle yeniden başlatılıyor ve güneş sahanda yumurtaya dönüşüyor. Sezon planına göre Teko'nun kazaları evrene kalıcı "hata kayıtları" bırakıyor. Camdaki çatlak bunlardan biri: ucuz yeniden başlatma dördüncü duvarı da çatlatmış. Yumurta güneş, sezon kuralı gereği her dış mekân sahnesinde görünüyor.
+- **Sezona bir iplik atıyor.** Teko izleyicinin akışına düşüyor, izleyicinin başparmağı kile dönüyor. Bu, sezon boyunca kullanılabilecek bir oyuna dönüşüyor (bkz. Q · Bölümler arası etkileşim planı).
 
-> **Varsayım:** "Dizinin ilk sezon 2. bölümü" notunu, thumbnail'daki "S02 EP01" ve önceki belgelerle uyumlu olarak **Sezon 2'nin ilk bölümü** diye okudum. Eğer kastedilen **Sezon 1'in 2. bölümü** ise bu, sezon planında kanon olan B02 DEATH NOT FOUND'ın yerine geçer. O durumda Sezon 1 finaline yapılan göndermeler (çatlak cam, "new season", bütçe esprisi) çıkarılmalı ve bölüm sezonun ikinci bölümü olarak yeniden kurgulanmalı.
+> **Sezon planıyla çatışmalar (karar senin):**
+> 1. **B02 kanon.** Sezon planı "B01 ve B02 kanon, olduğu gibi duruyor" diyor. EVERY SCROLL 2. bölüm olursa DEATH NOT FOUND'ın yeri değişmeli. Ölüm aboneliği ipliği B07 NINE LEVELS OF HOLD'un temeli; DEATH NOT FOUND çıkarılırsa B07 dayanaksız kalır. Önerim: DEATH NOT FOUND 3. bölüme kayar, SMOKING MIRROR daha ileri gider. DEATH NOT FOUND zaten yayınlandıysa EVERY SCROLL için başka bir numara gerekir.
+> 2. **SMOKING MIRROR'a yakınlık.** Konsept Havuzu EVERY SCROLL'u, B03 SMOKING MIRROR'la aynı temayı (sosyal medya, dikkat) işlediği için 2. sezona ayırmıştı. 2. ve 3. bölüm art arda bu temayı işlerse tekrar hissi doğar. 1. maddedeki öneri bunu da çözüyor.
+> 3. **4. duvar bütçesi.** Sezon planında dördüncü duvarı yalnızca B03 (TEZCA) ve B10 (Xolo) yıkıyor. 2. bölümün tamamı dördüncü duvarı yıktığı için bu iki punchline'ın etkisi azalır. Ya bu kural güncellenmeli ya da B03'ün punchline'ı değişmeli.
+> 4. **Thumbnail numarası.** Mevcut thumbnail'da "S02 EP01" yazıyor; "EP 02" olarak değişmeli.
 
 ---
 
 ## A–D · Bölüm özeti
 
-**A. Bölüm:** AZTEC 404, Sezon 2, Bölüm 01: **EVERY SCROLL**
+**A. Bölüm:** AZTEC 404, Sezon 1, Bölüm 02: **EVERY SCROLL**
 
 **B. Hook (EN):** *Don't scroll. He can see you.*
 
-**C. Türkçe özet:** Teko'nun yüzü ekranın camına içeriden yapışmış. Nefesi camı buğuluyor, kolunun yeniyle bir delik açıyor ve izleyiciyi görüyor: "Don't scroll. I can see you." Xolo yeni sezonun eski kuralını hatırlatır: izleyiciler her zaman kaydırır, ilginç bir şey söylemek lazım. Teko denemeye başlar. Camı içeriden tıklatıp "Knock knock" der ve cevap bekler. İzleyiciden ekrana bir kez dokunmasını ister ve dünya bir anlığına donar. Sun God'un kakaosu havada kalır. Camın içine kömürle bir halka çizip izleyiciden başparmağını oraya koymasını ister; başparmak gelir, Teko kendi kil avucunu camın öbür yüzünden ona dayar. Xolo izleyiciye telefonu eğmesini söyler ve bütün dünya kadrajın köşesine yığılır. Sonra Teko izleyiciyi görmek ister. Xolo güneşi söndürür, ekran tamamen kararır ve izleyici, kararan telefon camında kendi yüzünü görür. Karanlıkta Teko'nun sesi: "Oh. You look tired." Işık geri geldiğinde Teko artık dışarı çıkmak istiyor. Avuçlarının altından cam çatlar, başparmak kaydırmaya başlar ve cam ortadan kırılır. Teko kil kolunu delikten izleyiciye uzatır. Başparmak ona dokunduğu anda kile dönüşmeye başlar. Kaydırma tamamlanır ve Teko, başparmağa tutunmuş hâlde camdan dışarı, ekranın altına, izleyicinin akışına düşer. Meydanda yalnızca Xolo, Sun God ve camdaki delik kalır. Xolo kameraya döner: "If you find him... don't swipe." Video başa sardığında Teko yine camın arkasında.
+**C. Türkçe özet:** Teko'nun yüzü ekranın camına içeriden yapışmış. Nefesi camı buğuluyor, kolunun yeniyle bir delik açıyor ve izleyiciyi görüyor: "Don't scroll. I can see you." Xolo kuralı hatırlatır: izleyiciler her zaman kaydırır, ilginç bir şey söylemek lazım. Teko denemeye başlar. Camı içeriden tıklatıp "Knock knock" der ve cevap bekler. İzleyiciden ekrana bir kez dokunmasını ister ve dünya bir anlığına donar. Sun God'un kakaosu havada kalır. Camın içine kömürle bir halka çizip izleyiciden başparmağını oraya koymasını ister; başparmak gelir, Teko kendi kil avucunu camın öbür yüzünden ona dayar. Xolo izleyiciye telefonu eğmesini söyler ve bütün dünya kadrajın köşesine yığılır. Sonra Teko izleyiciyi görmek ister. Xolo güneşi söndürür, ekran tamamen kararır ve izleyici, kararan telefon camında kendi yüzünü görür. Karanlıkta Teko'nun sesi: "Oh. You look tired." Işık geri geldiğinde Teko artık dışarı çıkmak istiyor. Avuçlarının altından cam çatlar, başparmak kaydırmaya başlar ve cam ortadan kırılır. Teko kil kolunu delikten izleyiciye uzatır. Başparmak ona dokunduğu anda kile dönüşmeye başlar. Kaydırma tamamlanır ve Teko, başparmağa tutunmuş hâlde camdan dışarı, ekranın altına, izleyicinin akışına düşer. Meydanda yalnızca Xolo, Sun God ve camdaki delik kalır. Xolo kameraya döner: "If you find him... don't swipe." Video başa sardığında Teko yine camın arkasında.
 
 **D. Tema:** Ekranın iki yüzü. İzleyici camın bir yüzünden bakıyor, karakterler öbür yüzünden. Bölüm bu camı önce görünür kılıyor, sonra ayna yapıyor, sonra kırıyor. Hiciv hedefi dikkat ekonomisi; ama v3'te vaaz yok. Bölüm izleyiciyi suçlamıyor, onu oyuna davet ediyor.
 
@@ -83,6 +88,7 @@ Short önceden kaydedilmiş bir video; izleyicinin ne yaptığını bilemez. Bu 
 ```
 VERTICAL WORLD: a 9:16 world that only extends up and down; the side edges of the frame are invisible glass walls.
 THE GLASS: an invisible glass plane at the front of the frame, the viewer's phone screen seen from inside; visible only where touched: breath fog, smudges, tap ripples, charcoal marks, cracks.
+THE SUN: the series' clay fried-egg sun, visible in the sky in every exterior shot (season continuity rule).
 THE THUMB: a giant photorealistic human thumb entering from the bottom edge, pressing against the glass from the viewer's side, real skin texture, fingerprint ridges, short clean nail, lit by a cold blue-white phone-screen glow; the only non-clay object in the image.
 ```
 
@@ -93,7 +99,7 @@ THE THUMB: a giant photorealistic human thumb entering from the bottom edge, pre
 15 sahne × 6 saniye. Hiçbir replik 8 kelimeyi geçmiyor. Her sahnede en fazla 3 karakter var; başparmak ve figüranlar sayılmıyor.
 
 ```
-AZTEC 404 — S02 EPISODE 01: EVERY SCROLL
+AZTEC 404 — S01 EPISODE 02: EVERY SCROLL
 
 PART 1 — THE GLASS — 00:00-00:30
 
@@ -109,7 +115,7 @@ XOLO rises into frame from below and floats beside him. The world
 jolts upward and snaps back. Teko peels off the glass and drops
 out of frame.
             XOLO
-      New season. They still scroll. Be interesting.
+      They always scroll. Say something interesting.
 
 3. SAME
 Teko climbs back up and knocks on the glass from inside. Three
@@ -234,7 +240,7 @@ the bottom edge of the frame.
 | # | Zaman | Plan ve kamera (dikey) | Aksiyon | Diyalog | Ses |
 |---|---|---|---|---|---|
 | 1 | 00:00–00:06 | ECU, sabit; Teko'nun yüzü camda | Buğu, gözetleme deliği, Teko izleyiciyi görür | TEKO: "Don't scroll. I can see you." | Camda nefes, kumaşın cama sürtünmesi |
-| 2 | 00:06–00:12 | Orta plan, sabit; Xolo alttan girer | Dünya yukarı sıçrar, Teko kadrajdan düşer | XOLO: "New season. They still scroll. Be interesting." | Lastik gerilmesi, Teko'nun düşüş "pof"u |
+| 2 | 00:06–00:12 | Orta plan, sabit; Xolo alttan girer | Dünya yukarı sıçrar, Teko kadrajdan düşer | XOLO: "They always scroll. Say something interesting." | Lastik gerilmesi, Teko'nun düşüş "pof"u |
 | 3 | 00:12–00:18 | Teko'ya yakın plan | Camı içeriden tıklatır, titreşim halkaları | TEKO: "Knock knock." / "They're supposed to say 'who's there.'" | Gerçek bir telefon ekranına vurulan tırnak sesi |
 | 4 | 00:18–00:24 | Orta plan; son saniye tam donma | Teko parmağını kaldırır, her şey 1 saniye donar | TEKO: "Tap the screen. Once." | Donma anında bütün sesler kesilir |
 | 5 | 00:24–00:30 | Geniş-orta; Sun God kadraja girer | Kakao gecikmeyle dökülür | TEKO: "You FROZE us!" / SUN GOD: "Spilled my cacao. Rude." | Şapırtı |
@@ -270,11 +276,18 @@ STYLE LOCK, NEGATIVE ve karakter kilitleri (SUN GOD, TEKO, XOLO) EP03 Sanat Yön
 
 ## J · Video prompt'ları (3 × 30 saniye)
 
+**Buzzy ile üretim:** Bölüm Buzzy ile üretilecek. Buzzy'nin klip başına azami süresini ve referans görsel desteğini doğrulayamadım; kaynaklarda net bir değer yok. Bu yüzden prompt'lar iki şekilde kullanılabilecek biçimde yazıldı:
+- **6 saniyelik klipler (en güvenli yol):** Her parçanın STYLE ve CHARACTERS satırlarını al, altına yalnızca ilgili `[0-6s]` satırını ekle ve bir önceki klibin son karesini referans görsel olarak ver. Bu yöntem, klip süresi kısa olan araçların hepsinde çalışır.
+- **Daha uzun klipler:** Buzzy tek seferde 12 ya da 15 saniye üretebiliyorsa iki 6 saniyelik satırı tek klipte birleştir. 30 saniyelik tek klip, karakter tutarlılığı açısından en riskli yol.
+- **Karakter tutarlılığı:** Buzzy referans görsel kabul ediyorsa her klipte Teko, Xolo ve Sun God'un karakter sayfalarını ver. Kabul etmiyorsa önce keyframe'leri (L bölümü) bir görsel araçla üret, sonra image-to-video ile hareketlendir.
+
+Buzzy'nin bu iki özelliğini (azami klip süresi, referans görsel) bana bildirirsen prompt'ları ona göre kesinleştiririm.
+
 EP03'teki kullanım kuralları geçerli: 2. ve 3. parçada bir önceki parçanın son karesi referans olarak verilir. Diyaloglar prompt'larda yok; sesler ayrı kaydedilip CapCut'ta senkronlanır. **Sahne 4'teki donma, Sahne 7'deki eğilme ve Sahne 9'daki siyah CapCut'ta yapılır;** video modelinden yalnızca hareket istenir.
 
 ### PART 1 · THE GLASS · 00:00–00:30
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; camera moves only vertically. THE GLASS is visible only where touched.
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; THE SUN visible in the sky; camera moves only vertically. THE GLASS is visible only where touched.
 CHARACTERS: [SUN GOD], [TEKO], [XOLO].
 OPENING FRAME: Extreme close-up of Teko's face pressed against the glass from inside, nose squashed flat, round patches of breath fog on the glass, sunny Aztec pyramid top behind him.
 [0-6s] Teko wipes a peephole in the fog with his sleeve, then freezes, bulging bloodshot eyes staring straight into the lens.
@@ -287,7 +300,7 @@ CLOSING FRAME: Sun God glaring at the camera, cacao on his feet, Teko pointing a
 
 ### PART 2 · THE GAME · 00:30–01:00
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; camera moves only vertically. THE GLASS and THE THUMB as defined.
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; THE SUN visible in the sky; camera moves only vertically. THE GLASS and THE THUMB as defined.
 CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB.
 OPENING FRAME: Last frame of Part 1 as reference.
 [0-6s] Teko draws a big circle on the inside of the glass with a stick of charcoal, in the center of the frame; a giant photorealistic thumb rises from the bottom edge and presses into the circle from outside; Teko presses his small clay palm against it from inside, the glass between them.
@@ -300,7 +313,7 @@ CLOSING FRAME: Teko's palms on the cracking glass, the world smeared upward.
 
 ### PART 3 · THE BREAK · 01:00–01:30
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules. THE GLASS and THE THUMB as defined. EXCEPTION: in [6-12s] the thumb turns from real skin into sculpted clay.
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; THE SUN visible in the sky. THE GLASS and THE THUMB as defined. EXCEPTION: in [6-12s] the thumb turns from real skin into sculpted clay.
 CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB.
 OPENING FRAME: Same composition as the last frame of Part 2.
 [0-6s] The glass shatters in the center, leaving a jagged hole; cold blue-white light pours in through it; warm clay dust drifts out toward the camera; Teko pushes his clay arm through the hole straight at the lens, hand huge in forced perspective.
@@ -336,7 +349,7 @@ Professional animation storyboard sheet, wide landscape page with five tall vert
 
 ## L · Keyframe prompt'ları
 
-**Kullanım:** `[STYLE LOCK]` + ilgili karakter kilitleri + VERTICAL WORLD / THE GLASS / THE THUMB tanımları + aşağıdaki satır + `[NEGATIVE]`. Sahne 9 tam siyah olduğu için keyframe'i yok; KF09 siyahtan hemen önceki an.
+**Kullanım:** `[STYLE LOCK]` + ilgili karakter kilitleri + VERTICAL WORLD / THE SUN / THE GLASS / THE THUMB tanımları + aşağıdaki satır + `[NEGATIVE]`. Sahne 9 tam siyah olduğu için keyframe'i yok; KF09 siyahtan hemen önceki an.
 
 **KF01 · Açılış ve döngü noktası · Camın içinden bakan yüz**
 ```
@@ -422,7 +435,7 @@ Ses tipleri EP03'le aynı: TEKO hızlı, gergin ve enerjik; XOLO derin, yavaş, 
 | Zaman | Karakter | Replik | Yorum |
 |---|---|---|---|
 | 00:03 | TEKO | "Don't scroll. I can see you." | Yüzü cama yapışık; boğuk, heyecanlı |
-| 00:08 | XOLO | "New season. They still scroll. Be interesting." | Düz; üç ayrı cümle |
+| 00:08 | XOLO | "They always scroll. Say something interesting." | Düz; iki ayrı cümle |
 | 00:13 | TEKO | "Knock knock." | Neşeli |
 | 00:16 | TEKO (fısıltı) | "They're supposed to say 'who's there.'" | Kırgın, Xolo'ya |
 | 00:20 | TEKO | "Tap the screen. Once." | Ciddi, tek parmak havada |
@@ -492,13 +505,13 @@ Proje 1080×1920, 24 fps olarak açılır ve toplam süre tam 01:30:00.
 
 **Başlık**
 - **A (önerilen, 41 karakter):** He Can See You. Don't Scroll. | AZTEC 404
-- **B (42 karakter):** He Fell Out of Your Phone | AZTEC 404 S2E1
+- **B (42 karakter):** He Fell Out of Your Phone | AZTEC 404 Ep.2
 
 **Açıklama**
 ```
 Don't scroll. He can see you.
 
-Season 2 opens with a crack in the screen. Teko has found the glass between his world and yours, and he has questions. Knock knock. Tap the screen. Tilt your phone. Let him see you.
+Episode two. There's a crack in the screen. Teko has found the glass between his world and yours, and he has questions. Knock knock. Tap the screen. Tilt your phone. Let him see you.
 
 Then the glass breaks.
 
@@ -518,25 +531,25 @@ Teko is still waiting. Knock knock. 👇
 
 **Hashtag'ler**
 ```
-#AZTEC404 #MozheStudio #Shorts #AnimatedShort #AdultAnimation #DarkComedy #AbsurdHumor #SurrealAnimation #ClayAnimation #StopMotionStyle #3DAnimation #FourthWall #BreakingTheFourthWall #Interactive #TapTheScreen #Doomscrolling #TechSatire #AztecMythology #Mythology #Mesoamerica #Axolotl #AncientGods #FunnyAnimation #IndieAnimation #ShortFilm #AnimatedSeries #Season2 #SeasonPremiere #Meta #FindTeko
+#AZTEC404 #MozheStudio #Shorts #AnimatedShort #AdultAnimation #DarkComedy #AbsurdHumor #SurrealAnimation #ClayAnimation #StopMotionStyle #3DAnimation #FourthWall #BreakingTheFourthWall #Interactive #TapTheScreen #Doomscrolling #TechSatire #AztecMythology #Mythology #Mesoamerica #Axolotl #AncientGods #FunnyAnimation #IndieAnimation #ShortFilm #AnimatedSeries #EggSun #Episode2 #Meta #FindTeko
 ```
 
 **YouTube Studio etiketleri:**
 ```
-aztec 404, mozhe studio, every scroll, he can see you, breaking the fourth wall, interactive short, tap the screen, fourth wall animation, doomscrolling satire, shorts about shorts, vertical animation, aztec mythology animation, clay animation style, 3d animated short, dark comedy animation, adult animation short, aztec gods, axolotl, season 2 premiere, find teko
+aztec 404, mozhe studio, every scroll, he can see you, breaking the fourth wall, interactive short, tap the screen, fourth wall animation, doomscrolling satire, shorts about shorts, vertical animation, aztec mythology animation, clay animation style, 3d animated short, dark comedy animation, adult animation short, aztec gods, axolotl, new animated series, find teko
 ```
 
 ---
 
 ## Q · Bölümler arası etkileşim planı
 
-v3'ün etkileşimi yalnızca bu bölümde kalmıyor; Sezon 2'nin ilk bölümlerine yayılıyor. Hepsi ucuz ve üretimi zorlamayan küçük eklemeler.
+v3'ün etkileşimi yalnızca bu bölümde kalmıyor; Sezon 1'in sonraki bölümlerine yayılıyor. Hepsi ucuz ve üretimi zorlamayan küçük eklemeler.
 
 | İplik | Bu bölümde | Sonraki bölümlerde |
 |---|---|---|
-| **Knock knock** | Teko şakayı başlatıyor, cevap alamıyor; sabitlenmiş yorum izleyicileri "Who's there?" yazmaya çağırıyor | S2E02'nin soğuk açılışında Teko yorumları "duymuş" gibi şakanın devamını getiriyor. Esprinin sonu önceden yazılmalı (henüz yazılmadı). |
-| **Teko'yu bul** | Teko izleyicinin akışına düşüyor | S2E02, S2E03 ve S2E04'te kadrajın bir köşesine 1–2 saniyelik, küçük bir Teko silüeti gizleniyor. İzleyiciler yorumlarda zaman kodu paylaşıyor. Topluluk sekmesinde "Did you find him?" gönderisi. |
-| **Teko'nun dönüşü** | Döngüde Teko camın arkasında, sanki geri dönmüş gibi | S2E02 Teko'nun alt kenardan, delikten geri tırmanmasıyla açılıyor. Kanon: Teko geri döndü ama camdaki delik kaldı. |
+| **Knock knock** | Teko şakayı başlatıyor, cevap alamıyor; sabitlenmiş yorum izleyicileri "Who's there?" yazmaya çağırıyor | S01E03'ün soğuk açılışında Teko yorumları "duymuş" gibi şakanın devamını getiriyor. Esprinin sonu önceden yazılmalı (henüz yazılmadı). |
+| **Teko'yu bul** | Teko izleyicinin akışına düşüyor | S01E03, S01E04 ve S01E05'te kadrajın bir köşesine 1–2 saniyelik, küçük bir Teko silüeti gizleniyor. İzleyiciler yorumlarda zaman kodu paylaşıyor. Topluluk sekmesinde "Did you find him?" gönderisi. |
+| **Teko'nun dönüşü** | Döngüde Teko camın arkasında, sanki geri dönmüş gibi | S01E03 Teko'nun alt kenardan, delikten geri tırmanmasıyla açılıyor. Kanon: Teko geri döndü ama camdaki delik kaldı. |
 | **Kil başparmak** | İzleyicinin başparmağı kile dönüyor: "Now it's in the show." | İleride izleyici, dizinin "görünmez karakteri" olarak kullanılabilir. Sezon boyunca en fazla bir kez daha. |
 
 ---
@@ -553,6 +566,7 @@ v3'ün etkileşimi yalnızca bu bölümde kalmıyor; Sezon 2'nin ilk bölümleri
 | Renk | ⚠️ Paletin dışında | Camgöbeği şimşekler Style Lock'taki "no neon" kuralıyla çelişiyor |
 | Başparmak ve kırık cam | ✅ Uygun, v3'le de örtüşüyor | Kırık telefon camı fikri v3'ün tam merkezinde |
 | Hiyerarşi | ⚠️ Çok fazla odak | Üç karakter, piramit, şimşekler, çatlaklar ve oklar aynı anda dikkat çekiyor |
+| Bölüm numarası | ❌ Yanlış | "S02 EP01" yazıyor; bölüm S01 EP02 |
 | Yazı | ⚠️ Risk | Başlık görselin içinde üretilmiş; Canva'da sonradan eklemek daha güvenli |
 
 **v3 thumbnail prompt'u (EN):** Tek fikir: Teko'nun eli kırık camdan izleyiciye uzanıyor.
@@ -565,10 +579,10 @@ Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcraf
 ## S–T · Devamlılık ve kalite kontrol
 
 **S. Series bible için devamlılık güncellemesi**
-- **Kanon:** S02 EP01, EVERY SCROLL. Dördüncü duvar artık çatlak; Sezon 1 finalinde SOL-6'nın çöküşünden kalan bir iz olarak okunabilir. Teko camı kırdı ve izleyicinin akışına düştü. Camdaki delik kalıcı.
+- **Kanon:** S01 EP02, EVERY SCROLL. Dördüncü duvar çatlak; B01'deki yetersiz bütçeli yeniden başlatmadan kalan bir hata kaydı olarak okunabilir (sezon planındaki "kazalar evrene kalıcı hata kayıtları bırakıyor" kuralı). Teko camı kırdı ve izleyicinin akışına düştü. Camdaki delik kalıcı.
 - **Görsel dil kuralı:** Dikey dünya yasası, cam ve başparmak. Başparmak serideki tek kil olmayan nesne; bu bölümde bir kez kile döndü.
 - **Karakter gelişimi:** Teko ilk kez kendi dünyasının dışını merak ediyor ve dışarı çıkıyor. Bu, Sezon 1'de kazara düğmelere basan Teko'dan bilinçli olarak sınırı geçen bir Teko'ya geçiş.
-- **Açık iplikler:** Knock knock esprisinin sonu, "Teko'yu bul" oyunu, Teko'nun S2E02'deki dönüşü.
+- **Açık iplikler:** Knock knock esprisinin sonu, "Teko'yu bul" oyunu, Teko'nun S01E03'teki dönüşü.
 - **4. duvar bütçesi:** Bölümün tamamı dördüncü duvarı yıkıyor. Sezonun kalanında yalnızca Q bölümündeki küçük iplikler kullanılmalı.
 
 **T. Kalite kontrol**
@@ -576,7 +590,7 @@ Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcraf
 | Kontrol | Durum | Not |
 |---|---|---|
 | Açılış ilk 3 saniyede dikkat çekiyor mu? | Evet | Camdaki yüz ve "I can see you" |
-| Sezon açılışı olarak çalışıyor mu? | Evet | Üçlü ilk 30 saniyede tanıtılıyor; Sezon 1 finaline bağ var; sezona iplik atıyor |
+| S01E02 olarak çalışıyor mu? | Evet | Üçlü ilk 30 saniyede tanıtılıyor; B01'e bağ var (çatlak, yumurta güneş); sezona iplik atıyor |
 | Etkileşim hissi var mı? | Evet | Beş doğrudan istek, her biri farklı bir duyu ya da hareket; hepsi izleyici yapsa da yapmasa da çalışıyor |
 | Duygusallık dozu | Düşük | Tek yumuşak an "You look tired"; hemen Xolo'nun düz "They all do"su ile kesiliyor |
 | Hikâye 90 saniyeye sığıyor mu? | Evet | 15 × 6 sn |
@@ -588,4 +602,5 @@ Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcraf
 | Başparmağın kile dönüşmesi | Test edilmeli | Model başaramazsa CapCut maskesiyle (O.5) |
 | Döngü | Test edilmeli | KF01 ile son karenin geçişi telefonda izlenmeli |
 | Prompt'lar yazısız mı? | Evet | Hepsinde açık "no text" negatif listesi var |
-| Bölüm numarası | Varsayım | S02E01 olarak yazıldı; S01E02 kastedildiyse 0 bölümündeki nota bak |
+| Sezon planıyla uyum | Açık | B02 DEATH NOT FOUND, SMOKING MIRROR yakınlığı ve 4. duvar bütçesi (0 bölümü) |
+| Buzzy uyumu | Test edilmeli | Klip süresi ve referans görsel desteği (J bölümü) |
