@@ -1,22 +1,30 @@
-# AZTEC 404 — S02 EP01 EVERY SCROLL · Üretim Paketi (v2: dikey revizyon)
+# AZTEC 404 — S02 EP01 EVERY SCROLL · Üretim Paketi (v3: camı kıran bölüm)
 
-**Kaynaklar:** Konsept Havuzu (EVERY SCROLL), Sezon 1 Planı, karakter sayfaları (Sun God, Xolo, Teko), S02 EP01 thumbnail'ı, EP03 Sanat Yönetimi Paketi (Style Lock ve karakter kilitleri).
+**Kaynaklar:** Konsept Havuzu (EVERY SCROLL), Sezon 1 Planı (B10 finali dahil), karakter sayfaları (Sun God, Xolo, Teko), S02 EP01 thumbnail'ı, EP03 Sanat Yönetimi Paketi (Style Lock ve karakter kilitleri).
 **Format:** 9:16 dikey, 1080×1920, 24 fps, 90 saniye (15 sahne × 6 saniye).
+**Konum:** Sezon 2'nin açılış bölümü.
 
 ---
 
-## 0 · v2'de ne değişti?
+## 0 · v3'te ne değişti?
 
-v1'de 9:16 yalnızca bir çıktı boyutuydu; kompozisyonlar yatay bir filmin dikey kırpılmış hâli gibi düşünülmüştü. v2'de dikey format **fikrin kendisi**.
+v2 duygusal bir hikâyeydi: Sun God'un ilk gün batımı. v3 tamamen farklı bir şey deniyor: **izleyiciye bir video izlediğini değil, bir şeye katıldığını hissettirmek.** Karakterler izleyiciden bir şey istiyor, izleyicinin elindeki telefonu ve ekranın camını kullanıyor ve sonunda camı kırıyor.
 
-| | v1 | v2 |
+| | v2 | v3 |
 |---|---|---|
-| Ana fikir | Başparmak yeni bir tanrı; karakterler izleyiciyi tutmaya çalışıyor | **Her video, Beşinci Güneş'in bir günü.** Güneş 90 saniyede doğup batıyor. Şimdiye kadar kimse sonuna kadar izlemediği için güneş hiç batmadı. Sun God kendi gün batımını hiç görmedi. |
-| Duygusal çekirdek | Yok; espriler zinciri | Teko'nun amacı izleyiciyi tutmak değil, Sun God'a hayatındaki ilk gün batımını izletmek |
-| Dikey dünya | Kadraj sadece dikey | **Dikey dünya yasası:** Bu evrende sağ ve sol yok, yalnızca yukarı ve aşağı var. Üst kenarın ötesinde önceki video, alt kenarın ötesinde sıradaki video duruyor. |
-| Güneş | Arka planda bir nesne | **Güneş, videonun ilerleme çubuğu.** Ekranın altından doğuyor, 45. saniyede en tepeye çıkıyor, 90. saniyede alttan batıyor. |
-| Döngü | Son kare = ilk kare (bir çatlak fazla) | Gün batımı ekranın alt kenarında; döngü başa sardığında aynı noktadan gün doğumu. "We'll rebuild" yeni bir sabah oluyor. |
-| Mitoloji | Genel bir "dikkat sunusu" fikri | Aztek kozmolojisi zaten dikey: üstte 13 gök katı, altta 9 yeraltı katı. Shorts akışı, bu dikey kozmosun modern hâli. Kaydırılıp geçilen videolar unutuluyor; bu da Mictlan'a, yani ölüler diyarına gitmek demek. |
+| Ton | Duygusal, hüzünlü | Tuhaf, oyunbaz, hafif tekinsiz |
+| İzleyici | İzliyor | **Katılıyor:** dokunuyor, telefonu eğiyor, kendi yüzünü görüyor, yorum yazıyor |
+| Cam | Dokunulunca görünen bir yüzey | **Bölümün asıl karakteri:** ilk karede buğulanıyor, ortada kararıp ayna oluyor, sonunda kırılıyor |
+| Doruk | Gün batımı | Teko elini camdan dışarı uzatıyor; başparmak ona dokunuyor ve **kile dönüşüyor**. Teko camdan dışarı, izleyicinin akışına düşüyor. |
+| Son | Güneş batıp yeniden doğuyor | "Teko'yu bul" oyunu sezona yayılıyor |
+| Korunanlar | — | Dikey dünya yasası, başparmak, cam, döngü |
+
+**Sezon açılışı olarak düşünülenler:**
+- **Üçlü ilk 30 saniyede yeniden tanıtılıyor.** Yeni izleyici hiçbir şey bilmeden girse bile Teko'nun kaosu, Xolo'nun her şeyi bilip umursamaması ve Sun God'un tembelliği birer sahnede okunuyor (Sezon 1 planındaki "Teko kaos yaratır, Xolo anlar, tanrılar yönetir" üçgeni).
+- **Sezon 1 finaline bağlanıyor.** B10'da SOL-6 glitch'lerle parçalanıp çöküyor ve Xolo kameraya "Season renewed. Budget not." diyor. v3'te bu çöküşün bir izi kalıyor: dördüncü duvar artık çatlak. Sezon 2, camın kırıldığı sezon.
+- **Sezon 2'ye bir iplik atıyor.** Teko izleyicinin akışına düşüyor, izleyicinin başparmağı kile dönüyor. Yani izleyici artık "dizinin içinde". Bu, sezon boyunca kullanılabilecek bir oyuna dönüşüyor (bkz. Q · Bölümler arası etkileşim planı).
+
+> **Varsayım:** "Dizinin ilk sezon 2. bölümü" notunu, thumbnail'daki "S02 EP01" ve önceki belgelerle uyumlu olarak **Sezon 2'nin ilk bölümü** diye okudum. Eğer kastedilen **Sezon 1'in 2. bölümü** ise bu, sezon planında kanon olan B02 DEATH NOT FOUND'ın yerine geçer. O durumda Sezon 1 finaline yapılan göndermeler (çatlak cam, "new season", bütçe esprisi) çıkarılmalı ve bölüm sezonun ikinci bölümü olarak yeniden kurgulanmalı.
 
 ---
 
@@ -24,549 +32,560 @@ v1'de 9:16 yalnızca bir çıktı boyutuydu; kompozisyonlar yatay bir filmin dik
 
 **A. Bölüm:** AZTEC 404, Sezon 2, Bölüm 01: **EVERY SCROLL**
 
-**B. Hook (EN):** *Every video is one day in the Aztec universe. Nobody has ever stayed for the sunset.*
+**B. Hook (EN):** *Don't scroll. He can see you.*
 
-**C. Türkçe özet:** Şafak vakti. Güneş ekranın alt kenarından doğmaya başlarken Xolo yukarıdan süzülüp izleyiciye bakar: "Don't swipe. You'll kill the sun." Teko bunun ne demek olduğunu zor yoldan öğrenir. İzleyicinin başparmağı kıpırdadığında bütün dünya yukarı sıçrar. Kaçmak için yana koşar ve kadrajın kenarına çarpar: bu evrende sağ ve sol yoktur, yalnızca yukarı ve aşağı vardır. Sun God gerçeği söyler: dört milyar gün yaşadı ve hiçbirinde güneş batmadı, çünkü her gün öğlene varmadan biri kaydırıp geçti. Teko, Sun God'a hayatının ilk gün batımını izletmek için izleyiciyi 90 saniye tutmaya karar verir. İnsanlardan dikey bir kule kurup dans eder, Sun God'a isteksizce bir gizem anonsu yaptırır, dünyayı önceki videoya iple bağlamaya çalışır. Xolo ise izleyiciye asıl kuklanın kim olduğunu sorar. Başparmak kaydırmaya başlar, alttan sıradaki video yükselir. Sun God hayatında ilk kez gerçekten çalışarak onu geri iter. Teko kameraya fısıldar: "Please. He's never seen one." Başparmak çekilir. Sun God piramidin basamaklarında oturur ve güneşin ekranın altına doğru battığını izler. Xolo kameraya döner: "Go ahead. Swipe. We'll rebuild." Güneş alt kenarda kaybolur ve video başa sardığında aynı yerden yeniden doğar.
+**C. Türkçe özet:** Teko'nun yüzü ekranın camına içeriden yapışmış. Nefesi camı buğuluyor, kolunun yeniyle bir delik açıyor ve izleyiciyi görüyor: "Don't scroll. I can see you." Xolo yeni sezonun eski kuralını hatırlatır: izleyiciler her zaman kaydırır, ilginç bir şey söylemek lazım. Teko denemeye başlar. Camı içeriden tıklatıp "Knock knock" der ve cevap bekler. İzleyiciden ekrana bir kez dokunmasını ister ve dünya bir anlığına donar. Sun God'un kakaosu havada kalır. Camın içine kömürle bir halka çizip izleyiciden başparmağını oraya koymasını ister; başparmak gelir, Teko kendi kil avucunu camın öbür yüzünden ona dayar. Xolo izleyiciye telefonu eğmesini söyler ve bütün dünya kadrajın köşesine yığılır. Sonra Teko izleyiciyi görmek ister. Xolo güneşi söndürür, ekran tamamen kararır ve izleyici, kararan telefon camında kendi yüzünü görür. Karanlıkta Teko'nun sesi: "Oh. You look tired." Işık geri geldiğinde Teko artık dışarı çıkmak istiyor. Avuçlarının altından cam çatlar, başparmak kaydırmaya başlar ve cam ortadan kırılır. Teko kil kolunu delikten izleyiciye uzatır. Başparmak ona dokunduğu anda kile dönüşmeye başlar. Kaydırma tamamlanır ve Teko, başparmağa tutunmuş hâlde camdan dışarı, ekranın altına, izleyicinin akışına düşer. Meydanda yalnızca Xolo, Sun God ve camdaki delik kalır. Xolo kameraya döner: "If you find him... don't swipe." Video başa sardığında Teko yine camın arkasında.
 
-**D. Tema:** Dikkat ekonomisi ve Shorts formatının kendisi. Ama v2'de hiciv bir şefkatle bitiyor. Bölüm izleyiciye "bizi izle" demiyor, "bir şeyi sonuna kadar izlemek nasıl bir duygu?" diye soruyor. İzleyicinin bölümü sonuna kadar izlemesi, hikâyenin mutlu sonunu gerçekleştiriyor. Yani izleyici hem tanrı, hem kukla, hem de hikâyenin kahramanı.
-
-**Neden daha güçlü:**
-1. **Tutma mekaniği hikâyenin içine gömülü.** İzleyici, Sun God'un gün batımını görüp görmeyeceğini merak ederek videoyu bitiriyor. Bu, Shorts'ta izlenme oranını doğrudan yükselten bir yapı (tahmin; test edilmeli).
-2. **Görsel kural tek ve okunur.** Güneşin ekrandaki yüksekliği, videonun neresinde olduğumuzu gösteriyor. Hiç yazı kullanmadan bir zaman çizelgesi kuruluyor.
-3. **Döngü anlam kazanıyor.** Gün batımından gün doğumuna kesme, "We'll rebuild" repliğini bir umut cümlesine çeviriyor.
-4. **Sun God'un sezon arkı ilerliyor.** Sezon 1'de yerinden olmaktan korkan tembel tanrı, ilk kez bir şey için çalışıyor ve karşılığını görüyor.
-
-**Üretim öncesi açık konular:**
-1. **Basılmayan düğme:** v2'de kullanılmıyor; Sezon 1 finalinden sonraki durumuna bağımlılık kaldırıldı.
-2. **ORA:** EP03 kararı belli olmadığı için kullanılmadı.
-3. **Mictlan:** Kaydırılıp geçilen videoların Mictlan'a gittiği fikri bu bölümde yalnızca Xolo'nun bir bakışıyla ima ediliyor (Sahne 3). MICTLAN karakteri görünmüyor. İleride bir bölümde açılabilir.
+**D. Tema:** Ekranın iki yüzü. İzleyici camın bir yüzünden bakıyor, karakterler öbür yüzünden. Bölüm bu camı önce görünür kılıyor, sonra ayna yapıyor, sonra kırıyor. Hiciv hedefi dikkat ekonomisi; ama v3'te vaaz yok. Bölüm izleyiciyi suçlamıyor, onu oyuna davet ediyor.
 
 ---
 
-## E · Dikey dünya yasaları (STYLE LOCK eki)
+## E · Etkileşim mekanikleri
 
-Bu yasalar her sahne, her prompt ve her kompozisyon kararı için bağlayıcı.
+Short önceden kaydedilmiş bir video; izleyicinin ne yaptığını bilemez. Bu yüzden her mekanik **iki durumda da çalışacak şekilde** tasarlandı: izleyici istenen şeyi yaparsa dünya ona tepki veriyormuş gibi hissediyor, yapmazsa sahne yine kendi başına komik.
 
-**1. Sağ ve sol yok.** Kadrajın yan kenarları görünmez cam duvarlar. Yandan hiçbir şey girmez, hiçbir şey çıkmaz. Teko'nun Sahne 3'teki çarpması bu kuralı tanıtıyor.
+| # | Sahne | İstek | İzleyici yaparsa | Yapmazsa | Platform notu |
+|---|---|---|---|---|---|
+| 1 | 1 | Teko camı buğulayıp izleyiciye bakar | Cam ilk karede görünür; izleyici kendi ekranına bakıldığını hisseder | — | — |
+| 2 | 3 | "Knock knock." | Yorumlara "Who's there?" yazar (Q bölümündeki plan) | Teko'nun kırgın "They're supposed to say 'who's there'" repliği esprinin kendisi | — |
+| 3 | 4–5 | "Tap the screen. Once." | Dokunur, video duraklar. Devam ettirdiğinde karakterler "donduruldukları" için şaşkın | Sahnede 1 saniyelik planlı bir donma var; dünya yine donuyor | YouTube Shorts ve TikTok'ta dokunmak duraklatır. Instagram Reels'te dokunmak sesi kapatır. **Her platformda doğrulanmalı.** |
+| 4 | 6 | "Put your thumb here." | Başparmağını Teko'nun çizdiği halkaya koyar; ekrandaki başparmakla örtüşür | Ekrandaki başparmak zaten geliyor | Halka, Shorts arayüzünün dışında, ekranın ortasında olmalı |
+| 5 | 7 | "Now tilt your phone." | Telefonu eğer; kadraj da eğiliyor. Çoğu izleyici refleksle telefonu ters yöne düzeltir; Teko'nun "OTHER way!" repliği tam bu ana denk geliyor | Dünyanın köşeye yığılması kendi başına fiziksel komedi | — |
+| 6 | 9 | "Let me see you." | Ekran tam siyah. Parlak telefon camında **izleyici kendi yansımasını görür.** | Karanlıkta "You look tired" yine işliyor; Shorts çoğunlukla gece yatakta izleniyor | Tam siyah (#000000) şart. Yansıma loş odada ve parlak ekranlarda en iyi görünür; garanti değil (tahmin). |
+| 7 | 11–12 | "Grab my hand!" | El, zorlanmış perspektifle lense doğru uzanıyor; telefonda üç boyutlu bir his | — | — |
+| 8 | 13–15 | Teko akışa düşer: "If you find him..." | Sonraki videolarda Teko'yu arar, yorumlara yazar | — | Q bölümündeki plan |
+| 9 | Döngü | Son 4 karede alt kenara tutunan küçük bir kil el | Tekrar izleyen fark eder | — | — |
 
-**2. Yukarı geçmiş, aşağı gelecek.** Üst kenarın ötesi bir önceki video, alt kenarın ötesi sıradaki video. Kaydırma hareketi yukarı doğru olduğu için dünya kaydırıldığında yukarı kayıp gider; yeni video alttan yükselir.
+**Altın kural:** Bir bölümde en fazla beş doğrudan istek var (knock, tap, thumb, tilt, see). Hepsi farklı bir duyuya ya da harekete dayanıyor: söz, dokunma, el, beden, bakış. Aynı türden iki istek arka arkaya gelmiyor.
 
-**3. Güneş = ilerleme çubuğu.** Güneşin ekrandaki dikey konumu zaman koduna kilitli. Her keyframe ve video prompt'u bu tabloya uymalı:
+---
 
-| Zaman | Sahne | Güneşin yüksekliği (alt kenardan, kadraj boyunun yüzdesi) | Işık |
-|---|---|---|---|
-| 00:00 | 1 | %0, alt kenarda yarısı görünüyor | Mor şafak |
-| 00:08 | 2 | %10'dan %20'ye sıçrıyor (başparmak etkisi) | Mor-pembe |
-| 00:15 | 3 | %25 | Sabah altını |
-| 00:21 | 4 | %35 | Sabah |
-| 00:27 | 5 | %45, başparmağın altında | Tutulma |
-| 00:33 | 6 | %60 | Parlak öğleden önce |
-| 00:39 | 7 | %70 | Öğle |
-| 00:45 | 8 | **%85, en tepe (öğle)** | Beyaz-altın |
-| 00:51 | 9 | Kadraj dışında (ters açı) | — |
-| 00:57 | 10 | %75'ten üst kenara sürükleniyor | Tehlike |
-| 01:03 | 11 | %65 | Öğleden sonra |
-| 01:09 | 12 | %55 | Öğleden sonra |
-| 01:15 | 13 | %40 | Altın saat |
-| 01:21 | 14 | %20 | Kızıl gün batımı |
-| 01:27 | 15 | %0, alt kenarda yarısı görünüyor | Alacakaranlık, sonra döngü |
+## F · Dünya yasaları (STYLE LOCK eki)
 
-**4. Dikey kompozisyon katmanları.** Her kare yatay üç bant olarak değil, dikey bir sütun olarak düşünülür:
-- **Üst bant:** Gökyüzü, güneş (öğleden önce ve sonra), önceki videoya açılan kenar.
-- **Orta bant:** Yüzler ve ana eylem. Karakterlerin gözleri burada.
-- **Alt bant:** Zemin, başparmak, sıradaki videoya açılan kenar, gün doğumu ve batımı.
+**1. Dikey dünya.** Sağ ve sol yok; kadrajın yan kenarları görünmez cam duvarlar. Üst kenarın ötesi önceki video, alt kenarın ötesi sıradaki video. Kamera yalnızca dikey hareket eder (tilt ve vinç). Sahne 7'deki eğilme, kameranın değil, dünyanın hareketi.
 
-**5. Kamera yalnızca dikey hareket eder.** Tilt, yukarı ve aşağı vinç (pedestal) hareketleri ve dikey kaydırma geçişleri kullanılır. Yatay pan kullanılmaz. Yatay bir hareket yalnızca bir kez, Teko'nun yana koşup kenara çarptığı Sahne 3'te kullanılır ve onun da sonu bir duvar.
+**2. Cam.** Kadrajın önündeki düzlem izleyicinin ekranı. Bu bölümde camın dört hâli var ve her biri belirli bir sahneye ait:
 
-**6. Shorts arayüz güvenli alanı.** YouTube Shorts'ta ekranın altında başlık ve açıklama, sağ alt sütunda beğeni, yorum ve paylaşım butonları, üstte menü bulunur. Yüzler ve ana eylem kabaca şu alanda kalmalı: üstten yaklaşık %12, alttan yaklaşık %25 ve sağdan yaklaşık %15 boşluk. Bu değerler tahmini; arayüz değişebilir, telefonda önizleyerek kontrol edilmeli. Başparmak bilinçli olarak alt bölgeye girer, çünkü telefonu tutan el oradadır.
+| Hâl | Sahne | Görünüm |
+|---|---|---|
+| Buğu | 1 | Teko'nun nefesinden yuvarlak buğu lekeleri; kolunun yeniyle açılmış bir gözetleme deliği |
+| Dokunma | 3, 6 | Tıklatmalarda halka halka titreşim; kömürden çizilmiş halka (içeriden çizildiği için ayna simetrisi) |
+| Ayna | 9 | Tam siyah; görüntü yok |
+| Kırık | 10–15 | Teko'nun avuçlarının altından yayılan çatlaklar, sonra ortada bir delik |
 
-**7. Ekran camı ve başparmak (v1'den korunuyor).** Kadrajın önündeki düzlem izleyicinin ekranı. Cam yalnızca dokunulduğunda görünür: parmak izi lekesi, çatlak, başparmak. Başparmak serideki tek kil olmayan nesne; gerçekçi bir insan başparmağı, soğuk mavi-beyaz ekran ışığıyla aydınlanıyor.
+**3. Başparmak.** Serideki tek kil olmayan nesne: gerçekçi bir insan başparmağı, soğuk mavi-beyaz ekran ışığıyla aydınlanıyor, her zaman alt kenardan giriyor. **Sahne 12'de kurala tek istisna:** Teko'nun eline dokunduğu yerden başlayarak kile dönüşüyor.
+
+**4. İki ışık, iki dünya.** İçerisi sıcak kil ve güneş ışığı; dışarısı soğuk ekran ışığı. Cam kırıldığında (Sahne 11) iki ışık fiziksel olarak karışıyor: delikten içeri soğuk mavi ışık giriyor, dışarı sıcak kil tozu süzülüyor.
+
+**5. Shorts arayüz güvenli alanı.** Yüzler ve ana eylem kabaca şu alanda kalmalı: üstten yaklaşık %12, alttan yaklaşık %25, sağdan yaklaşık %15 boşluk (tahmin; telefonda önizlenmeli). **Bilinçli istisna:** Teko, Sahne 13'te alttaki başlık alanının arkasına düşüyor. Arayüzün içine kaybolması esprinin parçası.
 
 **Prompt tanımları (EN):**
 ```
-VERTICAL WORLD: a 9:16 world that only extends up and down; the side edges of the frame are invisible glass walls. THE SUN: the series' clay fried-egg sun, its height in the frame tracks the time of day.
-THE THUMB: a giant photorealistic human thumb entering from the bottom edge, pressing against the glass of the frame from the viewer's side, real skin texture, fingerprint ridges, short clean nail, lit by a cold blue-white phone-screen glow; the only non-clay object in the image.
-THE GLASS: an invisible glass plane at the front of the frame, visible only where touched: fingerprint smudges, hairline cracks.
+VERTICAL WORLD: a 9:16 world that only extends up and down; the side edges of the frame are invisible glass walls.
+THE GLASS: an invisible glass plane at the front of the frame, the viewer's phone screen seen from inside; visible only where touched: breath fog, smudges, tap ripples, charcoal marks, cracks.
+THE THUMB: a giant photorealistic human thumb entering from the bottom edge, pressing against the glass from the viewer's side, real skin texture, fingerprint ridges, short clean nail, lit by a cold blue-white phone-screen glow; the only non-clay object in the image.
 ```
 
 ---
 
-## F · Senaryo (90 saniye)
+## G · Senaryo (90 saniye)
 
 15 sahne × 6 saniye. Hiçbir replik 8 kelimeyi geçmiyor. Her sahnede en fazla 3 karakter var; başparmak ve figüranlar sayılmıyor.
 
 ```
 AZTEC 404 — S02 EPISODE 01: EVERY SCROLL
 
-PART 1 — MORNING — 00:00-00:30
+PART 1 — THE GLASS — 00:00-00:30
 
-1. EXT. TEMPLE PLAZA — DAWN
-Tall vertical frame. Violet dawn. The fried-egg sun peeks over the
-bottom edge of the frame. XOLO drifts down from the top edge, slowly
-rotating upright, and stops in front of the lens.
-            XOLO
-      Don't swipe. You'll kill the sun.
-
-2. SAME — WIDE
-The whole world jolts upward. The sun skips up the sky like a needle
-jumping a groove. TEKO tumbles down the pyramid stairs.
+1. EXT. PYRAMID TOP — MORNING
+Extreme close-up. TEKO's face pressed against the glass from inside,
+nose squashed flat. His breath fogs the glass in round patches. He
+wipes a peephole with his sleeve — and freezes, staring right at us.
             TEKO
-      Earthquake!
-            XOLO (O.S.)
-      Thumb.
+      Don't scroll. I can see you.
 
-3. SAME — PYRAMID BASE
-Teko sprints sideways to escape and slams into the edge of the frame
-as if it were glass. He slides down it, cheek squashed. Xolo
-floats past him, glancing down toward the bottom edge.
-            TEKO
-      There's no left?!
+2. SAME
+XOLO rises into frame from below and floats beside him. The world
+jolts upward and snaps back. Teko peels off the glass and drops
+out of frame.
             XOLO
-      Only up. Only down.
+      New season. They still scroll. Be interesting.
 
-4. INT. SUN GOD'S OFFICE — MORNING
-Tall narrow window, the sun climbing in it. SUN GOD sips cacao,
-not looking at it.
-            SUN GOD
-      Four billion days. Never once a sunset.
-Teko's jaw drops.
-
-5. EXT. TEMPLE PLAZA
-A giant real thumb presses flat on the glass, right over the sun.
-Instant eclipse. Everything freezes mid-motion.
+3. SAME
+Teko climbs back up and knocks on the glass from inside. Three
+knocks. Ripples spread across the screen.
+            TEKO
+      Knock knock.
+A one-second wait. Nothing. He leans to Xolo.
             TEKO (whisper)
-      It paused us.
+      They're supposed to say "who's there."
 
-PART 2 — NOON — 00:30-01:00
-
-6. EXT. PYRAMID TOP — LATE MORNING
-The thumb lifts, light returns. Townspeople stand on each other's
-shoulders in a wobbling human tower that fills the whole frame.
-Teko dances on the very top.
+4. SAME
+Teko raises one finger at the camera.
             TEKO
-      Stay! We have content!
+      Tap the screen. Once.
+Everything freezes for one full second: a bird mid-flap, Xolo
+mid-blink, a falling feather in the air.
 
-7. INT. SUN GOD'S OFFICE — NOON
-Teko shoves Sun God toward the camera. Sun God leans into the lens,
-deadpan.
+5. SAME
+Everything unfreezes. SUN GOD stands at the edge of the pyramid top,
+his cacao frozen mid-pour above the cup. It splashes down late,
+all over his feet.
+            TEKO
+      You FROZE us!
             SUN GOD
-      Watch till the end. Something... happens.
+      Spilled my cacao. Rude.
+
+PART 2 — THE GAME — 00:30-01:00
+
+6. SAME
+Teko draws a big circle on the inside of the glass with charcoal.
+            TEKO
+      Put your thumb here.
+A giant real THUMB rises from the bottom and presses into the circle.
+Teko presses his small clay palm against it from his side.
+            TEKO (tiny)
+      Hi.
+
+7. SAME
+            XOLO
+      Now tilt your phone.
+The whole world slides into the bottom corner of the frame. Teko,
+Sun God, stones and feathers pile up against the side wall like
+marbles in a tilted box.
+            TEKO (squashed)
+      OTHER way!
+
+8. SAME
+The world slides back level. Sun God rubs his back and squints
+at the camera, suspicious.
+            SUN GOD
+      A new god with one finger.
+            XOLO
+      And no attention span.
+
+9. SAME
+            TEKO
+      Let me see you.
+Xolo snaps his fingers. The sun switches off.
+TOTAL BLACK. Nothing on screen. Only voices.
+            TEKO (O.S., awed whisper)
+      Oh.
       (beat)
-      Probably.
+      You look tired.
+            XOLO (O.S.)
+      They all do.
 
-8. EXT. PYRAMID TOP — HIGH NOON
-The sun at the very top of the frame. Teko hurls a rope straight up
-through the top edge. It catches on something in the previous video.
-He ties the other end to the pyramid.
+10. SAME — LIGHT RETURNS
+Teko has both palms flat against the glass. Cracks spread from
+under his hands. The thumb starts dragging upward; the world
+drags with it.
             TEKO
-      Anchored!
+      I'm coming out.
             XOLO
-      To what?
+      Bad timing.
 
-9. REVERSE — THROUGH THE GLASS
-From inside, looking out: a dark bedroom, a person lying in bed with
-the phone held above their face, cold screen light, one giant blurred
-eye. Xolo floats in the foreground, seen from behind.
-            XOLO
-      You think you're holding the phone.
-
-10. EXT. TEMPLE PLAZA — CHAOS
-The thumb drags upward. The whole world drags with it. The sun is
-pulled toward the top edge. The rope snaps. Pyramid tiers crumble.
-Teko clings to a sliding stone.
-            TEKO
-      NOT YET!
-
-PART 3 — SUNSET — 01:00-01:30
+PART 3 — THE BREAK — 01:00-01:30
 
 11. SAME
-From the bottom edge, the next video rises into view: a glossy,
-candy-coloured plastic world. Teko stares down at it.
+The glass shatters in the center. A hole. Cold blue light pours in;
+warm clay dust drifts out toward us. Teko pushes his clay arm
+through the hole, straight at the lens.
             TEKO
-      Is that... a cooking video?
+      Grab my hand!
 
 12. SAME
-Sun God braces both hands against the glossy edge and pushes it back
-down, sweating, straining. The first real work of his life.
+The thumb touches Teko's fingertip. Where they touch, the thumb
+turns to clay: skin becomes sculpted matte clay, the fingerprint
+becomes carved grooves, a crimson step-fret pattern creeps across it.
+            SUN GOD (horrified)
+      Now it's in the show.
+
+13. SAME
+The swipe snaps through. The world rockets upward. Teko, still
+holding the thumb, is yanked out through the hole and drops past
+the bottom edge of the frame.
+            TEKO (falling away)
+      Waaaait—
+
+14. SAME
+Silence. Dust settles. A hole in the glass; cold air whistles
+through it. Xolo and Sun God stare down at the bottom edge.
             SUN GOD
-      I... am... working!
+      ...Where did he go?
+            XOLO (to camera)
+      Your other videos.
 
-13. SAME — CLOSE
-Golden hour. Teko looks straight into the camera. Small, quiet.
-            TEKO
-      Please. He's never seen one.
-
-14. EXT. PYRAMID STEPS — SUNSET
-The thumb lifts off the glass. Silence. Sun God sits on the pyramid
-steps, cacao in his lap, watching the sun sink toward the bottom of
-the frame. Long shadows stretch upward. A tear.
-            SUN GOD (quietly)
-      Huh.
-
-15. SAME — DUSK
-The sun touches the bottom edge. Xolo floats up close to the camera.
+15. SAME
+Xolo floats up close to the glass.
             XOLO
-      Go ahead. Swipe.
+      If you find him...
       (beat)
-      We'll rebuild.
-The sun slips below the edge. Darkness.
-CUT TO the opening frame: violet dawn, the sun peeking over the
-bottom edge. One hairline crack more on the glass.
-LOOP.
+      don't swipe.
+HARD CUT. Loop to Scene 1: Teko's face pressed against the glass.
+In the last four frames before the cut, a tiny clay hand grips
+the bottom edge of the frame.
 ```
 
 ---
 
-## G · Shot list
+## H · Shot list
 
 | # | Zaman | Plan ve kamera (dikey) | Aksiyon | Diyalog | Ses |
 |---|---|---|---|---|---|
-| 1 | 00:00–00:06 | Sabit; Xolo üst kenardan iner, ECU'da durur | Şafak, güneş alt kenarda | XOLO: "Don't swipe. You'll kill the sun." | Alçak bir uğultu, ilk kuş |
-| 2 | 00:06–00:12 | Geniş, sabit; dünya kadrajla yukarı sıçrar | Güneş atlar, Teko yuvarlanır | TEKO: "Earthquake!" / XOLO (O.S.): "Thumb." | Lastik gerilmesi, taş gürlemesi |
-| 3 | 00:12–00:18 | Bölümdeki tek yatay hareket: Teko'yu takip eden kısa pan, kenara çarpınca durur; ardından aşağı tilt | Teko kenara çarpıp kayar | TEKO: "There's no left?!" / XOLO: "Only up. Only down." | Cama çarpma "tonk"u, gıcırdayan kayma |
-| 4 | 00:18–00:24 | Dar pencereli ofiste dikey orta plan | Pencerede yükselen güneş | SUN GOD: "Four billion days. Never once a sunset." | Kakao yudumu, sessizlik |
-| 5 | 00:24–00:30 | Geniş, sabit | Başparmak güneşi örter, herkes donar | TEKO (fısıltı): "It paused us." | Bütün sesler kesilir, dışarıdan buzdolabı uğultusu |
-| 6 | 00:30–00:36 | Aşağıdan yukarı vinç: kulenin dibinden tepesindeki Teko'ya | İnsan kulesi, Teko dans eder | TEKO: "Stay! We have content!" | Hızlı davul ritmi, sallanan kule gıcırtısı |
-| 7 | 00:36–00:42 | Kameraya çok yakın, sabit | Sun God lense eğilir | SUN GOD: "Watch till the end…" / "Probably." | Ucuz bir gerilim akoru |
-| 8 | 00:42–00:48 | Yukarı tilt: Teko'dan üst kenara uzanan ipe | İp üst kenardan geçip takılır | TEKO: "Anchored!" / XOLO: "To what?" | İp ıslığı, uzaktan gelen tuhaf bir "tık" |
-| 9 | 00:48–00:54 | Ters açı: içeriden dışarıya | Yatakta telefona bakan biri, dev göz | XOLO: "You think you're holding the phone." | Boğuk bir oda sesi |
-| 10 | 00:54–01:00 | Geniş; dünya yukarı sürüklenir | İp kopar, piramit çöker, güneş üst kenara çekilir | TEKO: "NOT YET!" | Deprem, cam çatlakları, ip kopma sesi |
-| 11 | 01:00–01:06 | Yüksek açı: Teko'nun omzunun üstünden alt kenara | Parlak plastik dünya yükselir | TEKO: "Is that... a cooking video?" | Yapay neşeli bir jingle sızar |
-| 12 | 01:06–01:12 | Alçak açı, orta plan | Sun God kenarı geri iter | SUN GOD: "I... am... working!" | Zorlanma sesi, jingle bastırılır |
-| 13 | 01:12–01:18 | Teko'ya yakın plan, sabit | Altın saat; Teko kameraya fısıldar | TEKO: "Please. He's never seen one." | Tek bir kil flüt notası |
-| 14 | 01:18–01:24 | Sun God'un arkasından, aşağıya bakan dikey plan; güneş altta | Sun God gün batımını izler | SUN GOD: "Huh." | Ağır bir koro uğultusu, cırcır böcekleri |
-| 15 | 01:24–01:30 | Xolo ECU; güneş alt kenarda kaybolur; şafak karesine kesme | Gün batımı, karanlık, döngü | XOLO: "Go ahead. Swipe." / "We'll rebuild." | Sessizlik; Sahne 1'deki uğultu ve ilk kuş kesintisiz başlar |
+| 1 | 00:00–00:06 | ECU, sabit; Teko'nun yüzü camda | Buğu, gözetleme deliği, Teko izleyiciyi görür | TEKO: "Don't scroll. I can see you." | Camda nefes, kumaşın cama sürtünmesi |
+| 2 | 00:06–00:12 | Orta plan, sabit; Xolo alttan girer | Dünya yukarı sıçrar, Teko kadrajdan düşer | XOLO: "New season. They still scroll. Be interesting." | Lastik gerilmesi, Teko'nun düşüş "pof"u |
+| 3 | 00:12–00:18 | Teko'ya yakın plan | Camı içeriden tıklatır, titreşim halkaları | TEKO: "Knock knock." / "They're supposed to say 'who's there.'" | Gerçek bir telefon ekranına vurulan tırnak sesi |
+| 4 | 00:18–00:24 | Orta plan; son saniye tam donma | Teko parmağını kaldırır, her şey 1 saniye donar | TEKO: "Tap the screen. Once." | Donma anında bütün sesler kesilir |
+| 5 | 00:24–00:30 | Geniş-orta; Sun God kadraja girer | Kakao gecikmeyle dökülür | TEKO: "You FROZE us!" / SUN GOD: "Spilled my cacao. Rude." | Şapırtı |
+| 6 | 00:30–00:36 | Yakın plan; halka ekranın ortasında | Kömür halka, başparmak, kil avuç | TEKO: "Put your thumb here." / "Hi." | Kömür gıcırtısı, camda yumuşak bir basınç sesi |
+| 7 | 00:36–00:42 | Bütün dünya 12–15 derece eğilir | Her şey köşeye yığılır | XOLO: "Now tilt your phone." / TEKO: "OTHER way!" | Kayan taşlar, misket gibi takırtı |
+| 8 | 00:42–00:48 | Orta plan, sabit | Sun God kameraya kuşkuyla bakar | SUN GOD: "A new god with one finger." / XOLO: "And no attention span." | Sessizlik |
+| 9 | 00:48–00:54 | Önce orta plan, sonra **tam siyah** (yaklaşık 4 sn) | Güneş söner | TEKO: "Let me see you." / "Oh… You look tired." / XOLO: "They all do." | Parmak şıklatma, sonra yalnızca sesler |
+| 10 | 00:54–01:00 | Teko'ya yakın plan; dünya yukarı sürüklenir | Çatlaklar avuçlarından yayılır | TEKO: "I'm coming out." / XOLO: "Bad timing." | Cam çatırtısı, alçak deprem |
+| 11 | 01:00–01:06 | Kameraya doğru zorlanmış perspektif | Cam kırılır, Teko'nun kolu delikten uzanır | TEKO: "Grab my hand!" | Cam patlaması; delikten dış dünyanın oda sesi girer |
+| 12 | 01:06–01:12 | Makro: parmak ucu ile başparmak | Başparmak kile dönüşür | SUN GOD: "Now it's in the show." | Islak kil sesi, seramik çatırtısı |
+| 13 | 01:12–01:18 | Geniş; dünya yukarı fırlar | Teko delikten dışarı, alt kenardan aşağı düşer | TEKO: "Waaaait—" | Hızlı kaydırma "fışş"ı, uzaklaşan çığlık |
+| 14 | 01:18–01:24 | Orta plan, sabit; ikisi aşağı bakar | Delik, rüzgâr | SUN GOD: "...Where did he go?" / XOLO: "Your other videos." | Delikten ıslık çalan rüzgâr |
+| 15 | 01:24–01:30 | Xolo ECU; son 4 karede alt kenarda küçük el | Döngüye kesme | XOLO: "If you find him... don't swipe." | Sessizlik; Sahne 1'deki nefes sesi kesintisiz başlar |
 
 ---
 
-## H · Color script: bir gün
+## I · Color script
 
-STYLE LOCK, NEGATIVE ve karakter kilitleri (SUN GOD, TEKO, XOLO) EP03 Sanat Yönetimi Paketi'yle aynı. v2'de color script doğrudan güneşin konumuna bağlı: bölüm boyunca tek bir gün geçiyor.
+STYLE LOCK, NEGATIVE ve karakter kilitleri (SUN GOD, TEKO, XOLO) EP03 Sanat Yönetimi Paketi'yle aynı.
 
 | Blok | Sahneler | Renk ve ışık | Anlam |
 |---|---|---|---|
-| Şafak | 1–2 | Kozmik mor ve aksolotl pembesi; ışık alttan | Yeni bir gün, kırılgan |
-| Sabah | 3–4 | Sıcak altın, uzun gölgeler aşağı uzanıyor | Kuralların öğrenildiği saat |
-| Tutulma | 5 | Ani soğuk mavi karanlık; ışık yalnızca başparmağın kenarlarından sızıyor | İzleyicinin gücü |
-| Öğle | 6–8 | Beyaz-altın, sert ışık, kısa gölgeler; seri paletinin en doygun hâli | Panik ve dikkat dilenme |
-| Dış dünya | 9 | Soğuk, karanlık oda; tek ışık ekran | Kim kimi izliyor? |
-| Kaos | 10–12 | Toz, kırık cam; alttan sızan şeker pastel renkler | Kaydırılıp unutulma tehdidi |
-| Altın saat | 13 | Kehribar, yumuşak, toz zerreleri | Yalvarış |
-| Gün batımı | 14–15 | Kızıl ve altın; uzun gölgeler yukarı uzanıyor; sonra mor alacakaranlık | Serinin ilk gün batımı |
-| Döngü | Son kare | Sahne 1'in mor şafağı | Yeni bir gün |
+| Cam | 1–5 | Sıcak sabah ışığı; camdaki buğu ve titreşimler hafif soğuk gri | Karakterler camı keşfediyor |
+| Oyun | 6–8 | Seri paletinin en doygun ve oyunbaz hâli; başparmağın soğuk ışığı ilk kez içerideki sıcaklıkla yan yana | İki dünya temas ediyor |
+| Ayna | 9 | **Tam siyah.** Renk yok. | İzleyicinin kendi yüzü, kendi rengi |
+| Çatlak | 10 | Geri gelen ışık sert ve beyaz; çatlaklar ışığı kırıyor | Gerilim |
+| Kırılma | 11–13 | Delikten giren soğuk mavi ışık sıcak sahneyi ikiye bölüyor; dışarı süzülen sıcak toz | İki dünya karışıyor |
+| Sonrası | 14–15 | Hafif soluk, tozlu, sessiz; delikten soğuk bir ışık şeridi | Bir şey eksik |
 
-**Gölge kuralı:** Güneş alçaktayken (şafak ve gün batımı) ışık alttan gelir ve gölgeler kadrajda **yukarı** uzanır. Bu dikey formatta normalden farklı ve dramatik bir görüntü veriyor; özellikle Sahne 14'te Sun God'un gölgesi piramidin basamaklarını yukarı doğru tırmanmalı.
-
-**Sıradaki video yanlış paletle çizilir:** Sahne 11 ve 12'deki dünya bilinçli olarak serinin anti-jenerik kurallarını çiğniyor: parlak şeker pastel renkler, kusursuz plastik yüzeyler, aşırı parlaklık.
+**Siyah karenin kuralı:** Sahne 9'daki siyah gerçekten siyah olmalı (#000000). Xolo'nun galaksi gözü bile görünmemeli. Ekranda tek bir ışık noktası bile izleyicinin yansımasını zayıflatır.
 
 ---
 
-## I · Video prompt'ları (3 × 30 saniye)
+## J · Video prompt'ları (3 × 30 saniye)
 
-EP03'teki kullanım kuralları geçerli: 2. ve 3. parçada bir önceki parçanın son karesi referans olarak verilir. Diyaloglar prompt'larda yok; sesler ayrı kaydedilip CapCut'ta senkronlanır.
+EP03'teki kullanım kuralları geçerli: 2. ve 3. parçada bir önceki parçanın son karesi referans olarak verilir. Diyaloglar prompt'larda yok; sesler ayrı kaydedilip CapCut'ta senkronlanır. **Sahne 4'teki donma, Sahne 7'deki eğilme ve Sahne 9'daki siyah CapCut'ta yapılır;** video modelinden yalnızca hareket istenir.
 
-### PART 1 · MORNING · 00:00–00:30
+### PART 1 · THE GLASS · 00:00–00:30
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules: the world only extends up and down, the side edges of the frame are invisible glass walls. Camera moves only vertically (tilts, pedestal), except one short sideways follow in [12-18s]. Faces and action stay in the central safe area.
-CHARACTERS: [SUN GOD], [TEKO], [XOLO]. THE THUMB and THE GLASS as defined.
-OPENING FRAME: Sunny Aztec temple plaza at violet dawn, tall stepped pyramid filling the frame vertically, the clay fried-egg sun half-visible at the very bottom edge, one faint hairline crack on the glass.
-[0-6s] Static: Xolo drifts down from the top edge, slowly rotating upright, and stops close to the lens, half-lidded bored eyes looking straight into the camera, galaxy eye spinning; the sun peeks over the bottom edge.
-[6-12s] Wide static: the entire world jolts upward and snaps back like rubber; the sun skips up from 10% to 20% of the frame height; Teko tumbles down the pyramid stairs; a new crack appears on the glass.
-[12-18s] Teko sprints sideways and slams into the side edge of the frame as if it were glass, cheek squashed flat against it, then slides down; Xolo floats past him calmly, glancing toward the bottom edge.
-[18-24s] Stone office with a tall narrow window, the sun at 35% height inside the window; the Sun God sips cacao without looking; Teko's jaw drops.
-[24-30s] Wide static plaza: a giant photorealistic thumb enters from the bottom edge and presses flat against the glass over the sun at 45% height; sudden cold blue shadow; everyone freezes mid-motion.
-CLOSING FRAME: The thumb covering the sun, the plaza frozen in blue shadow.
-```
-
-### PART 2 · NOON · 00:30–01:00
-```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules as in Part 1; camera moves only vertically.
-CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB as in Part 1. Clay townspeople in simple crimson and turquoise clothes.
-OPENING FRAME: Last frame of Part 1 as reference; the thumb lifts away and sunlight returns, sun at 60% height.
-[0-6s] Pedestal up from the bottom: townspeople standing on each other's shoulders form a wobbling human tower that fills the full height of the frame; at the very top, Teko dances frantically.
-[6-12s] Stone office, very close static: Teko shoves the Sun God toward the camera; the Sun God leans into the lens with his cacao cup, deadpan, eyelids heavy; harsh noon light.
-[12-18s] Pyramid top at high noon, the sun at the very top of the frame: Teko hurls a rope straight up through the top edge of the frame; the rope goes taut as it catches on something unseen above; tilt down as he ties it to the pyramid; Xolo floats beside him, unimpressed.
-[18-24s] Reverse angle from inside the world looking out through the glass: a dark bedroom, a person lying in bed holding the phone above their face, cold screen light, one giant blurred eye looking in; Xolo floats in the foreground seen from behind.
-[24-30s] Wide plaza: the thumb drags upward across the glass and the whole world drags with it; the sun is pulled toward the top edge; the rope snaps; pyramid tiers crumble; Teko clings to a sliding stone; cracks spread across the glass.
-CLOSING FRAME: The plaza stretched upward, the sun near the top edge, Teko hanging on a stone, cracked glass.
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; camera moves only vertically. THE GLASS is visible only where touched.
+CHARACTERS: [SUN GOD], [TEKO], [XOLO].
+OPENING FRAME: Extreme close-up of Teko's face pressed against the glass from inside, nose squashed flat, round patches of breath fog on the glass, sunny Aztec pyramid top behind him.
+[0-6s] Teko wipes a peephole in the fog with his sleeve, then freezes, bulging bloodshot eyes staring straight into the lens.
+[6-12s] Xolo rises into frame from below and floats beside Teko, bored; the whole world jolts upward and snaps back; Teko peels off the glass and drops out of the bottom of the frame.
+[12-18s] Teko climbs back into frame and knocks three times on the glass from inside with his knuckles; circular ripples spread across the glass; he waits, then leans to whisper to Xolo.
+[18-24s] Teko raises one finger toward the camera, eyebrows up, expectant; a bird flaps in the sky behind, a feather drifts down.
+[24-30s] The Sun God stands at the edge of the pyramid top pouring cacao from a jug; the stream of cacao splashes onto his sandals; he glares at the camera.
+CLOSING FRAME: Sun God glaring at the camera, cacao on his feet, Teko pointing at the lens.
 ```
 
-### PART 3 · SUNSET · 01:00–01:30
+### PART 2 · THE GAME · 00:30–01:00
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules as in Part 1. EXCEPTION: the rising "next video" world is glossy, candy-pastel, smooth shiny plastic, deliberately unlike the clay world.
-CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB as in Part 1.
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; camera moves only vertically. THE GLASS and THE THUMB as defined.
+CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB.
+OPENING FRAME: Last frame of Part 1 as reference.
+[0-6s] Teko draws a big circle on the inside of the glass with a stick of charcoal, in the center of the frame; a giant photorealistic thumb rises from the bottom edge and presses into the circle from outside; Teko presses his small clay palm against it from inside, the glass between them.
+[6-12s] The whole world slides diagonally into the bottom-left corner of the frame; Teko, the Sun God, stones and feathers pile up against the left edge like marbles in a tilted box; Xolo floats calmly, unaffected.
+[12-18s] Everything slides back level; the Sun God rubs his back and squints suspiciously at the camera; Xolo floats beside him, arms crossed.
+[18-24s] Teko says something to the camera; Xolo snaps his fingers and all light in the world switches off at once.
+[24-30s] Light returns harsh and white; Teko has both palms flat against the glass; cracks spread outward from under his hands; the thumb starts dragging upward and the whole world drags with it.
+CLOSING FRAME: Teko's palms on the cracking glass, the world smeared upward.
+```
+
+### PART 3 · THE BREAK · 01:00–01:30
+```
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules. THE GLASS and THE THUMB as defined. EXCEPTION: in [6-12s] the thumb turns from real skin into sculpted clay.
+CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB.
 OPENING FRAME: Same composition as the last frame of Part 2.
-[0-6s] High angle over Teko's shoulder: from the bottom edge of the frame the top of a glossy candy-pastel plastic dessert world rises into view beneath the plaza; Teko stares down in horror; sun at 65% height.
-[6-12s] Low angle: the Sun God braces both hands against the glossy edge and pushes it back down, sweating, straining, feathers trembling; the glossy world sinks back below the bottom edge.
-[12-18s] Golden hour close-up: Teko looks straight into the camera, quiet, eyes wet, small pleading face; warm amber light, dust in the air.
-[18-24s] From behind the Sun God sitting on the pyramid steps, cacao cup in his lap: below him, the sun sinks toward the bottom of the frame in crimson and gold; long shadows stretch up the steps; the thumb is gone.
-[24-30s] Xolo floats up close to the camera, flat expression; behind him the sun touches the bottom edge and slips below it; violet dusk, then darkness; hard cut to the opening frame of Part 1: violet dawn, the sun peeking over the bottom edge, two hairline cracks on the glass.
-CLOSING FRAME: Identical to the opening frame of Part 1, with one more crack.
+[0-6s] The glass shatters in the center, leaving a jagged hole; cold blue-white light pours in through it; warm clay dust drifts out toward the camera; Teko pushes his clay arm through the hole straight at the lens, hand huge in forced perspective.
+[6-12s] Macro: the real thumb touches Teko's clay fingertip; starting at the point of contact, the thumb's skin turns into matte sculpted clay, the fingerprint into carved grooves, a crimson step-fret pattern creeping across it.
+[12-18s] The whole world rockets upward; Teko, holding onto the thumb, is yanked out through the hole and falls past the bottom edge of the frame.
+[18-24s] Silence; dust settles; the jagged hole in the glass with cold air whistling through; Xolo and the Sun God float and stand side by side, staring down at the bottom edge.
+[24-30s] Xolo floats up close to the glass, half-lidded flat eyes into the lens; in the last frames a tiny clay hand grips the bottom edge of the frame.
+CLOSING FRAME: Xolo close to the glass, a tiny clay hand on the bottom edge.
 ```
 
 ---
 
-## J · Storyboard prompt'ları (yazısız, dikey)
+## K · Storyboard prompt'ları (yazısız, dikey)
 
-v1'deki storyboard'lar beş yatay kareyi üst üste diziyordu; bu dikey bir bölüm için yanlış bir önizleme. v2'de her board, **yan yana dizilmiş beş dikey 9:16 kareden** oluşan yatay bir sayfa.
+Her board, yan yana dizilmiş beş dikey 9:16 kareden oluşan yatay bir sayfa.
 
 **Storyboard 1 · Part 1**
 ```
-Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, Aztec temple world. Frame 1: violet dawn, a clay fried-egg sun peeking over the bottom edge, a chubby pink floating axolotl with a galaxy third eye drifting down from the top toward the viewer. Frame 2: the whole plaza jolting upward, a skinny big-headed apprentice with turquoise feather headdress tumbling down pyramid stairs. Frame 3: the apprentice squashed flat against the side edge of the frame as if it were glass. Frame 4: a tall narrow office window with the sun climbing, a short rotund god with a huge sun-disc headdress sipping cacao. Frame 5: a giant photorealistic human thumb pressing on the glass over the sun, the plaza in cold blue shadow. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
+Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, Aztec pyramid top in morning light. Frame 1: extreme close-up of a skinny big-headed apprentice with a turquoise feather headdress pressing his face against glass from inside, breath fog, bulging eyes staring at the viewer. Frame 2: a chubby pink floating axolotl with a galaxy third eye rising from below, the apprentice falling away. Frame 3: the apprentice knocking on the glass from inside, ripple rings on the glass. Frame 4: the apprentice raising one finger at the viewer, a feather frozen mid-air. Frame 5: a short rotund god with a huge sun-disc headdress, cacao splashed on his feet, glaring. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
 ```
 
 **Storyboard 2 · Part 2**
 ```
-Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, Aztec temple world at noon. Frame 1: clay townspeople standing on each other's shoulders in a wobbling human tower filling the frame height, the skinny apprentice dancing on top. Frame 2: the rotund sun god leaning very close to the camera with a cacao cup, deadpan. Frame 3: the sun at the top of the frame, the apprentice throwing a rope straight up through the top edge. Frame 4: reverse view from inside through glass, a person in bed holding a phone above their face in a dark room, a giant blurred eye, the axolotl seen from behind. Frame 5: the whole plaza dragged upward by a giant thumb, rope snapping, pyramid crumbling. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
+Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, Aztec pyramid top. Frame 1: a charcoal circle drawn on glass, a giant photorealistic human thumb pressing into it from outside, the apprentice's small clay palm pressed against it from inside. Frame 2: the whole world tilted, characters and stones piled in the bottom corner against an invisible wall. Frame 3: the rotund sun god squinting suspiciously at the viewer, the axolotl with arms crossed. Frame 4: a completely black frame. Frame 5: the apprentice's palms flat on glass, cracks spreading from under his hands, the world smeared upward. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
 ```
 
 **Storyboard 3 · Part 3**
 ```
-Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, Aztec plaza from afternoon to dusk. Frame 1: a glossy candy-pastel plastic dessert world rising from the bottom edge, the apprentice staring down in horror. Frame 2: low angle, the rotund sun god straining as he pushes the glossy edge down. Frame 3: golden hour close-up of the apprentice looking into the camera, pleading. Frame 4: from behind the sun god sitting on pyramid steps, the sun sinking toward the bottom of the frame in crimson and gold, long shadows stretching upward. Frame 5: violet dusk, the axolotl floating close to the camera, the sun slipping below the bottom edge. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
+Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look. Frame 1: glass shattering, a jagged hole, cold blue light pouring in, the apprentice's clay arm reaching through toward the viewer in forced perspective. Frame 2: macro of a real human thumb touching a clay fingertip and turning into clay at the point of contact. Frame 3: the apprentice yanked out through the hole, falling past the bottom edge. Frame 4: the axolotl and the rotund god staring down at the bottom edge, a hole in the glass. Frame 5: the axolotl close to the glass, a tiny clay hand gripping the bottom edge. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
 ```
 
 ---
 
-## K · Keyframe prompt'ları (KF01–KF15)
+## L · Keyframe prompt'ları
 
-**Kullanım:** `[STYLE LOCK]` + ilgili karakter kilitleri + VERTICAL WORLD tanımı + gerekiyorsa THE THUMB/THE GLASS + aşağıdaki satır + `[NEGATIVE]`. KF11 ve KF12'de NEGATIVE satırından "no glossy plastic" ifadesi çıkarılmalı. Güneşin yüksekliği E bölümündeki tabloya uymalı.
+**Kullanım:** `[STYLE LOCK]` + ilgili karakter kilitleri + VERTICAL WORLD / THE GLASS / THE THUMB tanımları + aşağıdaki satır + `[NEGATIVE]`. Sahne 9 tam siyah olduğu için keyframe'i yok; KF09 siyahtan hemen önceki an.
 
-**KF01 · Şafak · Açılış ve döngü noktası**
+**KF01 · Açılış ve döngü noktası · Camın içinden bakan yüz**
 ```
-Vertical 9:16, static, eye level, 35mm feel. Aztec temple plaza at violet dawn, the stepped pyramid rising through the full height of the frame. The clay fried-egg sun is half-visible at the very bottom edge, lighting everything from below, shadows stretching upward. XOLO floats in the upper-middle of the frame, close to the lens, facing the camera, half-lidded bored eyes into the lens, galaxy third eye glowing. One faint hairline crack runs across the invisible glass. Cosmic purple and axolotl pink sky.
-```
-
-**KF02 · Deprem · Dikey sıçrama**
-```
-Vertical 9:16, wide, 24mm feel. The whole plaza caught mid-jolt, everything displaced upward. The sun at 20% of the frame height with a faint vertical smear below it, as if it skipped. TEKO mid-tumble down the pyramid stairs in the lower half, limbs splayed, feathers flying, eyes bulging. Dust puffs from the stair edges. A second hairline crack appears near the top of the glass.
+Vertical 9:16, extreme close-up, eye level. TEKO's face pressed flat against the glass from inside, nose and one cheek squashed, a feather bent against the glass. Round patches of breath fog cloud the glass; he has just wiped a small clear peephole with his sleeve, and through it his huge bulging bloodshot eye stares straight into the lens. Sunny Aztec pyramid top soft behind him. His face sits in the upper-middle of the frame.
 ```
 
-**KF03 · Dikey dünya yasası · Kenara çarpma**
+**KF02 · Yeni sezon · Kayıtsız tanık**
 ```
-Vertical 9:16, medium shot, eye level, morning light. TEKO squashed flat against the left edge of the frame as if it were a pane of glass, his cheek, palm and feathers pressed and distorted against the invisible wall, sliding down. XOLO floats calmly in the center, glancing down toward the bottom edge of the frame. The sun at 25% height. Strong vertical lines of the pyramid behind.
-```
-
-**KF04 · Yara · Hiç batmayan güneş**
-```
-Vertical 9:16, medium shot, stone office. A tall narrow window in the upper half of the frame, the clay sun climbing inside it at 35% height. SUN GOD sits below the window at his desk, sipping cacao, eyes heavy, not looking at the sun. TEKO in the lower foreground, back to camera, jaw dropped, looking at the Sun God. Morning light falls diagonally down from the window.
+Vertical 9:16, medium shot. XOLO floats in the center of the frame, half-lidded bored eyes on the camera, galaxy eye spinning. Below him, TEKO is falling out of the bottom of the frame, arms up, a fogged face-print left on the glass where he was. The world is caught mid-jolt, slightly smeared upward.
 ```
 
-**KF05 · Tutulma · Güç ilişkisi**
+**KF03 · Knock knock · Camdaki titreşim**
 ```
-Vertical 9:16, wide static shot of the plaza. A giant photorealistic human thumb enters from the bottom edge and presses flat against the glass, its tip covering the sun at 45% height; fingerprint ridges squash against the glass. The plaza plunged into cold blue shadow, cold screen light leaking around the thumb. TEKO, townspeople and birds frozen mid-motion. The thumb fills the lower half of the frame.
-```
-
-**KF06 · Dikey gösteri · İnsan kulesi**
-```
-Vertical 9:16, low angle from the ground, 20mm feel, bright late-morning light. Clay townspeople standing on each other's shoulders in a tall wobbling human tower that fills the full height of the frame, each one leaning a different way. At the very top, TEKO dances in an awkward frantic pose, one leg up, arms flung, desperate grin. Sun at 60% height just beside the tower.
+Vertical 9:16, close-up. TEKO's knuckles rap on the glass from inside; three circular ripple rings spread across the invisible glass, catching the light. His face behind his fist, eyebrows up, waiting for an answer. Xolo out of focus beside him.
 ```
 
-**KF07 · Gizem anonsu · Fazla yakın**
+**KF04 · Donma · Planlı duraklama**
 ```
-Vertical 9:16, extreme close-up, the SUN GOD leaning into the lens, his face filling the middle of the frame, the sun-disc headdress cut off by the top edge, heavy eyelids, deadpan, cacao cup raised near his chin, steam curling. TEKO's hands visible at the bottom edge, pushing his belly forward. Harsh noon light from above.
-```
-
-**KF08 · Öğle · Yukarıya bağlanmak**
-```
-Vertical 9:16, low angle, pyramid top at high noon, the sun at the very top of the frame. TEKO stands on the top step with one arm still extended upward after a throw; a rope runs from his feet straight up and out through the top edge of the frame, pulled taut, caught on something unseen above. XOLO floats beside him, arms crossed, expressionless. Short hard noon shadows.
+Vertical 9:16, medium shot. TEKO holds one finger up toward the camera, eyes wide, mid-request. Behind him everything is frozen: a bird stopped mid-flap, a feather suspended in the air, XOLO caught mid-blink with one eye half shut. A perfectly still, slightly absurd tableau.
 ```
 
-**KF09 · Ters açı · Kukla kim?**
+**KF05 · Sun God girer · Gecikmeli kakao**
 ```
-Vertical 9:16, reverse angle from inside the world looking out through the glass. Beyond the glass: a dark bedroom at night, a person lying on their back in bed holding the phone above their face, lit only by cold blue-white screen light, their blurred giant eye filling the upper half. In the lower foreground, XOLO floats seen from behind, small, facing the eye, gills silhouetted against the glow. Faint smudges and cracks on the glass.
-```
-
-**KF10 · Kaos · Thumbnail anı**
-```
-Vertical 9:16, wide shot. The giant photorealistic thumb drags upward across the glass from the bottom edge, the whole plaza stretched and smeared upward with it. The sun is dragged toward the top edge. A snapped rope whips through the air. Pyramid tiers break into flying stone blocks. TEKO clings to a sliding stone block in the middle of the frame, terrified. XOLO floats calmly, unmoved. Spiderweb cracks radiate from the thumb.
+Vertical 9:16, medium-wide. SUN GOD at the edge of the pyramid top, holding a painted jug; a stream of cacao has just splashed down onto his sandals, brown droplets mid-air. He glares straight at the camera, unimpressed. TEKO in the foreground, pointing at the lens, delighted.
 ```
 
-**KF11 · Sıradaki video · Palet çarpışması**
+**KF06 · Temas · Camın iki yüzü**
 ```
-Vertical 9:16, high angle over TEKO's shoulder as he leans over the broken plaza edge. From the bottom edge of the frame, the top of another world rises in: a glossy, candy-pastel, shiny plastic dessert landscape, perfectly smooth, over-bright, sugary pink and mint. The clay world in the upper half is warm, textured and cracked; the world in the lower half is slick and sterile. Teko's face lit pink from below. Sun at 65% height.
-```
-
-**KF12 · İlk iş günü · Çaba**
-```
-Vertical 9:16, low angle, medium shot. SUN GOD braces both hands against the glossy pastel edge rising below him and pushes it down with his whole body, belly pressed forward, face red and sweating, feathers trembling, eyes squeezed shut. His cacao cup lies tipped over beside his foot. Afternoon light, sun at 55% height.
+Vertical 9:16, close-up, eye level, center of the frame. A charcoal circle drawn on the inside of the glass, slightly mirrored and smudged. From outside, a giant photorealistic human thumb presses into the circle, fingerprint ridges flattened against the glass, cold blue light. From inside, TEKO presses his small clay palm against the same spot, his face tiny and amazed beside it. Warm light on one side of the glass, cold on the other.
 ```
 
-**KF13 · Yalvarış · İzolasyon**
+**KF07 · Eğilme · Kutudaki misketler**
 ```
-Vertical 9:16, close-up, eye level, 85mm feel. TEKO looking straight into the camera, quiet, small, eyes wet and bloodshot, lips pressed together, hands clasped under his chin. Warm amber golden-hour light from low on the side, dust in the air, broken stones out of focus behind. A crack on the glass passes close to his face.
-```
-
-**KF14 · İlk gün batımı · Duygusal doruk**
-```
-Vertical 9:16, from behind and slightly above the SUN GOD sitting on the pyramid steps, cacao cup resting in his lap, his huge sun-disc headdress silhouetted. Below him, in the lower fifth of the frame, the clay fried-egg sun sinks toward the bottom edge in deep crimson and gold. His long shadow and the shadows of the steps stretch upward through the frame. Empty plaza, warm haze. Stillness. A single tear catches the light on his cheek in profile.
+Vertical 9:16, the whole world tilted about 15 degrees. Everything has slid into the bottom-left corner and piled against the invisible left wall: TEKO squashed under the SUN GOD's belly, loose stones, feathers and a cacao cup heaped together. XOLO floats calmly in the empty upper part of the frame, untouched, gills drifting.
 ```
 
-**KF15 · Alacakaranlık · Son espri ve döngü**
+**KF08 · Kuşku · Yeni tanrı**
 ```
-Vertical 9:16, extreme close-up, eye level. XOLO floats close to the glass, face in the upper-middle of the frame, half-lidded flat eyes looking straight into the lens, galaxy eye spinning slowly. Behind and below him, the last sliver of the sun disappears below the bottom edge; violet dusk. Several cracks on the glass around his face.
+Vertical 9:16, medium shot. SUN GOD rubbing his lower back with one hand, squinting suspiciously at the camera, head tilted. XOLO floats beside him, arms crossed, flat expression. Behind them, faint smudges and a charcoal circle remain on the glass.
 ```
 
-**Döngü kontrol karesi (KF01b):** KF01'in birebir aynısı, tek fark camda iki çatlak olması. CapCut'ta son kare olarak kullanılır.
+**KF09 · Ayna öncesi · Parmak şıklatma**
+```
+Vertical 9:16, medium shot. XOLO mid-snap, two fingers just clicked, a tiny puff of dust at his fingertips. The light in the world is already half-gone, draining from the edges toward the center; TEKO leans close to the glass, eyes wide, ready to see. One frame before total darkness.
+```
+
+**KF10 · Çatlak · Dışarı çıkma isteği**
+```
+Vertical 9:16, close-up. TEKO's two clay palms flat against the glass, fingers spread; white cracks spread outward from under his hands like frost. His face between his hands, determined, jaw set. The world behind him is smeared upward as the thumb drags. Harsh white light.
+```
+
+**KF11 · Kırılma · Lense uzanan el**
+```
+Vertical 9:16, forced perspective toward the lens. The glass has shattered in the center into a jagged hole. TEKO's clay arm pushes through the hole straight at the camera, his open hand huge in the foreground, his face small and pleading behind it. Cold blue-white light pours in through the hole across the warm clay scene; warm clay dust drifts out toward the viewer. Glass shards suspended in the air.
+```
+
+**KF12 · Dönüşüm · Kile dönen başparmak**
+```
+Vertical 9:16, macro. A real photorealistic human thumb touches the tip of TEKO's clay finger. Starting at the point of contact, the thumb is turning into clay: a sharp, irregular boundary moves down the thumb, real skin on one side, matte sculpted clay on the other; the fingerprint becomes carved grooves and a crimson step-fret pattern creeps across the clay part.
+```
+
+**KF13 · Düşüş · Akışa kayboluş**
+```
+Vertical 9:16, wide. The whole world smeared upward in a fast stroke. TEKO, both hands clutching the half-clay thumb, is yanked out through the hole and falls past the bottom edge of the frame, legs kicking, mouth wide. Shards of glass and feathers spin around him. XOLO and SUN GOD small above, watching.
+```
+
+**KF14 · Sonrası · Eksik biri**
+```
+Vertical 9:16, medium shot, eye level. A jagged hole in the glass in the center of the frame, a thin shaft of cold blue light falling through it onto the dusty pyramid top. XOLO and SUN GOD side by side, both looking down toward the bottom edge of the frame. Dust settling, a single turquoise feather drifting down. Quiet.
+```
+
+**KF15 · Son espri · Döngüden önce**
+```
+Vertical 9:16, extreme close-up. XOLO floats right up to the cracked glass, face in the upper-middle of the frame, half-lidded flat eyes looking straight into the lens. At the very bottom edge of the frame, a tiny clay hand with turquoise bracelets grips the edge.
+```
 
 ---
 
-## L · Seslendirme senaryosu
+## M · Seslendirme senaryosu
 
 Ses tipleri EP03'le aynı: TEKO hızlı, gergin ve enerjik; XOLO derin, yavaş, sıkılmış ve düz; SUN GOD yavaş, huysuz ve yorgun.
 
 | Zaman | Karakter | Replik | Yorum |
 |---|---|---|---|
-| 00:02 | XOLO | "Don't swipe. You'll kill the sun." | Doğrudan izleyiciye; hiç vurgu yok, tehdit değil bilgi |
-| 00:08 | TEKO | "Earthquake!" | Yuvarlanırken |
-| 00:10 | XOLO (O.S.) | "Thumb." | Düzeltir gibi |
-| 00:14 | TEKO | "There's no left?!" | Yüzü cama yapışık, boğuk |
-| 00:16 | XOLO | "Only up. Only down." | Yavaş, iki ayrı cümle |
-| 00:20 | SUN GOD | "Four billion days. Never once a sunset." | Hiç dramatize etmeden; bölümün yarası bu replikte |
-| 00:27 | TEKO | "It paused us." | Fısıltı |
-| 00:31 | TEKO | "Stay! We have content!" | Bağırarak, kule sallanırken |
-| 00:37 | SUN GOD | "Watch till the end. Something... happens." | Monoton, ezberlenmiş gibi |
-| 00:41 | SUN GOD | "Probably." | İsteksiz; ama bu sefer doğru söylüyor |
-| 00:44 | TEKO | "Anchored!" | Gururlu |
-| 00:46 | XOLO | "To what?" | Düz |
-| 00:50 | XOLO | "You think you're holding the phone." | Yavaş; bölümün en karanlık repliği |
-| 00:56 | TEKO | "NOT YET!" | Çığlık |
-| 01:02 | TEKO | "Is that... a cooking video?" | Dehşet |
-| 01:08 | SUN GOD | "I... am... working!" | Zorlanarak |
-| 01:14 | TEKO | "Please. He's never seen one." | Küçük, sessiz; Teko'nun nadir kullanılan sessiz tonu (EP03 notu) |
-| 01:21 | SUN GOD | "Huh." | Tek nefes; şaşkınlık ve huzur |
-| 01:25 | XOLO | "Go ahead. Swipe." | Düz |
-| 01:28 | XOLO | "We'll rebuild." | Bir saniyelik sessizlikten sonra; belli belirsiz sıcaklık |
+| 00:03 | TEKO | "Don't scroll. I can see you." | Yüzü cama yapışık; boğuk, heyecanlı |
+| 00:08 | XOLO | "New season. They still scroll. Be interesting." | Düz; üç ayrı cümle |
+| 00:13 | TEKO | "Knock knock." | Neşeli |
+| 00:16 | TEKO (fısıltı) | "They're supposed to say 'who's there.'" | Kırgın, Xolo'ya |
+| 00:20 | TEKO | "Tap the screen. Once." | Ciddi, tek parmak havada |
+| 00:25 | TEKO | "You FROZE us!" | Hayranlık |
+| 00:28 | SUN GOD | "Spilled my cacao. Rude." | Huysuz |
+| 00:31 | TEKO | "Put your thumb here." | Heyecanlı |
+| 00:35 | TEKO | "Hi." | Minicik |
+| 00:37 | XOLO | "Now tilt your phone." | Düz |
+| 00:40 | TEKO | "OTHER way!" | Ezilmiş, boğuk |
+| 00:43 | SUN GOD | "A new god with one finger." | Kuşkulu, kıskanç |
+| 00:46 | XOLO | "And no attention span." | Düz |
+| 00:49 | TEKO | "Let me see you." | Sakin |
+| 00:51 | TEKO (O.S.) | "Oh." / "You look tired." | Karanlıkta; hayret, sonra içten |
+| 00:53 | XOLO (O.S.) | "They all do." | Düz |
+| 00:55 | TEKO | "I'm coming out." | Kararlı |
+| 00:58 | XOLO | "Bad timing." | Düz |
+| 01:02 | TEKO | "Grab my hand!" | Bağırarak |
+| 01:09 | SUN GOD | "Now it's in the show." | Dehşet |
+| 01:14 | TEKO | "Waaaait—" | Uzaklaşan çığlık |
+| 01:19 | SUN GOD | "...Where did he go?" | Şaşkın |
+| 01:21 | XOLO | "Your other videos." | Kameraya, düz |
+| 01:25 | XOLO | "If you find him..." / "don't swipe." | Bir saniyelik sessizlikle |
 
 ---
 
-## M · Müzik ve ses efekti planı
+## N · Müzik ve ses efekti planı
 
-**Omurga:** Bölümün müziği bir günün sesi. Şafakta tek bir kuş ve alçak bir uğultuyla açılıyor, öğlende davullarla doruğa çıkıyor, gün batımında ağır bir koro uğultusuna dönüşüyor. İçerideki sesler sıcak ve akustik; dışarıdan gelen her şey (cam gıcırtısı, kaydırma, sıradaki videonun jingle'ı) dijital ve yapay.
+**Omurga:** Bu bölümde ses tasarımı da camı kırıyor. Önce yalnızca içerideki sesler var. Sonra izleyicinin dünyasının sesleri camdan sızmaya başlıyor: telefona vurulan tırnak, dokunma, oda ambiyansı. Cam kırıldığında iki dünyanın sesi birbirine karışıyor.
 
 | Zaman | Müzik | Ses efekti |
 |---|---|---|
-| 00:00–00:06 | Yok | Alçak uğultu, tek bir şafak kuşu |
-| 00:06–00:12 | Ahşap davul darbesi | Lastik gerilmesi, taş gürlemesi, ince cam çatlaması |
-| 00:12–00:18 | Kısa bir flüt "düşme" motifi | Cama çarpma "tonk"u, gıcırdayan kayma |
-| 00:18–00:24 | Yok | Kakao yudumu; sessizlik bilinçli |
-| 00:24–00:30 | Kesilir | Bütün sesler kesilir; dışarıdan buzdolabı uğultusu |
-| 00:30–00:42 | Hızlı, panik bir davul ritmi; ardından ucuz bir gerilim akoru | Sallanan kule gıcırtısı |
-| 00:42–00:48 | Gergin bir drone | İp ıslığı, yukarıdan gelen tuhaf bir "tık" |
-| 00:48–00:54 | Drone kesilir | Boğuk oda ambiyansı |
-| 00:54–01:00 | Davul crescendo | Deprem, cam çatlakları, ip kopma sesi |
-| 01:00–01:12 | Yapay neşeli jingle sızar, içerideki davullarla çatışır, sonra bastırılır | Plastik gıcırtısı, zorlanma sesleri |
-| 01:12–01:18 | Tek bir kil flüt notası | Sessizlik |
-| 01:18–01:24 | Seramik çanlar ve ağır bir koro uğultusu: bölümün tek "güzel" müziği | Cırcır böcekleri, uzak su sesi |
-| 01:24–01:30 | Koro söner | Sessizlik; döngü noktasında Sahne 1'in uğultusu ve şafak kuşu kesintisiz başlar |
-
-**Döngü kuralı:** 01:30'daki son ses ile 00:00'daki ilk ses aynı olmalı. Shorts başa sardığında gün batımının sessizliğinden şafak kuşuna geçiş kesintisiz duyulmalı.
+| 00:00–00:06 | Yok | Camda nefes, kumaşın cama sürtünmesi; çok yakın mikrofon |
+| 00:06–00:12 | Ahşap davul darbesi | Lastik gerilmesi, düşüş "pof"u |
+| 00:12–00:18 | Yok | **Gerçek bir telefon ekranına vurulan tırnak sesi**; izleyici sesi kendi elinde hissetmeli |
+| 00:18–00:24 | Oyunbaz bir kil flüt motifi; donmada kesilir | Donmada mutlak sessizlik |
+| 00:24–00:30 | Motif geri gelir | Şapırtı |
+| 00:30–00:48 | Oyun müziği: kil flüt ve ahşap perküsyon | Kömür gıcırtısı, cam basıncı, kayan taşlar, misket takırtısı |
+| 00:48–00:54 | Yok | Parmak şıklatma; siyahta yalnızca sesler ve çok hafif bir oda uğultusu |
+| 00:54–01:00 | Alçak bir drone yükselir | Cam çatırtısı, deprem |
+| 01:00–01:06 | Drone zirvede kesilir | Cam patlaması; delikten **izleyicinin odasının sesi** girer: buzdolabı uğultusu, uzak bir trafik |
+| 01:06–01:12 | Yok | Islak kil, seramik çatırtısı |
+| 01:12–01:18 | Yok | Kaydırma "fışş"ı, uzaklaşan çığlık |
+| 01:18–01:30 | Yok | Delikten ıslık çalan rüzgâr; döngüde Sahne 1'in nefes sesi kesintisiz başlar |
 
 **Mix kuralı:** Diyalog her zaman en üstte. Müzik, diyalog sırasında yaklaşık −12 dB aşağı çekilir (tahmin; kulakla kontrol edilmeli).
 
 ---
 
-## N · CapCut kurgu planı
+## O · CapCut kurgu planı
 
 Proje 1080×1920, 24 fps olarak açılır ve toplam süre tam 01:30:00.
 
 1. Klipleri V1'e sırayla diz. 6 saniyelik klip kullanılıyorsa her klibi tam 6 saniyede kes.
-2. **Güneş kontrolü:** Her klipte güneşin yüksekliğini E bölümündeki tabloyla karşılaştır. Video modelleri güneşi kolayca yanlış yere koyar. Sapma büyükse klibi yeniden üret ya da güneşi CapCut'ta maske ve konum animasyonuyla düzelt.
-3. **Shorts güvenli alanı:** CapCut'ta 9:16 önizlemenin üzerine Shorts arayüz şablonu (alt başlık alanı, sağ buton sütunu) koy ve yüzlerin bu alanların dışında kaldığını kontrol et.
-4. **Döngü kontrolü:** Son kare (KF01b) ile ilk kareyi (KF01) yan yana koy. Kompozisyon, ışık ve Xolo'nun konumu aynı olmalı; tek fark fazladan bir çatlak. Fade kullanma; kesme sert olmalı.
-5. **Sahne 2'deki sıçrama:** Video modeli dünyanın yukarı sıçramasını iyi üretmezse, bütün kareye 4–6 karelik bir yukarı kaydırma ve geri yaylanma ekle. Bu, izleyicinin kendi kaydırma hareketine benzediği için dikey formatta özellikle iyi okunur.
-6. **Sahne 5'teki donma:** Başparmak güneşi örttüğü anda 1 karelik bir freeze-frame uygula.
-7. **Sahne 10:** Dünyanın yukarı sürüklenmesi de CapCut'ta konum animasyonuyla güçlendirilebilir: kareyi 8–10 karede yüzde 15–20 yukarı it, geri bırak.
-8. Diyalogları L bölümündeki zamanlara göre yerleştir.
+2. **Sahne 4 donması (00:22–00:23):** 24 karelik (1 saniye) bir freeze-frame koy. Sesi tamamen kes.
+3. **Sahne 7 eğilmesi:** Bütün kareyi 6–8 karede 12–15 derece döndür. Köşelerde boşluk kalmaması için kareyi yaklaşık %20 büyüt. "OTHER way!" repliğinde dönüşü 2–3 kare daha artır, sonra Sahne 8'in başında geri döndür.
+4. **Sahne 9 siyahı (yaklaşık 00:50–00:54):** Tam siyah (#000000) bir katman koy; vinyet, gren ya da logo olmasın. Export'ta siyahın siyah kaldığını telefonda kontrol et.
+5. **Sahne 12 dönüşümü:** Video modeli başparmağın kile dönüşmesini iyi üretmezse, gerçek başparmak ve kil başparmak plakalarını ayrı üret ve CapCut'ta parmak ucundan başlayan, aşağı yürüyen bir maskeyle birleştir.
+6. **Sahne 13 düşüşü:** Teko'nun alt kenardan çıkışını Shorts arayüz şablonuyla kontrol et; başlık alanının arkasında kaybolmalı.
+7. **Döngü:** Son kare ile ilk kare arasında fade kullanma. Son 4 karedeki küçük kil el, ilk karede olmamalı.
+8. Diyalogları M bölümündeki zamanlara göre yerleştir.
 9. Altyazı ekleme (otomatik altyazı kapalı). Logo veya filigran ekleme.
 10. Export: 1080×1920, 24 fps, MP4, yüksek bit hızı.
 
 ---
 
-## O–Q · YouTube paketi
+## P · YouTube paketi
 
-**O. Başlık**
-- **A (önerilen, 47 karakter):** The Sun Has Never Set. Don't Swipe. | AZTEC 404
-- **B (65 karakter):** Every Time You Scroll, an Aztec Temple Collapses | AZTEC 404 S2E1
+**Başlık**
+- **A (önerilen, 41 karakter):** He Can See You. Don't Scroll. | AZTEC 404
+- **B (42 karakter):** He Fell Out of Your Phone | AZTEC 404 S2E1
 
-A, bölümün yeni duygusal kancasını kullanıyor ve bir soru açıyor: neden hiç batmadı? B, Konsept Havuzu'ndaki orijinal hook.
-
-**P. Açıklama**
+**Açıklama**
 ```
-Every video is one day in the Aztec universe. The sun rises when you start watching and sets when the video ends.
+Don't scroll. He can see you.
 
-Nobody has ever stayed for the sunset.
+Season 2 opens with a crack in the screen. Teko has found the glass between his world and yours, and he has questions. Knock knock. Tap the screen. Tilt your phone. Let him see you.
 
-The Sun God has lived four billion days and never seen one. Teko has ninety seconds to change that. Your thumb has other plans.
+Then the glass breaks.
+
+If you find him in your other videos — don't swipe.
 
 AZTEC 404 is an original animated comedy series by MOZHE STUDIO — set inside the Fifth Sun, a glitchy cosmic reality run by exhausted gods, a nihilistic axolotl and one apprentice who should never touch anything.
 
 The series is inspired by Aztec mythology. Characters, technology and events are fictional.
 
-Go ahead. Swipe. We'll rebuild.
-
 #AZTEC404 #AnimatedShort #DarkComedy
 ```
 
-**Q. Hashtag'ler ve etiketler**
+**Sabitlenmiş yorum (kanal tarafından):**
 ```
-#AZTEC404 #MozheStudio #Shorts #AnimatedShort #AdultAnimation #DarkComedy #AbsurdHumor #SurrealAnimation #ClayAnimation #StopMotionStyle #3DAnimation #FourthWall #Doomscrolling #AttentionEconomy #Sunset #TechSatire #Satire #AztecMythology #Mythology #Mesoamerica #Axolotl #AncientGods #FunnyAnimation #IndieAnimation #ShortFilm #AnimatedSeries #Season2 #Meta #Wholesome #Existential
+Teko is still waiting. Knock knock. 👇
+```
+
+**Hashtag'ler**
+```
+#AZTEC404 #MozheStudio #Shorts #AnimatedShort #AdultAnimation #DarkComedy #AbsurdHumor #SurrealAnimation #ClayAnimation #StopMotionStyle #3DAnimation #FourthWall #BreakingTheFourthWall #Interactive #TapTheScreen #Doomscrolling #TechSatire #AztecMythology #Mythology #Mesoamerica #Axolotl #AncientGods #FunnyAnimation #IndieAnimation #ShortFilm #AnimatedSeries #Season2 #SeasonPremiere #Meta #FindTeko
 ```
 
 **YouTube Studio etiketleri:**
 ```
-aztec 404, mozhe studio, every scroll, the sun has never set, fourth wall animation, doomscrolling satire, attention economy, shorts about shorts, vertical animation, aztec mythology animation, clay animation style, 3d animated short, dark comedy animation, adult animation short, surreal animation, aztec gods, sun god, axolotl, animated series season 2
+aztec 404, mozhe studio, every scroll, he can see you, breaking the fourth wall, interactive short, tap the screen, fourth wall animation, doomscrolling satire, shorts about shorts, vertical animation, aztec mythology animation, clay animation style, 3d animated short, dark comedy animation, adult animation short, aztec gods, axolotl, season 2 premiere, find teko
 ```
+
+---
+
+## Q · Bölümler arası etkileşim planı
+
+v3'ün etkileşimi yalnızca bu bölümde kalmıyor; Sezon 2'nin ilk bölümlerine yayılıyor. Hepsi ucuz ve üretimi zorlamayan küçük eklemeler.
+
+| İplik | Bu bölümde | Sonraki bölümlerde |
+|---|---|---|
+| **Knock knock** | Teko şakayı başlatıyor, cevap alamıyor; sabitlenmiş yorum izleyicileri "Who's there?" yazmaya çağırıyor | S2E02'nin soğuk açılışında Teko yorumları "duymuş" gibi şakanın devamını getiriyor. Esprinin sonu önceden yazılmalı (henüz yazılmadı). |
+| **Teko'yu bul** | Teko izleyicinin akışına düşüyor | S2E02, S2E03 ve S2E04'te kadrajın bir köşesine 1–2 saniyelik, küçük bir Teko silüeti gizleniyor. İzleyiciler yorumlarda zaman kodu paylaşıyor. Topluluk sekmesinde "Did you find him?" gönderisi. |
+| **Teko'nun dönüşü** | Döngüde Teko camın arkasında, sanki geri dönmüş gibi | S2E02 Teko'nun alt kenardan, delikten geri tırmanmasıyla açılıyor. Kanon: Teko geri döndü ama camdaki delik kaldı. |
+| **Kil başparmak** | İzleyicinin başparmağı kile dönüyor: "Now it's in the show." | İleride izleyici, dizinin "görünmez karakteri" olarak kullanılabilir. Sezon boyunca en fazla bir kez daha. |
 
 ---
 
 ## R · Thumbnail kontrolü ve revizyon
 
-**Mevcut thumbnail'ın kontrolü (v1'den korunuyor):**
+**Mevcut thumbnail'ın kontrolü:**
 
 | Kontrol | Durum | Not |
 |---|---|---|
 | Teko | ✅ Modele uygun | Kafatası plakası, turkuaz tüyler, yüz boyası ve kızıl poncho doğru |
-| Xolo | ❌ Karakter dışı | Öfkeyle kükrüyor. Karakter sayfasında öfke "Sinirli (pek değil)" olarak işaretli; Xolo'nun markası kayıtsızlığı. |
+| Xolo | ❌ Karakter dışı | Öfkeyle kükrüyor; karakter sayfasında öfke "Sinirli (pek değil)" olarak işaretli |
 | Sağ üstteki figür | ❌ Modelden kopmuş | Sun God olarak düşünüldüyse güneş diski başlığı, çıplak göbek, spiral boya ve kakao fincanı yok |
 | Renk | ⚠️ Paletin dışında | Camgöbeği şimşekler Style Lock'taki "no neon" kuralıyla çelişiyor |
-| Başparmak | ✅ Uygun | Gerçekçi insan başparmağı, E bölümündeki kuralla örtüşüyor |
+| Başparmak ve kırık cam | ✅ Uygun, v3'le de örtüşüyor | Kırık telefon camı fikri v3'ün tam merkezinde |
 | Hiyerarşi | ⚠️ Çok fazla odak | Üç karakter, piramit, şimşekler, çatlaklar ve oklar aynı anda dikkat çekiyor |
 | Yazı | ⚠️ Risk | Başlık görselin içinde üretilmiş; Canva'da sonradan eklemek daha güvenli |
-| v2 hikâyesi | ⚠️ Eskidi | Thumbnail v1'in fikrini (çöken tapınak) anlatıyor; v2'nin kancası güneşin hiç batmaması |
 
-**v2 thumbnail prompt'u (EN):** Tek bir güçlü fikir: başparmak, batmak üzere olan güneşin hemen üzerinde. Sun God güneşi koruyor.
+**v3 thumbnail prompt'u (EN):** Tek fikir: Teko'nun eli kırık camdan izleyiciye uzanıyor.
 ```
-Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcrafted stop-motion materials. Lower third: the clay fried-egg sun sinking in deep crimson and gold at the bottom of the frame; the short rotund Sun God with a huge sun-disc headdress, bare belly with crimson spirals and heavy-lidded tired eyes, wraps both arms around the sun protectively, eyes wide with fear, looking up. Upper half: a giant photorealistic human thumb descending toward him from above the glass, cold blue-white screen glow, a single crack forming on the glass under its tip; the only non-clay object. Small in the upper corner: a chubby pink floating axolotl with a galaxy third eye, calm and bored. Sunset palette: crimson, antique gold, cosmic purple, obsidian black. Clean empty space in the top fifth for a title. No text, no letters, no logos, no watermark, no neon, no lightning.
+Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcrafted stop-motion materials. The viewer's phone screen glass has shattered in the center into a jagged hole, cracks radiating to the edges. Through the hole, a skinny apprentice with an oversized head, huge bulging bloodshot eyes, buck teeth and a turquoise feather headdress with a gold skull plaque pushes his clay arm straight out toward the viewer, his open hand huge in forced perspective, his face behind it amazed and pleading. Cold blue-white light pours in through the hole; warm clay dust and glass shards drift out toward the viewer. Behind him, small and calm: a chubby pink floating axolotl with a galaxy third eye, half-lidded and bored. Series palette: obsidian black, turquoise, antique gold, crimson, axolotl pink. Clean empty space in the top fifth for a title. No text, no letters, no logos, no watermark, no neon, no lightning.
 ```
-
-**Not:** Başparmak gerçekte alttan girer. Thumbnail'da yukarıdan inmesi bilinçli bir istisna: tek karede tehdidi en hızlı okutan kompozisyon bu.
 
 ---
 
 ## S–T · Devamlılık ve kalite kontrol
 
 **S. Series bible için devamlılık güncellemesi**
-- **Kanon:** S02 EP01, EVERY SCROLL. Her video Beşinci Güneş'in bir günü; güneş videonun başında doğuyor, sonunda batıyor. Bu bölüme kadar güneş hiç batmadı. Sun God ilk gün batımını bu bölümde izledi.
-- **Dikey dünya yasası:** Sağ ve sol yok; üst kenar önceki video, alt kenar sıradaki video. Bu kural seri boyunca geçerli olabilir ve ileride başka bölümlerde kullanılabilir (örneğin önceki videodan sarkan bir ip, alttan sızan bir sonraki video).
-- **Görsel dil kuralı:** Dünyanın sınırı bir ekran camı; cam yalnızca dokunulduğunda görünür. Başparmak serideki tek kil olmayan nesne.
-- **Karakter gelişimi:** Sun God, Sezon 1'deki arkını sürdürüyor ve ilk kez bir şey için çalışıp karşılığını görüyor ("Huh."). Teko'nun sessiz tonu ikinci kez kullanıldı (Sahne 13); nadir kalması gerekiyor.
-- **Açık iplik:** Kaydırılıp geçilen videoların Mictlan'a gittiği ima edildi (Sahne 3, Xolo'nun aşağı bakışı). MICTLAN karakteriyle ileride açılabilir.
-- **4. duvar bütçesi:** Bölümün tamamı dördüncü duvarı yıkıyor. Sezonun kalanında dördüncü duvar uzun süre kullanılmamalı.
+- **Kanon:** S02 EP01, EVERY SCROLL. Dördüncü duvar artık çatlak; Sezon 1 finalinde SOL-6'nın çöküşünden kalan bir iz olarak okunabilir. Teko camı kırdı ve izleyicinin akışına düştü. Camdaki delik kalıcı.
+- **Görsel dil kuralı:** Dikey dünya yasası, cam ve başparmak. Başparmak serideki tek kil olmayan nesne; bu bölümde bir kez kile döndü.
+- **Karakter gelişimi:** Teko ilk kez kendi dünyasının dışını merak ediyor ve dışarı çıkıyor. Bu, Sezon 1'de kazara düğmelere basan Teko'dan bilinçli olarak sınırı geçen bir Teko'ya geçiş.
+- **Açık iplikler:** Knock knock esprisinin sonu, "Teko'yu bul" oyunu, Teko'nun S2E02'deki dönüşü.
+- **4. duvar bütçesi:** Bölümün tamamı dördüncü duvarı yıkıyor. Sezonun kalanında yalnızca Q bölümündeki küçük iplikler kullanılmalı.
 
 **T. Kalite kontrol**
 
 | Kontrol | Durum | Not |
 |---|---|---|
-| Açılış ilk 3 saniyede dikkat çekiyor mu? | Evet | "Don't swipe. You'll kill the sun." hem tehdit hem soru |
-| Dikey format fikrin parçası mı? | Evet | Dikey dünya yasası, güneş = ilerleme çubuğu, dikey kamera dili |
+| Açılış ilk 3 saniyede dikkat çekiyor mu? | Evet | Camdaki yüz ve "I can see you" |
+| Sezon açılışı olarak çalışıyor mu? | Evet | Üçlü ilk 30 saniyede tanıtılıyor; Sezon 1 finaline bağ var; sezona iplik atıyor |
+| Etkileşim hissi var mı? | Evet | Beş doğrudan istek, her biri farklı bir duyu ya da hareket; hepsi izleyici yapsa da yapmasa da çalışıyor |
+| Duygusallık dozu | Düşük | Tek yumuşak an "You look tired"; hemen Xolo'nun düz "They all do"su ile kesiliyor |
 | Hikâye 90 saniyeye sığıyor mu? | Evet | 15 × 6 sn |
-| Her replik sahnesine sığıyor mu? | Evet, bir istisnayla | Sahne 7'deki "Probably." sıkışık; gerekirse Sahne 8'in başına kaydırılabilir |
-| Duygusal çekirdek var mı? | Evet | Sun God'un ilk gün batımı; izleyicinin izlemeye devam etmesi hikâyenin mutlu sonu |
+| Her replik sahnesine sığıyor mu? | Evet, bir istisnayla | Sahne 9'da dört replik ve bir şıklatma var; siyah 4 saniyeyi geçerse Sahne 10'un ilk saniyesine taşabilir |
 | Karakterler tutarlı mı? | Evet | EP03'teki karakter kilitleri kullanılıyor |
-| Bir sahnede en fazla 3 karakter | Evet | Başparmak ve figüranlar sayılmıyor |
-| Güneşin konumu tutarlı mı? | Test edilmeli | Video modelleri güneşi kaydırabilir; CapCut'ta kontrol (N.2) |
-| Döngü çalışıyor mu? | Test edilmeli | KF01 ve KF01b'nin aynı kompozisyonu tutması model tutarlılığına bağlı |
-| Shorts arayüz güvenli alanı | Test edilmeli | Değerler tahmini; telefonda önizlenmeli |
+| Bir sahnede en fazla 3 karakter | Evet | Başparmak sayılmıyor |
+| Dokunma ile duraklatma | Test edilmeli | Platforma göre değişiyor (E bölümü) |
+| Siyah karede yansıma | Test edilmeli | Loş odada, parlak ekranlı telefonda denenmeli |
+| Başparmağın kile dönüşmesi | Test edilmeli | Model başaramazsa CapCut maskesiyle (O.5) |
+| Döngü | Test edilmeli | KF01 ile son karenin geçişi telefonda izlenmeli |
 | Prompt'lar yazısız mı? | Evet | Hepsinde açık "no text" negatif listesi var |
-| Basılmayan düğme bağımlılığı | Kaldırıldı | v2'de düğme kullanılmıyor |
-| ORA durumu | Açık | EP03 kararı bekliyor |
+| Bölüm numarası | Varsayım | S02E01 olarak yazıldı; S01E02 kastedildiyse 0 bölümündeki nota bak |
