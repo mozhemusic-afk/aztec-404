@@ -2,6 +2,8 @@
 
 **Kaynaklar:** EP03 Üretim Paketi (PDF), Sun God, Xolo ve Teko karakter sayfaları, S02 EP01 thumbnail'ı.
 **Format:** Projeye uygun olarak 9:16, 1080×1920.
+
+> **Numara notu:** 3. bölüm artık DEATH NOT FOUND (EVERY SCROLL 2. bölüm oldu). Bu paketteki "EP03" etiketi, GODGPT'nin yeni yeri belirlenene kadar çalışma adı olarak kalıyor.
 **Bu belgenin amacı:** Üretim paketindeki prompt'ları referans görsellere göre kilitlemek, ORA'yı tasarlamak, bölümün color script'ini kurmak ve 15 keyframe prompt'unu üretime hazır hâle getirmek.
 
 ---
