@@ -485,7 +485,7 @@ Proje 1080×1920, 24 fps olarak açılır ve toplam süre tam 01:30:00.
 ## O–Q · YouTube paketi
 
 **O. Başlık**
-- **A (önerilen, 49 karakter):** The Sun Has Never Set. Don't Swipe. | AZTEC 404
+- **A (önerilen, 47 karakter):** The Sun Has Never Set. Don't Swipe. | AZTEC 404
 - **B (65 karakter):** Every Time You Scroll, an Aztec Temple Collapses | AZTEC 404 S2E1
 
 A, bölümün yeni duygusal kancasını kullanıyor ve bir soru açıyor: neden hiç batmadı? B, Konsept Havuzu'ndaki orijinal hook.
