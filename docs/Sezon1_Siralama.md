@@ -38,7 +38,7 @@
 
 Sıralamayı değiştirmek bunu çözmüyor: E04–E09 arasındaki altı bölümün dördünde (NEW FIRE UPDATE, SWIPE OF THE GODS, GODGPT, OUT OF OFFICE) punchline Sun God'da, ikisinde (SMOKING MIRROR, NINE LEVELS OF HOLD) başka birinde. Altı yere dört Sun God punchline'ı, ikisi yan yana gelmeden yerleştirilemiyor.
 
-**Önerim:** GODGPT'nin son repliğini değiştirmek. Örneğin bölüm, Sun God'un "Now that's a god." repliğinden sonra ORA'nın "No." cevabıyla değil, sırayı ters çevirip ORA'nın tek kelimesiyle bitebilir. Bu bir senaryo kararı; onaylarsan GODGPT paketinde ona göre güncellerim.
+**Önerim:** GODGPT'nin son repliğini ORA'ya vermek. Şu anki sıra: TEKO "Is it answering anything?" → ORA "No." → SUN GOD "Now that's a god." Sun God'un repliği öne alınıp bölüm ORA'nın tek kelimelik "No." cevabıyla bitebilir. Böylece punchline ORA'da olur. Bu bir senaryo kararı; onaylarsan GODGPT paketinde ona göre güncellerim.
 
 **2. Dördüncü duvar bütçesi.** Sezon planında dördüncü duvarı yalnızca iki bölüm yıkıyordu (B03 ve B10). Bu sıralamayla dört bölüm oluyor:
 
