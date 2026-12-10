@@ -417,7 +417,7 @@ Vertical 9:16, extreme close-up. XOLO floats right up to the cracked glass, face
 
 ## M · Seslendirme senaryosu
 
-Ses tipleri EP03'le aynı: TEKO hızlı, gergin ve enerjik; XOLO derin, yavaş, sıkılmış ve düz; SUN GOD yavaş, huysuz ve yorgun.
+Ses tipleri EP03'le aynı: TEKO hızlı, gergin ve enerjik; XOLO derin, yavaş, sıkılmış ve düz bir erkek sesi; SUN GOD yavaş, huysuz ve yorgun.
 
 | Zaman | Karakter | Replik | Yorum |
 |---|---|---|---|
