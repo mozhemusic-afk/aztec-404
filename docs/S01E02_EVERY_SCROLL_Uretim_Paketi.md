@@ -88,7 +88,7 @@ Short önceden kaydedilmiş bir video; izleyicinin ne yaptığını bilemez. Bu 
 ```
 VERTICAL WORLD: a 9:16 world that only extends up and down; the side edges of the frame are invisible glass walls.
 THE GLASS: an invisible glass plane at the front of the frame, the viewer's phone screen seen from inside; visible only where touched: breath fog, smudges, tap ripples, charcoal marks, cracks.
-THE SUN: the series' clay fried-egg sun, visible in the sky in every exterior shot (season continuity rule).
+THE SUN: the series' sun is a giant clay fried egg hanging in the sky: soft, wobbly cream-white rim with sculpted ripples, a plump glossy antique-gold yolk in the center, slightly off-round and handmade; no face, no rays, no glow halo. It is the only sun in the sky. (SUN LOCK, docs/Seri_Kurallari.md)
 THE THUMB: a giant photorealistic human thumb entering from the bottom edge, pressing against the glass from the viewer's side, real skin texture, fingerprint ridges, short clean nail, lit by a cold blue-white phone-screen glow; the only non-clay object in the image.
 ```
 
@@ -173,7 +173,7 @@ at the camera, suspicious.
 9. SAME
             TEKO
       Let me see you.
-Xolo snaps his fingers. The sun switches off.
+Xolo snaps his fingers. The fried-egg sun switches off like a lamp.
 TOTAL BLACK. Nothing on screen. Only voices.
             TEKO (O.S., awed whisper)
       Oh.
@@ -287,33 +287,33 @@ EP03'teki kullanım kuralları geçerli: 2. ve 3. parçada bir önceki parçanı
 
 ### PART 1 · THE GLASS · 00:00–00:30
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; THE SUN visible in the sky; camera moves only vertically. THE GLASS is visible only where touched.
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; whenever the sun is visible, it is THE SUN (clay fried egg); camera moves only vertically. THE GLASS is visible only where touched.
 CHARACTERS: [SUN GOD], [TEKO], [XOLO].
-OPENING FRAME: Extreme close-up of Teko's face pressed against the glass from inside, nose squashed flat, round patches of breath fog on the glass, sunny Aztec pyramid top behind him.
+OPENING FRAME: Extreme close-up of Teko's face pressed against the glass from inside, nose squashed flat, round patches of breath fog on the glass, the Aztec pyramid top in bright daylight behind him, the clay fried-egg sun in the sky above.
 [0-6s] Teko wipes a peephole in the fog with his sleeve, then freezes, bulging bloodshot eyes staring straight into the lens.
 [6-12s] Xolo rises into frame from below and floats beside Teko, bored; the whole world jolts upward and snaps back; Teko peels off the glass and drops out of the bottom of the frame.
 [12-18s] Teko climbs back into frame and knocks three times on the glass from inside with his knuckles; circular ripples spread across the glass; he waits, then leans to whisper to Xolo.
-[18-24s] Teko raises one finger toward the camera, eyebrows up, expectant; a bird flaps in the sky behind, a feather drifts down.
+[18-24s] Teko raises one finger toward the camera, eyebrows up, expectant; a bird flaps in the sky behind beneath the clay fried-egg sun, a feather drifts down.
 [24-30s] The Sun God stands at the edge of the pyramid top pouring cacao from a jug; the stream of cacao splashes onto his sandals; he glares at the camera.
 CLOSING FRAME: Sun God glaring at the camera, cacao on his feet, Teko pointing at the lens.
 ```
 
 ### PART 2 · THE GAME · 00:30–01:00
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; THE SUN visible in the sky; camera moves only vertically. THE GLASS and THE THUMB as defined.
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; whenever the sun is visible, it is THE SUN (clay fried egg); camera moves only vertically. THE GLASS and THE THUMB as defined.
 CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB.
 OPENING FRAME: Last frame of Part 1 as reference.
 [0-6s] Teko draws a big circle on the inside of the glass with a stick of charcoal, in the center of the frame; a giant photorealistic thumb rises from the bottom edge and presses into the circle from outside; Teko presses his small clay palm against it from inside, the glass between them.
 [6-12s] The whole world slides diagonally into the bottom-left corner of the frame; Teko, the Sun God, stones and feathers pile up against the left edge like marbles in a tilted box; Xolo floats calmly, unaffected.
 [12-18s] Everything slides back level; the Sun God rubs his back and squints suspiciously at the camera; Xolo floats beside him, arms crossed.
-[18-24s] Teko says something to the camera; Xolo snaps his fingers and all light in the world switches off at once.
+[18-24s] Teko says something to the camera; Xolo snaps his fingers and the clay fried-egg sun in the sky switches off like a lamp; all light in the world goes out at once.
 [24-30s] Light returns harsh and white; Teko has both palms flat against the glass; cracks spread outward from under his hands; the thumb starts dragging upward and the whole world drags with it.
 CLOSING FRAME: Teko's palms on the cracking glass, the world smeared upward.
 ```
 
 ### PART 3 · THE BREAK · 01:00–01:30
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; THE SUN visible in the sky. THE GLASS and THE THUMB as defined. EXCEPTION: in [6-12s] the thumb turns from real skin into sculpted clay.
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; whenever the sun is visible, it is THE SUN (clay fried egg). THE GLASS and THE THUMB as defined. EXCEPTION: in [6-12s] the thumb turns from real skin into sculpted clay.
 CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB.
 OPENING FRAME: Same composition as the last frame of Part 2.
 [0-6s] The glass shatters in the center, leaving a jagged hole; cold blue-white light pours in through it; warm clay dust drifts out toward the camera; Teko pushes his clay arm through the hole straight at the lens, hand huge in forced perspective.
@@ -332,7 +332,7 @@ Her board, yan yana dizilmiş beş dikey 9:16 kareden oluşan yatay bir sayfa.
 
 **Storyboard 1 · Part 1**
 ```
-Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, Aztec pyramid top in morning light. Frame 1: extreme close-up of a skinny big-headed apprentice with a turquoise feather headdress pressing his face against glass from inside, breath fog, bulging eyes staring at the viewer. Frame 2: a chubby pink floating axolotl with a galaxy third eye rising from below, the apprentice falling away. Frame 3: the apprentice knocking on the glass from inside, ripple rings on the glass. Frame 4: the apprentice raising one finger at the viewer, a feather frozen mid-air. Frame 5: a short rotund god with a huge sun-disc headdress, cacao splashed on his feet, glaring. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
+Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, Aztec pyramid top in morning light, the clay fried-egg sun in the sky whenever the sky is visible. Frame 1: extreme close-up of a skinny big-headed apprentice with a turquoise feather headdress pressing his face against glass from inside, breath fog, bulging eyes staring at the viewer. Frame 2: a chubby pink floating axolotl with a galaxy third eye rising from below, the apprentice falling away. Frame 3: the apprentice knocking on the glass from inside, ripple rings on the glass. Frame 4: the apprentice raising one finger at the viewer, a feather frozen mid-air. Frame 5: a short rotund god with a huge sun-disc headdress, cacao splashed on his feet, glaring. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
 ```
 
 **Storyboard 2 · Part 2**
@@ -349,11 +349,11 @@ Professional animation storyboard sheet, wide landscape page with five tall vert
 
 ## L · Keyframe prompt'ları
 
-**Kullanım:** `[STYLE LOCK]` + ilgili karakter kilitleri + VERTICAL WORLD / THE SUN / THE GLASS / THE THUMB tanımları + aşağıdaki satır + `[NEGATIVE]`. Sahne 9 tam siyah olduğu için keyframe'i yok; KF09 siyahtan hemen önceki an.
+**Kullanım:** `[STYLE LOCK]` + ilgili karakter kilitleri + VERTICAL WORLD / THE SUN / THE GLASS / THE THUMB tanımları + aşağıdaki satır + `[NEGATIVE]`. Sahne 9 tam siyah olduğu için keyframe'i yok; KF09 siyahtan hemen önceki an. **SUN LOCK:** Gökyüzü görünen her keyframe'e THE SUN tanımı ve güneş negatifi eklenir (docs/Seri_Kurallari.md); güneş görünmüyorsa "sun out of frame" yazılır.
 
 **KF01 · Açılış ve döngü noktası · Camın içinden bakan yüz**
 ```
-Vertical 9:16, extreme close-up, eye level. TEKO's face pressed flat against the glass from inside, nose and one cheek squashed, a feather bent against the glass. Round patches of breath fog cloud the glass; he has just wiped a small clear peephole with his sleeve, and through it his huge bulging bloodshot eye stares straight into the lens. Sunny Aztec pyramid top soft behind him. His face sits in the upper-middle of the frame.
+Vertical 9:16, extreme close-up, eye level. TEKO's face pressed flat against the glass from inside, nose and one cheek squashed, a feather bent against the glass. Round patches of breath fog cloud the glass; he has just wiped a small clear peephole with his sleeve, and through it his huge bulging bloodshot eye stares straight into the lens. The Aztec pyramid top soft behind him in bright daylight, the clay fried-egg sun in the sky above. His face sits in the upper-middle of the frame.
 ```
 
 **KF02 · Yeni sezon · Kayıtsız tanık**
@@ -378,7 +378,7 @@ Vertical 9:16, medium-wide. SUN GOD at the edge of the pyramid top, holding a pa
 
 **KF06 · Temas · Camın iki yüzü**
 ```
-Vertical 9:16, close-up, eye level, center of the frame. A charcoal circle drawn on the inside of the glass, slightly mirrored and smudged. From outside, a giant photorealistic human thumb presses into the circle, fingerprint ridges flattened against the glass, cold blue light. From inside, TEKO presses his small clay palm against the same spot, his face tiny and amazed beside it. Warm light on one side of the glass, cold on the other.
+Vertical 9:16, close-up, eye level, center of the frame. A charcoal circle drawn on the inside of the glass, slightly mirrored and smudged. From outside, a giant photorealistic human thumb presses into the circle, fingerprint ridges flattened against the glass, cold blue light. From inside, TEKO presses his small clay palm against the same spot, his face tiny and amazed beside it. Warm daylight on one side of the glass (sun out of frame), cold light on the other.
 ```
 
 **KF07 · Eğilme · Kutudaki misketler**
@@ -398,7 +398,7 @@ Vertical 9:16, medium shot. XOLO mid-snap, two fingers just clicked, a tiny puff
 
 **KF10 · Çatlak · Dışarı çıkma isteği**
 ```
-Vertical 9:16, close-up. TEKO's two clay palms flat against the glass, fingers spread; white cracks spread outward from under his hands like frost. His face between his hands, determined, jaw set. The world behind him is smeared upward as the thumb drags. Harsh white light.
+Vertical 9:16, close-up. TEKO's two clay palms flat against the glass, fingers spread; white cracks spread outward from under his hands like frost. His face between his hands, determined, jaw set. The world behind him is smeared upward as the thumb drags. Harsh white light from the fried-egg sun, sun out of frame.
 ```
 
 **KF11 · Kırılma · Lense uzanan el**

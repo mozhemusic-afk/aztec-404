@@ -43,7 +43,7 @@ Stylized 3D clay-puppet animation frame with handcrafted stop-motion materials: 
 **NEGATIVE (EN), her prompt'un sonuna eklenir:**
 
 ```
-No text, no letters, no subtitles, no logos, no watermark, no letterbox bars. No glossy plastic skin, no neon tubes, no lens flare, no orange-and-teal grading, no digital fog, no motion blur.
+No text, no letters, no subtitles, no logos, no watermark, no letterbox bars. No realistic round sun, no sunburst, no glossy plastic skin, no neon tubes, no lens flare, no orange-and-teal grading, no digital fog, no motion blur.
 ```
 
 > **Yeşil rengin kuralı:** Toksik yeşil seri paletinde yok. Bu bilinçli bir seçim olmalı: **yalnızca ORA ve ORA'nın etkisi yeşil olabilir.** Yeşilin neon gibi okunmaması için prompt'larda "toxic green" yerine şu ifade kullanılmalı: *"phosphorescent jade-green glow, like glowing ceramic glaze"*.
@@ -95,7 +95,7 @@ Small skinny apprentice silhouette beside the front view for scale, half the mas
 
 ## 5 · Tanımsız tasarımlar
 
-**Kızarmış yumurta güneş (Beşinci Güneş).** ⚠️ Sezon planına göre yumurta güneş B01'den beri kanon. Bu yüzden görsel tasarımı B01 görüntülerinde zaten var olmalı. Aşağıdaki tanım **yalnızca B01'den kare gelmezse** kullanılacak bir yedek. B01'deki güneşin yüzü yoksa bu kurgu korunur; varsa ters çevrilir. Önerim güneşin **yüzsüz** olması. Sahne 9'da güneş fırlayıp yerine ORA geçtiğinde gökyüzü ilk kez bir yüz kazanıyor. Yüzsüz güneşten yüzlü güneşe geçiş, el değiştirmeyi kendi başına anlatıyor.
+**Kızarmış yumurta güneş (Beşinci Güneş).** Güncel ve bağlayıcı tanım artık `docs/Seri_Kurallari.md` dosyasındaki SUN LOCK'ta. Bu bölümdeki istisna: Sahne 9–13'te güneşin yerini ORA alıyor, Sahne 14'te yumurta güneş geri dönüyor. ⚠️ Sezon planına göre yumurta güneş B01'den beri kanon. Bu yüzden görsel tasarımı B01 görüntülerinde zaten var olmalı. Aşağıdaki tanım **yalnızca B01'den kare gelmezse** kullanılacak bir yedek. B01'deki güneşin yüzü yoksa bu kurgu korunur; varsa ters çevrilir. Önerim güneşin **yüzsüz** olması. Sahne 9'da güneş fırlayıp yerine ORA geçtiğinde gökyüzü ilk kez bir yüz kazanıyor. Yüzsüz güneşten yüzlü güneşe geçiş, el değiştirmeyi kendi başına anlatıyor.
 ```
 The Fifth Sun hanging in the sky like a giant clay fried egg: soft, wobbly cream-white rim with sculpted ripples, a plump glossy antique-gold yolk in the center, slightly off-round and handmade; no face.
 ```
