@@ -72,7 +72,7 @@ TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloo
 
 **XOLO**
 ```
-XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+XOLO: small chubby pink female axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
 ```
 
 ---
@@ -177,7 +177,7 @@ Macro insert shot. A thick braided cable of obsidian cord and tree root jammed i
 
 **KF04 · İkili plan · Ölçek ve tepki karşıtlığı**
 ```
-Medium two-shot, eye level, 35mm feel, inside the Sun Stone chamber. ORA looms in the background, centered, frontal and perfectly symmetric, twice Teko's height, eyes glowing green. Foreground left: TEKO mid-bounce, both feet off the floor, arms up, delighted. Foreground right: XOLO floating cross-legged, flat bored face, the galaxy in his third eye slowed down, looking at ORA rather than at Teko. Triangle composition: ORA at the apex, Teko and Xolo at the base corners.
+Medium two-shot, eye level, 35mm feel, inside the Sun Stone chamber. ORA looms in the background, centered, frontal and perfectly symmetric, twice Teko's height, eyes glowing green. Foreground left: TEKO mid-bounce, both feet off the floor, arms up, delighted. Foreground right: XOLO floating cross-legged, flat bored face, the galaxy in her third eye slowed down, looking at ORA rather than at Teko. Triangle composition: ORA at the apex, Teko and Xolo at the base corners.
 ```
 
 **KF05 · Antisipasyon · Diyagonal gerilim**
@@ -217,7 +217,7 @@ Same composition and camera as the previous frame, slightly closer. Birds frozen
 
 **KF12 · Tek tanık · Tek renk noktası**
 ```
-Wide shot at eye level, framed below the horizon so the sky is out of frame. The entire plaza, the pyramid steps and the kneeling crowd are solid grey stone, statue-like, frozen mid-gesture. XOLO floats in the center of the frame in full color: pink skin, magenta gills, his third eye a glowing, spinning purple-pink galaxy, the only color and the only living thing in the image. His expression stays flat. Large negative space of grey around him.
+Wide shot at eye level, framed below the horizon so the sky is out of frame. The entire plaza, the pyramid steps and the kneeling crowd are solid grey stone, statue-like, frozen mid-gesture. XOLO floats in the center of the frame in full color: pink skin, magenta gills, her third eye a glowing, spinning purple-pink galaxy, the only color and the only living thing in the image. His expression stays flat. Large negative space of grey around him.
 ```
 
 **KF13 · Kırılganlık · İnsanca dua**
