@@ -362,4 +362,4 @@ Buzzy test turu 1'den ve kare notlarınızdan çıkarıldı:
 7. **Teko'nun cam teması (Sahne 1):** Tüy cama bükülü, poncho izi seçiliyor.
 8. **Başparmak:** Gerçek deri, kol yok, kimlik işareti yok; Sahne 12'ye kadar asla kil değil.
 9. **Işık:** Sahne 1–5'te soğuk mavi ışık yok.
-10. **Ses:** Buzzy'nin ürettiği diyalog sesi kullanılmaz; diyaloglar CapCut'ta bindirilir.
+10. **Ses:** Diyaloglar Buzzy'de prompt'tan üretilir. Replik doğru mu, ses tipi karaktere uyuyor mu, Teko'nun sesi önceki klipteki sesle aynı mı? Ses tutmazsa klibin sesi kapatılıp kayıt bindirilir.
