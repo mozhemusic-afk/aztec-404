@@ -299,6 +299,59 @@ Nobody enters or exits through the left or right edges. No text, no letters, no 
 
 ---
 
+## J2 · HappyWan · 2 × 30 sn (60 sn'lik bölümün tamamı)
+
+İki parça, kesme noktası Sahne 04B ile 05 arasında. Sahne 00 (knock knock) bu iki prompt'a dahil değil; kullanılacaksa ayrı 6 sn klip olarak üretilip başa eklenir (toplam 66 sn).
+
+| Parça | Sahneler | İç zamanlama |
+|---|---|---|
+| 1 | 01, 02, 03, 04A, 04B | 0–5 / 5–12 / 12–19 / 19–24 montaj / 24–30 |
+| 2 | 05, 06, 07 | 0–10 / 10–22 / 22–30 |
+
+**Ayarlar:** Oran 9:16, süre 30 sn, mümkünse 1080p (yoksa 720p). Referans görsel kabul ediyorsa `docs/refs/` kırpımlarını ekle; Parça 2'de Parça 1'in son karesini de ver.
+
+**Uyarılar:**
+- **Montaj (Parça 1, 19–24 sn):** HappyWan kesmesiz tek plan üretmeye yatkın. Dört kesmeli montajı üretmezse ya da mekânı karıştırırsa: o 5 sn'yi kes, yerine J bölümündeki 04A1–04A4 kliplerinin birer saniyesini koy.
+- **Uzunluk:** Parça 1 yaklaşık 3990, Parça 2 yaklaşık 3810 karakter. Buzzy'nin karakter sınırını doğrulayamadım; prompt kesilirse önce RULES satırının sonundaki negatifleri kısalt, karakter satırlarına dokunma.
+- Bu prompt'larda karakter kilitleri uzunluk için kısaltıldı; ayırt edici özellikler (Teko'nun alın ve yanak boyası, Xolo'nun benekleri ve galaksi gözü, Sun God'un başlığı) korunuyor.
+- Ekran yazıları ve finaldeki siyah + bildirim sesi CapCut'ta (O bölümü).
+
+**Parça 1 · 00:00–00:30**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos, 30 seconds. Matte clay with fingerprints, carved porous stone, woven step-fret textiles, worn antique gold, chipped turquoise. Grotesque-cute characters. Warm candlelight key, soft falloff into deep shadows. Locked camera throughout.
+CHARACTERS:
+TEKO: skinny teenage temple apprentice, oversized head, huge bulging bloodshot eyes, buck teeth, turquoise geometric paint on the forehead and both cheeks, headband with a square gold skull plaque and a tall fan of turquoise feathers, crimson poncho with cream step-fret pattern, leather satchel. Voice: fast, nervous, energetic teenage boy.
+XOLO: small chubby pink male axolotl deity speckled with tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, half-lidded bored yellow eyes, a vertical third eye on the forehead with a spinning purple-pink galaxy, stepped turquoise-and-gold crown, crimson-and-purple poncho. Voice: deep, slow, flat, bored male.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids, two red stripes on each cheek, tired frown, huge round turquoise-and-gold mosaic headdress with a fan of red, orange and purple feathers, maroon-crimson cape, holding a painted ceramic cacao cup. Voice: slow, grumpy, tired old male.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the chamber wall; round eye sockets lit from inside; a carved stone panel on its forehead with invented glyphs; a coin slot between its square stone teeth; a round gold-and-turquoise refund button on its cheek. Voice: polite, cheerful, overly smooth automated female.
+SETTING: a dark underground ritual chamber full of flickering clay candles; the skull machine on the side wall; soft in the background, a carved basalt sun-calendar disc with a small black obsidian button at its center, untouched.
+TIMELINE (dialogue in English, spoken exactly as quoted):
+0-5s: The machine's eye sockets light up turquoise with a deep hum; its forehead panel glows with a small skull glyph and a single coin glyph. Teko recoils: "They sell death for one gold coin?!" Xolo, flat: "It was two before inflation." Behind them the Sun God sips his cacao.
+5-12s: Teko pulls a small worn gold coin with a tiny stepped pyramid on it from his satchel, eyes huge: "If we buy death, nobody can die!" Xolo: "Your logic is terrifyingly wrong." Teko: "I know what I'm doing... I think." He drops the coin into the slot in the machine's teeth: clink, grinding gears.
+12-19s: The machine shakes; its eye light turns a dull crimson red; the forehead glyph cracks with ember light; loose stones float slowly up into the air. Machine, politely: "Death not found." Teko: "That's a good thing... right?" Xolo's galaxy eye spins faster. Xolo: "No."
+19-24s: Fast hard cuts, no dialogue: small clay skulls on a shelf dance; a cotton-wool smoke ghost drops back into a clay townsman, who sits bolt upright; three cute chunky clay skeletons run around a plaza in panic; in the blue sky, the only sun, a giant clay fried egg high in the upper right, cream-white wobbly rim, gold yolk, no face, no rays, freezes and its edges break into tiny square clay cubes.
+24-30s: Hard cut back to the chamber, medium close-up: the steam from the Sun God's cacao cup is frozen in mid-air as a still curl of cotton wool. Sun God, weary: "Now I have to deal with this too?" Xolo: "Technically, yes." Sun God: "This is not in my job description."
+RULES: Faces in the upper half of the frame. Nobody enters or exits through the left or right edges. The sun appears only in the sky shot, once, as the clay fried egg. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no digital glitch, no lens flare, no glossy plastic skin, no gore, no background music, no fried egg on any surface, no second sun.
+```
+
+**Parça 2 · 00:30–01:00**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos, 30 seconds, one continuous scene. Matte sculpted clay with fingerprints, hand-carved porous stone, coarse woven textiles with step-fret patterns, worn antique gold, chipped turquoise. Grotesque-cute characters. Warm candlelight key, soft falloff into deep shadows. Locked camera throughout.
+CHARACTERS:
+TEKO: skinny teenage temple apprentice, oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, turquoise geometric paint on the forehead and both cheeks, headband with a square gold skull plaque and a tall fan of turquoise feathers, crimson poncho with cream step-fret pattern, leather satchel. Voice: fast, nervous, energetic teenage boy.
+XOLO: small chubby pink male axolotl deity speckled with tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, half-lidded bored yellow eyes, a vertical third eye on the forehead with a spinning purple-pink galaxy, stepped turquoise-and-gold crown, crimson-and-purple poncho, long curled tail. Voice: deep, slow, flat, bored male.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids, two red stripes on each cheek, tired frown, huge round turquoise-and-gold mosaic headdress with a fan of red, orange and purple feathers, maroon-crimson cape, holding a painted ceramic cacao cup. Voice: slow, grumpy, tired old male.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the chamber wall; round eye sockets glowing dull crimson red; a carved stone panel on its forehead with a cracked ember glyph; a coin slot between its square stone teeth; a round gold-and-turquoise refund button on its cheek; brass gears at the jaw hinge. Voice: polite, cheerful, overly smooth automated female with a stone echo.
+SETTING: a dark underground ritual chamber full of flickering clay candles; the skull machine on the side wall; soft in the background, a carved basalt sun-calendar disc with a small black obsidian button at its center, untouched. No sky, no sun.
+TIMELINE (dialogue in English, spoken exactly as quoted):
+0-10s: Medium shot. Teko frantically hammers the gold-and-turquoise refund button on the machine's cheek with both fists: "Give me my gold back!" Machine, politely: "Refunds are available to deceased customers only." Teko, screaming: "BUT NOBODY CAN DIE ANYMORE!" Machine: "Thank you for your understanding." Xolo floats cross-legged in the upper right, dry smirk: "Flawless system."
+10-22s: A burst of soft cosmic purple light and swirling cotton-wool smoke pours from the machine's mouth and falls onto Xolo. Machine: "Death office vacant. Assigning new administrator." Xolo's third eye glows; above his head a floating ghostly skull of soft purple-white cotton-wool smoke appears inside a slow ring of small turquoise glyph tiles. Xolo, flat: "Great. Another job I didn't ask for." Behind him the Sun God smiles for the first time: "Welcome to the club."
+22-30s: Medium close-up. The smoke skull fades to a faint glow above Xolo. Teko shuffles up shyly, fiddling with his poncho: "Um... can I have my gold back?" Xolo slowly turns his head and looks straight into the lens, half-lidded: "The universe was a mistake anyway." Hold on his face, still, for the last two seconds.
+RULES: Faces in the upper half of the frame. Nobody enters or exits through the left or right edges. The refund button is gold and turquoise, never black. The purple light is soft and smoky. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no hologram, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
+```
+
+---
+
 ## K · Storyboard (ChatGPT)
 
 EP02 K bölümündeki yöntem: her keyframe için ayrı görsel (1024×1536), L bölümündeki prompt'larla, `docs/refs/` referanslarıyla. Föy birleştirme script'i (`tools/storyboard_sheet.py`) şimdilik EP02 altyazılarını yazıyor; E03 föylerini altyazısız kullan.
