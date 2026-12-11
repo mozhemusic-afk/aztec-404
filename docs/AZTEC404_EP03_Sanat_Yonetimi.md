@@ -52,21 +52,27 @@ No text, no letters, no subtitles, no logos, no watermark, no letterbox bars. No
 
 ## 3 · KARAKTER KİLİTLERİ (referans sayfalarına göre düzeltildi)
 
+**Föy kontrolü (S01E02 sırasında, üç föy yeniden incelendi):**
+- **Teko:** Turkuaz boya gözlerin çevresinde değil, alında (glif) ve iki yanakta. Kulaklar belirgin biçimde büyük. Kilit düzeltildi.
+- **Xolo:** Pembe tende küçük turuncu ve macenta benekler var. Kilide eklendi. Föydeki ifade listesi: Nötr (kayıtsız), Alaycı, Şaşkın (nadiren), Sinirli (pek değil), Düşünen (gibi yapıyor), Kozmik farkındalık.
+- **Sun God:** Başlığın arkasında ve göğüs kolyesinde **ışınlı, yüzlü bir güneş motifi** var. Prompt'lardaki "no sunburst / no sun with rays" negatifleri modelin bu takıları silmesine ya da onları gökteki güneş sanmasına yol açabilir. Kilide "bu oymalar takı, gökteki güneş değil" notu eklendi.
+- **Metinsiz referans kırpımları:** `docs/refs/` (her karakter için hero, turnaround, ifadeler). Föylerin kendisinde başlık ve etiket yazıları var; referans olarak tam föy verilirse model bu yazıları çıktıya kopyalayabilir. Buzzy ve ChatGPT'ye bu kırpımlar verilmeli.
+
 PDF'teki CHARACTERS satırı birkaç ayırt edici özelliği atlıyor: Sun God'un çıplak göbeği ve spiral boyası, Teko'nun kafatası plakası ve çantası, Xolo'nun tacı. Bu tanımlar o eksikleri tamamlıyor.
 
 **SUN GOD**
 ```
-SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; holds a painted ceramic cacao cup.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
 ```
 
 **TEKO**
 ```
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 ```
 
 **XOLO**
 ```
-XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
 ```
 
 ---
