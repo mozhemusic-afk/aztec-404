@@ -39,7 +39,6 @@ Video ve görsel modelleri "sunny", "sunlight" ya da "sky" kelimelerini gördü�
 
 | Bölüm | Sahne | Güneşe ne oluyor | Kural |
 |---|---|---|---|
-| E02 EVERY SCROLL | Sahne 5 | Başparmak güneşi örtüyor | Güneş yine yumurta; yalnızca örtülü |
 | E02 EVERY SCROLL | Sahne 9 | Xolo güneşi söndürüyor, ekran tamamen kararıyor | Söndükten sonra görüntü yok; sönmeden önceki kare yumurta |
 | E04 NEW FIRE UPDATE | Güncelleme anı | Yumurta güneş %99'da takılı bir yükleme halkasına dönüşüyor (sezon planı) | Bölüm sonunda yine aynı yumurta |
 | E07 GODGPT | Sahne 9–13 | Yumurta güneş mantar gibi fırlıyor, yerine ORA geçiyor | Sahne 14'te yumurta güneş yerine dönüyor |

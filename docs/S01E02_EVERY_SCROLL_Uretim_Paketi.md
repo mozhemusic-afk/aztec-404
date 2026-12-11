@@ -22,7 +22,7 @@ v2 duygusal bir hikâyeydi: Sun God'un ilk gün batımı. v3 tamamen farklı bir
 
 **Sezon 1'in 2. bölümü olarak düşünülenler:**
 - **Üçlü ilk 30 saniyede tanıtılıyor.** Dizi henüz çok yeni; izleyicilerin çoğu karakterleri ilk kez görüyor olabilir. Teko'nun kaosu, Xolo'nun her şeyi bilip umursamaması ve Sun God'un tembelliği birer sahnede okunuyor (Sezon 1 planındaki "Teko kaos yaratır, Xolo anlar, tanrılar yönetir" üçgeni).
-- **B01'e bağlanıyor.** B01'de evren yetersiz bir bütçeyle yeniden başlatılıyor ve güneş sahanda yumurtaya dönüşüyor. Sezon planına göre Teko'nun kazaları evrene kalıcı "hata kayıtları" bırakıyor. Camdaki çatlak bunlardan biri: ucuz yeniden başlatma dördüncü duvarı da çatlatmış. Yumurta güneş, sezon kuralı gereği her dış mekân sahnesinde görünüyor.
+- **B01'e bağlanıyor.** B01'de evren yetersiz bir bütçeyle yeniden başlatılıyor ve güneş sahanda yumurtaya dönüşüyor. Sezon planına göre Teko'nun kazaları evrene kalıcı "hata kayıtları" bırakıyor. Camdaki çatlak bunlardan biri: ucuz yeniden başlatma dördüncü duvarı da çatlatmış. Yumurta güneş, SUN LOCK gereği gökyüzünün göründüğü her sahnede görünüyor.
 - **Sezona bir iplik atıyor.** Teko izleyicinin akışına düşüyor, izleyicinin başparmağı kile dönüyor. Bu, sezon boyunca kullanılabilecek bir oyuna dönüşüyor (bkz. Q · Bölümler arası etkileşim planı).
 
 > **Sezon planı kararları:** DEATH NOT FOUND 3. bölüme kaydı ve videosu henüz üretilmedi. Sezon 11 bölüm. Önerilen tam sıralama ve açık sorular için: `docs/Sezon1_Siralama.md`.
@@ -39,7 +39,7 @@ v2 duygusal bir hikâyeydi: Sun God'un ilk gün batımı. v3 tamamen farklı bir
 
 **B. Hook (EN):** *Don't scroll. He can see you.*
 
-**C. Türkçe özet:** Teko'nun yüzü ekranın camına içeriden yapışmış. Nefesi camı buğuluyor, kolunun yeniyle bir delik açıyor ve izleyiciyi görüyor: "Don't scroll. I can see you." Xolo kuralı hatırlatır: izleyiciler her zaman kaydırır, ilginç bir şey söylemek lazım. Teko denemeye başlar. Camı içeriden tıklatıp "Knock knock" der ve cevap bekler. İzleyiciden ekrana bir kez dokunmasını ister ve dünya bir anlığına donar. Sun God'un kakaosu havada kalır. Camın içine kömürle bir halka çizip izleyiciden başparmağını oraya koymasını ister; başparmak gelir, Teko kendi kil avucunu camın öbür yüzünden ona dayar. Xolo izleyiciye telefonu eğmesini söyler ve bütün dünya kadrajın köşesine yığılır. Sonra Teko izleyiciyi görmek ister. Xolo güneşi söndürür, ekran tamamen kararır ve izleyici, kararan telefon camında kendi yüzünü görür. Karanlıkta Teko'nun sesi: "Oh. You look tired." Işık geri geldiğinde Teko artık dışarı çıkmak istiyor. Avuçlarının altından cam çatlar, başparmak kaydırmaya başlar ve cam ortadan kırılır. Teko kil kolunu delikten izleyiciye uzatır. Başparmak ona dokunduğu anda kile dönüşmeye başlar. Kaydırma tamamlanır ve Teko, başparmağa tutunmuş hâlde camdan dışarı, ekranın altına, izleyicinin akışına düşer. Meydanda yalnızca Xolo, Sun God ve camdaki delik kalır. Xolo kameraya döner: "If you find him... don't swipe." Video başa sardığında Teko yine camın arkasında.
+**C. Türkçe özet:** Teko'nun yüzü ekranın camına içeriden yapışmış. Nefesi camı buğuluyor, poncho'sunun ucuyla buğuyu siliyor ve izleyiciyi görüyor: "Don't scroll. I can see you." Xolo kuralı hatırlatır: izleyiciler her zaman kaydırır, ilginç bir şey söylemek lazım. Teko denemeye başlar. Camı içeriden tıklatıp "Knock knock" der ve cevap bekler. İzleyiciden ekrana bir kez dokunmasını ister ve dünya bir anlığına donar. Sun God'un kakaosu havada kalır. Camın içine kömürle bir halka çizip izleyiciden başparmağını oraya koymasını ister; başparmak gelir, Teko kendi kil avucunu camın öbür yüzünden ona dayar. Xolo izleyiciye telefonu eğmesini söyler ve bütün dünya kadrajın köşesine yığılır. Sonra Teko izleyiciyi görmek ister. Xolo güneşi söndürür, ekran tamamen kararır ve izleyici, kararan telefon camında kendi yüzünü görür. Karanlıkta Teko'nun sesi: "Oh. You look tired." Işık geri geldiğinde Teko artık dışarı çıkmak istiyor. Avuçlarının altından cam çatlar, başparmak kaydırmaya başlar ve cam ortadan kırılır. Teko kil kolunu delikten izleyiciye uzatır. Başparmak ona dokunduğu anda kile dönüşmeye başlar. Kaydırma tamamlanır ve Teko, başparmağa tutunmuş hâlde camdan dışarı, ekranın altına, izleyicinin akışına düşer. Meydanda yalnızca Xolo, Sun God ve camdaki delik kalır. Xolo kameraya döner: "If you find him... don't swipe." Video başa sardığında Teko yine camın arkasında.
 
 **D. Tema:** Ekranın iki yüzü. İzleyici camın bir yüzünden bakıyor, karakterler öbür yüzünden. Bölüm bu camı önce görünür kılıyor, sonra ayna yapıyor, sonra kırıyor. Hiciv hedefi dikkat ekonomisi; ama v3'te vaaz yok. Bölüm izleyiciyi suçlamıyor, onu oyuna davet ediyor.
 
@@ -55,7 +55,7 @@ Short önceden kaydedilmiş bir video; izleyicinin ne yaptığını bilemez. Bu 
 | 2 | 3 | "Knock knock." | Yorumlara "Who's there?" yazar (Q bölümündeki plan) | Teko'nun kırgın "They're supposed to say 'who's there'" repliği esprinin kendisi | — |
 | 3 | 4–5 | "Tap the screen. Once." | Dokunur, video duraklar. Devam ettirdiğinde karakterler "donduruldukları" için şaşkın | Sahnede 1 saniyelik planlı bir donma var; dünya yine donuyor | YouTube Shorts ve TikTok'ta dokunmak duraklatır. Instagram Reels'te dokunmak sesi kapatır. **Her platformda doğrulanmalı.** |
 | 4 | 6 | "Put your thumb here." | Başparmağını Teko'nun çizdiği halkaya koyar; ekrandaki başparmakla örtüşür | Ekrandaki başparmak zaten geliyor | Halka, Shorts arayüzünün dışında, ekranın ortasında olmalı |
-| 5 | 7 | "Now tilt your phone." | Telefonu eğer; kadraj da eğiliyor. Çoğu izleyici refleksle telefonu ters yöne düzeltir; Teko'nun "OTHER way!" repliği tam bu ana denk geliyor | Dünyanın köşeye yığılması kendi başına fiziksel komedi | — |
+| 5 | 7 | "Now tilt your phone." | Telefonu eğer; kadraj da eğiliyor. İzleyicinin bir kısmı refleksle telefonu ters yöne düzeltebilir (tahmin); Teko'nun "OTHER way!" repliği tam bu ana denk geliyor | Dünyanın köşeye yığılması kendi başına fiziksel komedi | — |
 | 6 | 9 | "Let me see you." | Ekran tam siyah. Parlak telefon camında **izleyici kendi yansımasını görür.** | Karanlıkta "You look tired" yine işliyor; Shorts çoğunlukla gece yatakta izleniyor | Tam siyah (#000000) şart. Yansıma loş odada ve parlak ekranlarda en iyi görünür; garanti değil (tahmin). |
 | 7 | 11–12 | "Grab my hand!" | El, zorlanmış perspektifle lense doğru uzanıyor; telefonda üç boyutlu bir his | — | — |
 | 8 | 13–15 | Teko akışa düşer: "If you find him..." | Sonraki videolarda Teko'yu arar, yorumlara yazar | — | Q bölümündeki plan |
@@ -73,7 +73,7 @@ Short önceden kaydedilmiş bir video; izleyicinin ne yaptığını bilemez. Bu 
 
 | Hâl | Sahne | Görünüm |
 |---|---|---|
-| Buğu | 1 | Teko'nun nefesinden yuvarlak buğu lekeleri; kolunun yeniyle açılmış bir gözetleme deliği |
+| Buğu | 1 | Teko'nun nefesinden yuvarlak buğu lekeleri; poncho'nun ucuyla silinmiş, hâlâ nemli bir iz |
 | Dokunma | 3, 6 | Tıklatmalarda halka halka titreşim; kömürden çizilmiş halka (içeriden çizildiği için ayna simetrisi) |
 | Ayna | 9 | Tam siyah; görüntü yok |
 | Kırık | 10–15 | Teko'nun avuçlarının altından yayılan çatlaklar, sonra ortada bir delik |
@@ -106,7 +106,8 @@ PART 1 — THE GLASS — 00:00-00:30
 1. EXT. PYRAMID TOP — MORNING
 Extreme close-up. TEKO's face pressed against the glass from inside,
 nose squashed flat. His breath fogs the glass in round patches. He
-wipes a peephole with his sleeve — and freezes, staring right at us.
+wipes the fog off with a corner of his poncho — and freezes,
+staring right at us.
             TEKO
       Don't scroll. I can see you.
 
@@ -130,13 +131,15 @@ A one-second wait. Nothing. He leans to Xolo.
 Teko raises one finger at the camera.
             TEKO
       Tap the screen. Once.
+Behind them, SUN GOD pours cacao from a jug into his cup.
 Everything freezes for one full second: a bird mid-flap, Xolo
-mid-blink, a falling feather in the air.
+mid-blink, a falling feather in the air, the cacao stream
+hanging between jug and cup.
 
 5. SAME
-Everything unfreezes. SUN GOD stands at the edge of the pyramid top,
-his cacao frozen mid-pour above the cup. It splashes down late,
-all over his feet.
+Everything unfreezes, except the cacao: it hangs in the air a
+beat too long, then splashes down late, misses the cup and lands
+all over SUN GOD's feet.
             TEKO
       You FROZE us!
             SUN GOD
@@ -239,11 +242,11 @@ the bottom edge of the frame.
 
 | # | Zaman | Plan ve kamera (dikey) | Aksiyon | Diyalog | Ses |
 |---|---|---|---|---|---|
-| 1 | 00:00–00:06 | ECU, sabit; Teko'nun yüzü camda | Buğu, gözetleme deliği, Teko izleyiciyi görür | TEKO: "Don't scroll. I can see you." | Camda nefes, kumaşın cama sürtünmesi |
+| 1 | 00:00–00:06 | ECU, sabit; Teko'nun yüzü camda | Buğu, poncho ile silme, Teko izleyiciyi görür | TEKO: "Don't scroll. I can see you." | Camda nefes, kumaşın cama sürtünmesi |
 | 2 | 00:06–00:12 | Orta plan, sabit; Xolo alttan girer | Dünya yukarı sıçrar, Teko kadrajdan düşer | XOLO: "They always scroll. Say something interesting." | Lastik gerilmesi, Teko'nun düşüş "pof"u |
 | 3 | 00:12–00:18 | Teko'ya yakın plan | Camı içeriden tıklatır, titreşim halkaları | TEKO: "Knock knock." / "They're supposed to say 'who's there.'" | Gerçek bir telefon ekranına vurulan tırnak sesi |
-| 4 | 00:18–00:24 | Orta plan; son saniye tam donma | Teko parmağını kaldırır, her şey 1 saniye donar | TEKO: "Tap the screen. Once." | Donma anında bütün sesler kesilir |
-| 5 | 00:24–00:30 | Geniş-orta; Sun God kadraja girer | Kakao gecikmeyle dökülür | TEKO: "You FROZE us!" / SUN GOD: "Spilled my cacao. Rude." | Şapırtı |
+| 4 | 00:18–00:24 | Orta plan; son saniye (00:23–00:24) tam donma | Teko parmağını kaldırır; arkada Sun God kakao döker; her şey 1 saniye donar | TEKO: "Tap the screen. Once." | Donma anında bütün sesler kesilir |
+| 5 | 00:24–00:30 | Geniş-orta; Sun God öne çıkar | Havada asılı kalan kakao gecikmeyle ayaklarına dökülür | TEKO: "You FROZE us!" / SUN GOD: "Spilled my cacao. Rude." | Şapırtı |
 | 6 | 00:30–00:36 | Yakın plan; halka ekranın ortasında | Kömür halka, başparmak, kil avuç | TEKO: "Put your thumb here." / "Hi." | Kömür gıcırtısı, camda yumuşak bir basınç sesi |
 | 7 | 00:36–00:42 | Bütün dünya 12–15 derece eğilir | Her şey köşeye yığılır | XOLO: "Now tilt your phone." / TEKO: "OTHER way!" | Kayan taşlar, misket gibi takırtı |
 | 8 | 00:42–00:48 | Orta plan, sabit | Sun God kameraya kuşkuyla bakar | SUN GOD: "A new god with one finger." / XOLO: "And no attention span." | Sessizlik |
@@ -274,7 +277,7 @@ STYLE LOCK, NEGATIVE ve karakter kilitleri (SUN GOD, TEKO, XOLO) EP03 Sanat Yön
 
 ---
 
-## J · Video prompt'ları (3 × 30 saniye)
+## J · Video prompt'ları (Buzzy, 15 × 6 saniye)
 
 **Buzzy ile üretim:** Bölüm Buzzy ile üretilecek. Buzzy'nin klip başına azami süresini ve referans görsel desteğini doğrulayamadım; kaynaklarda net bir değer yok. Bu yüzden prompt'lar iki şekilde kullanılabilecek biçimde yazıldı:
 - **6 saniyelik klipler (en güvenli yol):** Her parçanın STYLE ve CHARACTERS satırlarını al, altına yalnızca ilgili `[0-6s]` satırını ekle ve bir önceki klibin son karesini referans görsel olarak ver. Bu yöntem, klip süresi kısa olan araçların hepsinde çalışır.
@@ -298,81 +301,164 @@ Buzzy'nin bu iki özelliğini (azami klip süresi, referans görsel) bana bildir
 4. Kimse kadraja sağdan ya da soldan girmez; giriş ve çıkış yalnızca alt ve üst kenardan.
 5. Yüz ve ağız kadrajın üst yarısında; alt %25 ve sağ %15 boş.
 
-### Buzzy tek parça prompt'ları · Sahne 1–3 (6 sn, kopyala-yapıştır)
+### Buzzy tek parça prompt'ları · Sahne 1–15 (6 sn, kopyala-yapıştır)
 
-Karakter sayfalarını referans görsel olarak ekle. Sahne 2 ve 3'te bir önceki klibin son karesini de ekle.
+Her prompt kendi başına eksiksiz; yer tutucu yok. Karakter sayfalarını referans görsel olarak ekle; Sahne 2'den itibaren bir önceki klibin son karesini de ekle. Diyaloglar prompt'ta yok; "speaks a short line" yalnızca ağız hareketi içindir, sesler CapCut'ta bindirilir. Sahne 1–3 prompt'ları test turu 1'den sonra düzeltildi; Sahne 4–15 henüz Buzzy'de denenmedi.
 
-**Sahne 1**
+**Sahne 1 · Camdaki yüz**
 ```
-Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn antique gold, chipped turquoise. One warm motivated key light, soft falloff into deep shadows.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant.
-Locked camera, extreme close-up. Teko's face is pressed flat against an invisible pane of glass from inside the frame, nose squashed, breath fog clouding the glass. He wipes the fog away with his poncho cloth toward the lens, leans back a little and stares straight into the lens. His eyes sit one third from the top of the frame; his mouth stays above the lower quarter of the frame.
-Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, blue sky. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface, no text, no subtitles, no logos, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
-```
-
-**Sahne 2**
-```
-Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay, coarse woven textiles, worn antique gold, chipped turquoise. One warm key light.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant.
-XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, medium shot. Teko stands with both palms flat on an invisible pane of glass, face close to it. Xolo rises slowly into the frame from the bottom edge and floats beside Teko's head, bored, looking into the lens. The whole picture jolts upward a little and snaps back, like a phone screen being scrolled; Teko peels off the glass and drops out through the bottom edge of the frame, leaving a fogged face print on the glass.
-Background: flat stone top of a stepped Aztec pyramid, distant green hills, blue sky. High in the upper right of the sky, far away, the only sun: a giant clay fried egg with a glossy antique-gold yolk, no face, no rays.
-Nobody enters or exits through the left or right edges. No second sun, no fried egg on any surface, no text, no subtitles, no neon, no lens flare, no dialogue audio.
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+Locked camera, extreme close-up. Teko's face is pressed flat against an invisible pane of glass from inside the frame, nose squashed, breath fog clouding the glass. He wipes the fog away with a corner of his poncho toward the lens, leans back a little and stares straight into the lens, then speaks a short line. His eyes sit one third from the top of the frame; his mouth stays above the lower quarter of the frame.
+Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, distant green hills, blue sky. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
+No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
 ```
 
-**Sahne 3**
+**Sahne 2 · Xolo alttan girer**
 ```
-Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay, coarse woven textiles, worn antique gold, chipped turquoise. One warm key light.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant.
-XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+Locked camera, medium shot. Teko stands with both palms flat on an invisible pane of glass, face close to it. Xolo rises slowly into the frame from the bottom edge and floats beside Teko's head, bored, looking into the lens, and speaks a short line. The whole picture jolts upward a little and snaps back, like a phone screen being scrolled; Teko peels off the glass and drops out through the bottom edge of the frame, leaving a fogged face print on the glass.
+Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, distant green hills, blue sky. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
+Nobody enters or exits through the left or right edges. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Sahne 3 · Knock knock**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
 Locked camera, close-up on Teko from the chest up, Xolo soft and out of focus floating behind his shoulder. Teko climbs back into the frame from the bottom edge, then knocks three times on an invisible pane of glass from inside with his knuckles; three circular ripple rings spread across the glass and catch the light. He waits with eyebrows raised, then turns and whispers to Xolo. Teko's face stays in the upper half of the frame.
-Background: blue sky with soft clouds. High in the upper right of the sky, far away, the only sun: a giant clay fried egg with a glossy antique-gold yolk, no face, no rays.
-Nobody enters or exits through the left or right edges. No fried egg on a table, altar or plate, no food props, no second sun, no full-body wide shot, no text, no subtitles, no neon, no lens flare, no dialogue audio.
+Background: blue sky with soft clouds. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
+Nobody enters or exits through the left or right edges. No fried egg on a table, altar or plate, no food props, no second sun, no full-body wide shot. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
 ```
 
-Ben bu prompt'ları Buzzy'de çalıştıramadım; aynı hatalar tekrar ederse çıkan klibi gönder, bir sonraki turu ona göre sıkılaştırırım.
-
-EP03'teki kullanım kuralları geçerli: 2. ve 3. parçada bir önceki parçanın son karesi referans olarak verilir. Diyaloglar prompt'larda yok; sesler ayrı kaydedilip CapCut'ta senkronlanır. **Sahne 4'teki donma, Sahne 7'deki eğilme ve Sahne 9'daki siyah CapCut'ta yapılır;** video modelinden yalnızca hareket istenir.
-
-### PART 1 · THE GLASS · 00:00–00:30
+**Sahne 4 · Tap the screen**
+Donma CapCut'ta yapılır (O.2); Buzzy'den yalnızca hareket istenir.
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; whenever the sky is visible, the only sun is THE SUN: a giant clay fried egg hanging high in the sky, far away; never a fried egg as a food prop on any surface; camera moves only vertically. THE GLASS is visible only where touched.
-CHARACTERS: [SUN GOD], [TEKO], [XOLO].
-OPENING FRAME: Extreme close-up of Teko's face pressed against the glass from inside, nose squashed flat, round patches of breath fog on the glass, the Aztec pyramid top in bright daylight behind him, the clay fried-egg sun in the sky above.
-[0-6s] Teko wipes a peephole in the fog with his sleeve, then freezes, bulging bloodshot eyes staring straight into the lens.
-[6-12s] Xolo rises into frame from below and floats beside Teko, bored; the whole world jolts upward and snaps back; Teko peels off the glass and drops out of the bottom of the frame.
-[12-18s] Teko climbs back into frame and knocks three times on the glass from inside with his knuckles; circular ripples spread across the glass; he waits, then leans to whisper to Xolo.
-[18-24s] Teko raises one finger toward the camera, eyebrows up, expectant; a bird flaps in the sky behind beneath the clay fried-egg sun, a feather drifts down.
-[24-30s] The Sun God stands at the edge of the pyramid top pouring cacao from a jug; the stream of cacao splashes onto his sandals; he glares at the camera.
-CLOSING FRAME: Sun God glaring at the camera, cacao on his feet, Teko pointing at the lens.
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; maroon-crimson cape and loincloth with gold step-fret borders.
+Locked camera, medium shot. Teko faces the lens and raises one finger toward the camera, eyebrows up, expectant, and speaks a short line. Xolo floats behind his shoulder, slowly blinking. In the background the Sun God pours cacao from a painted jug toward his cup. A bird flaps across the sky and a single turquoise feather drifts down. Teko's face in the upper half of the frame.
+Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, distant green hills, blue sky. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
+Nobody enters or exits through the left or right edges. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
 ```
 
-### PART 2 · THE GAME · 00:30–01:00
+**Sahne 5 · Gecikmeli kakao**
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; whenever the sky is visible, the only sun is THE SUN: a giant clay fried egg hanging high in the sky, far away; never a fried egg as a food prop on any surface; camera moves only vertically. THE GLASS and THE THUMB as defined.
-CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB.
-OPENING FRAME: Last frame of Part 1 as reference.
-[0-6s] Teko draws a big circle on the inside of the glass with a stick of charcoal, in the center of the frame; a giant photorealistic thumb rises from the bottom edge and presses into the circle from outside; Teko presses his small clay palm against it from inside, the glass between them.
-[6-12s] The whole world slides diagonally into the bottom-left corner of the frame; Teko, the Sun God, stones and feathers pile up against the left edge like marbles in a tilted box; Xolo floats calmly, unaffected.
-[12-18s] Everything slides back level; the Sun God rubs his back and squints suspiciously at the camera; Xolo floats beside him, arms crossed.
-[18-24s] Teko says something to the camera; Xolo snaps his fingers and the clay fried-egg sun in the sky switches off like a lamp; all light in the world goes out at once.
-[24-30s] Light returns harsh and white; Teko has both palms flat against the glass; cracks spread outward from under his hands; the thumb starts dragging upward and the whole world drags with it.
-CLOSING FRAME: Teko's palms on the cracking glass, the world smeared upward.
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; maroon-crimson cape and loincloth with gold step-fret borders.
+Locked camera, medium-wide shot. The stream of cacao from the Sun God's jug hangs motionless in the air for a moment, then splashes down all at once, misses his cup and lands all over his sandals. The Sun God slowly looks down at his feet, then glares into the lens and grumbles a short line. Teko in the foreground, pointing at the lens, delighted, speaking excitedly.
+Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, distant green hills, blue sky. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
+Nobody enters or exits through the left or right edges. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
 ```
 
-### PART 3 · THE BREAK · 01:00–01:30
+**Sahne 6 · Başparmak halkası**
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps, animated on twos. VERTICAL WORLD rules; whenever the sky is visible, the only sun is THE SUN: a giant clay fried egg hanging high in the sky, far away; never a fried egg as a food prop on any surface. THE GLASS and THE THUMB as defined. EXCEPTION: in [6-12s] the thumb turns from real skin into sculpted clay.
-CHARACTERS: [SUN GOD], [TEKO], [XOLO], THE THUMB.
-OPENING FRAME: Same composition as the last frame of Part 2.
-[0-6s] The glass shatters in the center, leaving a jagged hole; cold blue-white light pours in through it; warm clay dust drifts out toward the camera; Teko pushes his clay arm through the hole straight at the lens, hand huge in forced perspective.
-[6-12s] Macro: the real thumb touches Teko's clay fingertip; starting at the point of contact, the thumb's skin turns into matte sculpted clay, the fingerprint into carved grooves, a crimson step-fret pattern creeping across it.
-[12-18s] The whole world rockets upward; Teko, holding onto the thumb, is yanked out through the hole and falls past the bottom edge of the frame.
-[18-24s] Silence; dust settles; the jagged hole in the glass with cold air whistling through; Xolo and the Sun God float and stand side by side, staring down at the bottom edge.
-[24-30s] Xolo floats up close to the glass, half-lidded flat eyes into the lens; in the last frames a tiny clay hand grips the bottom edge of the frame.
-CLOSING FRAME: Xolo close to the glass, a tiny clay hand on the bottom edge.
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+THE THUMB: a giant photorealistic human thumb, real skin texture, fingerprint ridges, short clean nail, lit by a cold blue-white phone-screen glow; the only non-clay object in the image.
+Locked camera, close-up, centered. Teko draws a big circle with a stick of charcoal on the inside of an invisible pane of glass, in the center of the frame. The giant photorealistic thumb rises from the bottom edge on the viewer's side of the glass and presses into the circle, fingerprint ridges flattening against the glass. Teko presses his small clay palm against the same spot from inside, tiny and amazed, and whispers a short word. The circle stays in the middle of the frame, away from the edges.
+Warm daylight inside, cold blue-white light from the thumb's side. Sun out of frame; no sun, no sunburst, no fried egg anywhere in the image.
+The thumb is never clay; only the thumb and the top of the hand are visible, no arm. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
 ```
+
+**Sahne 7 · Telefonu eğ**
+Kadrajın dönmesi CapCut'ta yapılır (O.3); Buzzy'den yalnızca kayma istenir.
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; maroon-crimson cape and loincloth with gold step-fret borders.
+Locked camera, medium-wide shot. The whole world slides diagonally down into the bottom-left corner of the frame: Teko, the Sun God, loose stones, feathers and a cacao cup slide and pile up against the invisible left glass wall like marbles in a tilted box, Teko squashed under the Sun God's belly, shouting. Xolo floats calmly in the empty upper part of the frame, unaffected, and speaks a short line before the slide.
+Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, distant green hills, blue sky. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
+No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Sahne 8 · Bir parmaklı tanrı**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; maroon-crimson cape and loincloth with gold step-fret borders.
+Locked camera, medium shot. Everything is level again. The Sun God rubs his lower back with one hand, squints suspiciously into the lens with his head tilted and speaks a short line. Xolo floats beside him, arms crossed, flat expression, and answers with a short line. Faint smudges and a charcoal circle remain on the glass.
+Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, distant green hills, blue sky. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
+Nobody enters or exits through the left or right edges. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Sahne 9 · Işık söner**
+Buzzy'den yalnızca şıklatma ve kararma istenir; tam siyah (#000000) CapCut'ta konur (O.4). Güneşin sönmesi SUN LOCK istisna listesinde.
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+Locked camera, medium shot. Teko leans close to the glass, eyes wide, and speaks a short line. Xolo raises his hand and snaps his fingers; the clay fried-egg sun in the sky goes dark like a lamp being switched off, and all light drains from the world, from the edges toward the center, until the frame is almost black.
+Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, distant green hills, blue sky. At the start, high in the upper right of the sky, the only sun: a giant clay fried egg with a glossy antique-gold yolk, no face, no rays; it is the light that switches off.
+Nobody enters or exits through the left or right edges. No second sun, no fried egg on any surface. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Sahne 10 · Çatlak**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+Locked camera, close-up on Teko. Harsh white light. Teko's two clay palms are flat against an invisible pane of glass, fingers spread; white cracks spread outward from under his hands like frost. His face between his hands, determined, speaking a short line. The whole world behind him slowly smears and drags upward, as if the screen is being scrolled.
+Sun out of frame; no sun, no sunburst, no fried egg anywhere in the image.
+No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Sahne 11 · Grab my hand**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+Forced perspective toward the lens. The invisible glass shatters in the center into a jagged hole; cold blue-white light pours in through the hole across the warm clay scene; warm clay dust drifts out toward the lens. Teko pushes his clay arm through the hole straight at the camera, his open hand huge in the foreground, his face small and pleading behind it, shouting. Glass shards suspended in the air.
+Sun out of frame; no sun, no sunburst, no fried egg anywhere in the image.
+No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Sahne 12 · Kile dönen başparmak**
+Model dönüşümü başaramazsa iki plakayı ayrı üret ve CapCut maskesiyle birleştir (O.5).
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+THE THUMB: a giant photorealistic human thumb, real skin texture, fingerprint ridges, short clean nail, lit by a cold blue-white phone-screen glow; the only non-clay object in the image.
+Macro shot. The real thumb, entering from the bottom edge, touches the tip of Teko's clay finger. Starting at the point of contact, the thumb turns into matte sculpted clay: a sharp, irregular boundary moves down the thumb, real skin on one side, clay on the other; the fingerprint becomes carved grooves and a crimson step-fret pattern creeps across the clay part.
+Sun out of frame; no sun, no sunburst, no fried egg anywhere in the image.
+The thumb is real skin at the start. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Sahne 13 · Akışa düşüş**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel, turquoise-strapped sandals.
+XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; maroon-crimson cape and loincloth with gold step-fret borders.
+Wide shot. The whole world rockets upward in a fast vertical smear. Teko, both hands clutching the half-clay thumb, is yanked out through the jagged hole and falls down past the bottom edge of the frame, legs kicking, mouth wide, screaming. Glass shards and feathers spin around him. Xolo and the Sun God small near the top of the frame, watching. The camera moves only vertically.
+Sun out of frame; no sun, no sunburst, no fried egg anywhere in the image.
+Nobody enters or exits through the left or right edges. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Sahne 14 · Eksik biri**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; maroon-crimson cape and loincloth with gold step-fret borders.
+Locked camera, medium shot, eye level. A jagged hole in the glass in the center of the frame, a thin shaft of cold blue light falling through it onto the dusty pyramid top. Xolo and the Sun God side by side, both looking down toward the bottom edge of the frame; the Sun God speaks a short line, then Xolo turns to the lens and answers. Dust settling, a single turquoise feather drifting down. Quiet, slightly faded colors.
+Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, distant green hills, blue sky. Hazy, high in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
+Nobody enters or exits through the left or right edges. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Sahne 15 · Don't swipe**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+XOLO: small chubby pink male axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+Locked camera, extreme close-up. Xolo floats right up to the cracked glass, face in the upper-middle of the frame, half-lidded flat eyes straight into the lens, galaxy eye spinning slowly, and speaks a short line with a pause in the middle. In the last half-second, a tiny clay hand with turquoise bracelets grips the bottom edge of the frame from below.
+Sun out of frame; no sun, no sunburst, no fried egg anywhere in the image.
+No text, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no dialogue audio.
+```
+
+**Kaldırılan:** 30 saniyelik üç parça prompt'u (PART 1–3) yer tutucu içerdiği ve Buzzy 6 saniyelik klip ürettiği için çıkarıldı. Sahnelerin akışı G, H, K ve L bölümlerinde duruyor.
 
 ---
 
@@ -387,43 +473,43 @@ Professional animation storyboard sheet, wide landscape page with five tall vert
 
 **Storyboard 2 · Part 2**
 ```
-Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, Aztec pyramid top. Frame 1: a charcoal circle drawn on glass, a giant photorealistic human thumb pressing into it from outside, the apprentice's small clay palm pressed against it from inside. Frame 2: the whole world tilted, characters and stones piled in the bottom corner against an invisible wall. Frame 3: the rotund sun god squinting suspiciously at the viewer, the axolotl with arms crossed. Frame 4: a completely black frame. Frame 5: the apprentice's palms flat on glass, cracks spreading from under his hands, the world smeared upward. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
+Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, Aztec pyramid top, the clay fried-egg sun in the sky whenever the sky is visible. Frame 1: a charcoal circle drawn on glass, a giant photorealistic human thumb pressing into it from outside, the apprentice's small clay palm pressed against it from inside. Frame 2: the whole world tilted, characters and stones piled in the bottom corner against an invisible wall. Frame 3: the rotund sun god squinting suspiciously at the viewer, the axolotl with arms crossed. Frame 4: a completely black frame. Frame 5: the apprentice's palms flat on glass, cracks spreading from under his hands, the world smeared upward. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
 ```
 
 **Storyboard 3 · Part 3**
 ```
-Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look. Frame 1: glass shattering, a jagged hole, cold blue light pouring in, the apprentice's clay arm reaching through toward the viewer in forced perspective. Frame 2: macro of a real human thumb touching a clay fingertip and turning into clay at the point of contact. Frame 3: the apprentice yanked out through the hole, falling past the bottom edge. Frame 4: the axolotl and the rotund god staring down at the bottom edge, a hole in the glass. Frame 5: the axolotl close to the glass, a tiny clay hand gripping the bottom edge. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
+Professional animation storyboard sheet, wide landscape page with five tall vertical 9:16 frames side by side, thin clean dark separators. Stylized 3D clay animation look, the clay fried-egg sun in the sky whenever the sky is visible, never as a prop on a surface. Frame 1: glass shattering, a jagged hole, cold blue light pouring in, the apprentice's clay arm reaching through toward the viewer in forced perspective. Frame 2: macro of a real human thumb touching a clay fingertip and turning into clay at the point of contact. Frame 3: the apprentice yanked out through the hole, falling past the bottom edge. Frame 4: the axolotl and the rotund god staring down at the bottom edge, a hole in the glass. Frame 5: the axolotl close to the glass, a tiny clay hand gripping the bottom edge. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
 ```
 
 ---
 
 ## L · Keyframe prompt'ları
 
-**Kullanım:** `[STYLE LOCK]` + ilgili karakter kilitleri + VERTICAL WORLD / THE SUN / THE GLASS / THE THUMB tanımları + aşağıdaki satır + `[NEGATIVE]`. Sahne 9 tam siyah olduğu için keyframe'i yok; KF09 siyahtan hemen önceki an. **SUN LOCK:** Gökyüzü görünen her keyframe'e THE SUN tanımı ve güneş negatifi eklenir (docs/Seri_Kurallari.md); güneş görünmüyorsa "sun out of frame" yazılır.
+**Kullanım:** Köşeli parantezli adlar yer tutucudur; araca göndermeden önce metnin kendisiyle değiştirilir (EP03 Sanat Yönetimi Paketi ve F bölümü). `[STYLE LOCK]` + ilgili karakter kilitleri + VERTICAL WORLD / THE SUN / THE GLASS / THE THUMB tanımları + aşağıdaki satır + `[NEGATIVE]`. Sahne 9 tam siyah olduğu için keyframe'i yok; KF09 siyahtan hemen önceki an. **SUN LOCK:** Gökyüzü görünen her keyframe'e THE SUN tanımı ve güneş negatifi eklenir (docs/Seri_Kurallari.md); güneş görünmüyorsa "sun out of frame" yazılır.
 
 **KF01 · Açılış ve döngü noktası · Camın içinden bakan yüz**
 ```
-Vertical 9:16, extreme close-up, eye level. TEKO's face pressed flat against the glass from inside, nose and one cheek squashed, a feather bent against the glass. Round patches of breath fog cloud the glass; he has just wiped a small clear peephole with his sleeve, and through it his huge bulging bloodshot eye stares straight into the lens. The Aztec pyramid top soft behind him in bright daylight, the clay fried-egg sun in the sky above. His face sits in the upper-middle of the frame.
+Vertical 9:16, extreme close-up, eye level. TEKO's face pressed flat against the glass from inside, nose and one cheek squashed, a feather bent against the glass. Round patches of breath fog cloud the glass; he has just wiped part of it clear with a corner of his crimson poncho, and his huge bulging bloodshot eyes stare straight into the lens. The Aztec pyramid top soft behind him in bright daylight, the clay fried-egg sun in the sky above. His face sits in the upper-middle of the frame; his mouth stays above the lower quarter of the frame. The Aztec pyramid top has no ornaments.
 ```
 
-**KF02 · Yeni sezon · Kayıtsız tanık**
+**KF02 · Kayıtsız tanık**
 ```
-Vertical 9:16, medium shot. XOLO floats in the center of the frame, half-lidded bored eyes on the camera, galaxy eye spinning. Below him, TEKO is falling out of the bottom of the frame, arms up, a fogged face-print left on the glass where he was. The world is caught mid-jolt, slightly smeared upward.
+Vertical 9:16, medium shot. XOLO floats in the center of the frame, half-lidded bored eyes on the camera, galaxy eye spinning. Below him, TEKO is falling out of the bottom of the frame, arms up, a fogged face-print left on the glass where he was. The world is caught mid-jolt, slightly smeared upward. The clay fried-egg sun high in the upper right of the sky, the only sun.
 ```
 
 **KF03 · Knock knock · Camdaki titreşim**
 ```
-Vertical 9:16, close-up. TEKO's knuckles rap on the glass from inside; three circular ripple rings spread across the invisible glass, catching the light. His face behind his fist, eyebrows up, waiting for an answer. Xolo out of focus beside him.
+Vertical 9:16, close-up. TEKO's knuckles rap on the glass from inside; three circular ripple rings spread across the invisible glass, catching the light. His face behind his fist, eyebrows up, waiting for an answer. Xolo out of focus beside him. Sun out of frame.
 ```
 
 **KF04 · Donma · Planlı duraklama**
 ```
-Vertical 9:16, medium shot. TEKO holds one finger up toward the camera, eyes wide, mid-request. Behind him everything is frozen: a bird stopped mid-flap, a feather suspended in the air, XOLO caught mid-blink with one eye half shut. A perfectly still, slightly absurd tableau.
+Vertical 9:16, medium shot. TEKO holds one finger up toward the camera, eyes wide, mid-request. Behind him everything is frozen: a bird stopped mid-flap, a feather suspended in the air, XOLO caught mid-blink with one eye half shut. In the background SUN GOD pours cacao from a painted jug toward his cup, the brown stream frozen mid-air. The clay fried-egg sun high in the upper right of the sky. A perfectly still, slightly absurd tableau.
 ```
 
 **KF05 · Sun God girer · Gecikmeli kakao**
 ```
-Vertical 9:16, medium-wide. SUN GOD at the edge of the pyramid top, holding a painted jug; a stream of cacao has just splashed down onto his sandals, brown droplets mid-air. He glares straight at the camera, unimpressed. TEKO in the foreground, pointing at the lens, delighted.
+Vertical 9:16, medium-wide. SUN GOD at the edge of the pyramid top, a painted jug in one hand and his empty cacao cup in the other; the stream of cacao has missed the cup and just splashed down onto his sandals, brown droplets mid-air. He glares straight at the camera, unimpressed. TEKO in the foreground, pointing at the lens, delighted. The clay fried-egg sun high in the upper right of the sky.
 ```
 
 **KF06 · Temas · Camın iki yüzü**
@@ -433,17 +519,17 @@ Vertical 9:16, close-up, eye level, center of the frame. A charcoal circle drawn
 
 **KF07 · Eğilme · Kutudaki misketler**
 ```
-Vertical 9:16, the whole world tilted about 15 degrees. Everything has slid into the bottom-left corner and piled against the invisible left wall: TEKO squashed under the SUN GOD's belly, loose stones, feathers and a cacao cup heaped together. XOLO floats calmly in the empty upper part of the frame, untouched, gills drifting.
+Vertical 9:16, the whole world tilted about 15 degrees. Everything has slid into the bottom-left corner and piled against the invisible left wall: TEKO squashed under the SUN GOD's belly, loose stones, feathers and a cacao cup heaped together. XOLO floats calmly in the empty upper part of the frame, untouched, gills drifting. The clay fried-egg sun high in the upper right of the sky, the only sun.
 ```
 
 **KF08 · Kuşku · Yeni tanrı**
 ```
-Vertical 9:16, medium shot. SUN GOD rubbing his lower back with one hand, squinting suspiciously at the camera, head tilted. XOLO floats beside him, arms crossed, flat expression. Behind them, faint smudges and a charcoal circle remain on the glass.
+Vertical 9:16, medium shot. SUN GOD rubbing his lower back with one hand, squinting suspiciously at the camera, head tilted. XOLO floats beside him, arms crossed, flat expression. Behind them, faint smudges and a charcoal circle remain on the glass. The clay fried-egg sun high in the upper right of the sky, the only sun.
 ```
 
 **KF09 · Ayna öncesi · Parmak şıklatma**
 ```
-Vertical 9:16, medium shot. XOLO mid-snap, two fingers just clicked, a tiny puff of dust at his fingertips. The light in the world is already half-gone, draining from the edges toward the center; TEKO leans close to the glass, eyes wide, ready to see. One frame before total darkness.
+Vertical 9:16, medium shot. XOLO mid-snap, two fingers just clicked, a tiny puff of dust at his fingertips. The light in the world is already half-gone, draining from the edges toward the center; TEKO leans close to the glass, eyes wide, ready to see. One frame before total darkness. The clay fried-egg sun in the upper right of the sky is dimming like a lamp being switched off.
 ```
 
 **KF10 · Çatlak · Dışarı çıkma isteği**
@@ -453,27 +539,27 @@ Vertical 9:16, close-up. TEKO's two clay palms flat against the glass, fingers s
 
 **KF11 · Kırılma · Lense uzanan el**
 ```
-Vertical 9:16, forced perspective toward the lens. The glass has shattered in the center into a jagged hole. TEKO's clay arm pushes through the hole straight at the camera, his open hand huge in the foreground, his face small and pleading behind it. Cold blue-white light pours in through the hole across the warm clay scene; warm clay dust drifts out toward the viewer. Glass shards suspended in the air.
+Vertical 9:16, forced perspective toward the lens. The glass has shattered in the center into a jagged hole. TEKO's clay arm pushes through the hole straight at the camera, his open hand huge in the foreground, his face small and pleading behind it. Cold blue-white light pours in through the hole across the warm clay scene; warm clay dust drifts out toward the viewer. Glass shards suspended in the air. Sun out of frame.
 ```
 
 **KF12 · Dönüşüm · Kile dönen başparmak**
 ```
-Vertical 9:16, macro. A real photorealistic human thumb touches the tip of TEKO's clay finger. Starting at the point of contact, the thumb is turning into clay: a sharp, irregular boundary moves down the thumb, real skin on one side, matte sculpted clay on the other; the fingerprint becomes carved grooves and a crimson step-fret pattern creeps across the clay part.
+Vertical 9:16, macro. A real photorealistic human thumb touches the tip of TEKO's clay finger. Starting at the point of contact, the thumb is turning into clay: a sharp, irregular boundary moves down the thumb, real skin on one side, matte sculpted clay on the other; the fingerprint becomes carved grooves and a crimson step-fret pattern creeps across the clay part. Sun out of frame.
 ```
 
 **KF13 · Düşüş · Akışa kayboluş**
 ```
-Vertical 9:16, wide. The whole world smeared upward in a fast stroke. TEKO, both hands clutching the half-clay thumb, is yanked out through the hole and falls past the bottom edge of the frame, legs kicking, mouth wide. Shards of glass and feathers spin around him. XOLO and SUN GOD small above, watching.
+Vertical 9:16, wide. The whole world smeared upward in a fast stroke. TEKO, both hands clutching the half-clay thumb, is yanked out through the hole and falls past the bottom edge of the frame, legs kicking, mouth wide. Shards of glass and feathers spin around him. XOLO and SUN GOD small above, watching. Sun out of frame.
 ```
 
 **KF14 · Sonrası · Eksik biri**
 ```
-Vertical 9:16, medium shot, eye level. A jagged hole in the glass in the center of the frame, a thin shaft of cold blue light falling through it onto the dusty pyramid top. XOLO and SUN GOD side by side, both looking down toward the bottom edge of the frame. Dust settling, a single turquoise feather drifting down. Quiet.
+Vertical 9:16, medium shot, eye level. A jagged hole in the glass in the center of the frame, a thin shaft of cold blue light falling through it onto the dusty pyramid top. XOLO and SUN GOD side by side, both looking down toward the bottom edge of the frame. Dust settling, a single turquoise feather drifting down. Quiet. The clay fried-egg sun hazy in the upper right of the sky.
 ```
 
 **KF15 · Son espri · Döngüden önce**
 ```
-Vertical 9:16, extreme close-up. XOLO floats right up to the cracked glass, face in the upper-middle of the frame, half-lidded flat eyes looking straight into the lens. At the very bottom edge of the frame, a tiny clay hand with turquoise bracelets grips the edge.
+Vertical 9:16, extreme close-up. XOLO floats right up to the cracked glass, face in the upper-middle of the frame, half-lidded flat eyes looking straight into the lens. At the very bottom edge of the frame, a tiny clay hand with turquoise bracelets grips the edge. Sun out of frame.
 ```
 
 ---
@@ -539,7 +625,7 @@ Ses tipleri EP03'le aynı: TEKO hızlı, gergin ve enerjik; XOLO derin, yavaş, 
 Proje 1080×1920, 24 fps olarak açılır ve toplam süre tam 01:30:00.
 
 1. Klipleri V1'e sırayla diz. 6 saniyelik klip kullanılıyorsa her klibi tam 6 saniyede kes.
-2. **Sahne 4 donması (00:22–00:23):** 24 karelik (1 saniye) bir freeze-frame koy. Sesi tamamen kes.
+2. **Sahne 4 donması (00:23–00:24):** Klibin 5. saniyesinin son karesinden 24 karelik (1 saniye) bir freeze-frame yap ve klibin son saniyesinin **yerine** koy; toplam süre değişmemeli. Sesi tamamen kes.
 3. **Sahne 7 eğilmesi:** Bütün kareyi 6–8 karede 12–15 derece döndür. Köşelerde boşluk kalmaması için kareyi yaklaşık %20 büyüt. "OTHER way!" repliğinde dönüşü 2–3 kare daha artır, sonra Sahne 8'in başında geri döndür.
 4. **Sahne 9 siyahı (yaklaşık 00:50–00:54):** Tam siyah (#000000) bir katman koy; vinyet, gren ya da logo olmasın. Export'ta siyahın siyah kaldığını telefonda kontrol et.
 5. **Sahne 12 dönüşümü:** Video modeli başparmağın kile dönüşmesini iyi üretmezse, gerçek başparmak ve kil başparmak plakalarını ayrı üret ve CapCut'ta parmak ucundan başlayan, aşağı yürüyen bir maskeyle birleştir.
@@ -621,7 +707,7 @@ v3'ün etkileşimi yalnızca bu bölümde kalmıyor; Sezon 1'in sonraki bölüml
 
 **v3 thumbnail prompt'u (EN):** Tek fikir: Teko'nun eli kırık camdan izleyiciye uzanıyor.
 ```
-Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcrafted stop-motion materials. The viewer's phone screen glass has shattered in the center into a jagged hole, cracks radiating to the edges. Through the hole, a skinny apprentice with an oversized head, huge bulging bloodshot eyes, buck teeth and a turquoise feather headdress with a gold skull plaque pushes his clay arm straight out toward the viewer, his open hand huge in forced perspective, his face behind it amazed and pleading. Cold blue-white light pours in through the hole; warm clay dust and glass shards drift out toward the viewer. Behind him, small and calm: a chubby pink floating axolotl with a galaxy third eye, half-lidded and bored. Series palette: obsidian black, turquoise, antique gold, crimson, axolotl pink. Clean empty space in the top fifth for a title. No text, no letters, no logos, no watermark, no neon, no lightning.
+Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcrafted stop-motion materials. The viewer's phone screen glass has shattered in the center into a jagged hole, cracks radiating to the edges. Through the hole, a skinny apprentice with an oversized head, huge bulging bloodshot eyes, buck teeth and a turquoise feather headdress with a gold skull plaque pushes his clay arm straight out toward the viewer, his open hand huge in forced perspective, his face behind it amazed and pleading. Cold blue-white light pours in through the hole; warm clay dust and glass shards drift out toward the viewer. Behind him, small and calm: a chubby pink floating axolotl with a galaxy third eye, half-lidded and bored. Series palette: obsidian black, turquoise, antique gold, crimson, axolotl pink. Clean empty space in the top fifth for a title. Sun out of frame. No text, no letters, no logos, no watermark, no neon, no lightning, no sun, no sunburst.
 ```
 
 ---
@@ -653,4 +739,5 @@ Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcraf
 | Döngü | Test edilmeli | KF01 ile son karenin geçişi telefonda izlenmeli |
 | Prompt'lar yazısız mı? | Evet | Hepsinde açık "no text" negatif listesi var |
 | Sezon planıyla uyum | Kısmen | DEATH NOT FOUND 3. bölüm, sezon 11 bölüm; tam sıralama ve 4. duvar bütçesi onay bekliyor (Sezon1_Siralama.md) |
-| Buzzy uyumu | Test edilmeli | Klip süresi ve referans görsel desteği (J bölümü) |
+| Buzzy uyumu | Kısmen test edildi | Test turu 1: 3 klipten 2'si yatay çıktı, güneş kuralı yanlış uygulandı; prompt'lar düzeltildi (J). Sahne 4–15 denenmedi. Azami klip süresi ve referans görsel desteği hâlâ bilinmiyor |
+| Sahneler arası tutarlılık | Düzeltildi | Sahne 1'de poncho ile silme her bölümde aynı; Sahne 4–5'te kakao donmadan önce sahnede; CapCut donması 00:23–00:24 ve süreyi uzatmıyor |

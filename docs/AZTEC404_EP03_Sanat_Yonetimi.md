@@ -145,7 +145,7 @@ Clay townspeople with round simple faces, plain crimson and turquoise woven clot
 2. **Sahne 12'de "tek renk Xolo'nun gözü".** Bir önceki keyframe'de (KF11) yeşil ORA güneşi gökyüzünde. ORA kadraja girerse tek renk noktası kuralı bozulur. **Çözüm:** KF12 gökyüzünü kadraj dışında bırakan bir açıyla çekilir.
 3. **Sahne 8 ile Sahne 9 arasında ORA'nın konumu.** Sahne 8'de ORA'nın yüzü piramide yansıtılıyor, Sahne 9'da maske gökyüzüne yükseliyor. Önerim şu: Sahne 8'deki görüntü, Sun Stone odasından piramidin cephesine yansıyan yeşil bir projeksiyon. Sahne 9'da fiziksel maske piramidin tepesindeki tapınaktan, kablolarını kopararak yükseliyor.
 4. **Birden fazla eylem içeren sahneler (3, 9, 13, 14).** Her keyframe tek bir an göstermeli. Aşağıdaki prompt'larda her biri için tek bir an seçildi; diğer eylem video prompt'unda kalıyor.
-5. ~~Thumbnail numarası~~ **Çözüldü.** Konsept Havuzu'na göre "S02 EP01" thumbnail'ı 2. sezona ayrılan EVERY SCROLL bölümüne ait. EP03 ile ilgisi yok.
+5. ~~Thumbnail numarası~~ **Çözüldü.** Konsept Havuzu'na göre "S02 EP01" thumbnail'ı EVERY SCROLL'a ait; bölüm artık S01E02, etiketi "EP 02" olarak düzeltilmeli. EP03 ile ilgisi yok.
 6. **Basılmayan düğme (sezon ipliği) EP03'te eksik.** Sun Stone'un ortasındaki küçük obsidyen düğme her bölümde 1–2 saniyelik bir easter egg olarak görünmeli. EP03'ün üç sahnesi (3, 4 ve 5) Sun Stone odasında geçiyor ama hiçbirinde düğme yok. Bu yüzden KF03 ve KF05'e eklendi. Sahne 5'teki şaka için önerim: Teko kola uzanmadan önce eli bir an düğmenin üzerinde duruyor, sonra vazgeçip kolu çekiyor.
 
 ---
