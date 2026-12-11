@@ -361,26 +361,34 @@ RULES: Faces in the upper half of the frame. Nobody enters or exits through the 
 - Çıkarılan iki replik: Sun God "This is not in my job description." ve Xolo "Flawless system." (Xolo yalnızca sırıtıyor.)
 - Paranın üstündeki piramit tarifi uzunluk için kısaldı ("small worn gold coin").
 
-**Ayarlar:** 9:16, 45 sn, mümkünse 1080p. Referans görsel kabul ediliyorsa `docs/refs/` kırpımları. Prompt yaklaşık 3990 karakter.
+**Ayarlar:** 9:16, 45 sn, mümkünse 1080p. Referans görsel kabul ediliyorsa `docs/refs/` kırpımları. Prompt yaklaşık 3760 karakter.
+
+**v2 (ses düzeltmesi):** Aşağıdaki prompt, M2 bölümündeki ses kurallarıyla yeniden yazıldı; replikler 100 kelimeden 87'ye indi. Ayrıntı ve kısaltılan replikler: M2.
 
 ```
-Stylized 3D clay stop-motion animation, vertical 9:16, 24fps on twos, 45 seconds, one continuous scene. Matte clay with fingerprints, carved stone, woven textiles, antique gold, turquoise. Grotesque-cute characters. Warm candlelight, deep shadows. Locked medium shot; slow push-in on the last line.
+Stylized 3D clay stop-motion animation, vertical 9:16, 24fps on twos, 45 seconds, one continuous scene. Matte clay with fingerprints, carved stone, antique gold, turquoise. Grotesque-cute characters. Warm candlelight, deep shadows. Locked medium shot; slow push-in on the last line.
 CHARACTERS:
-TEKO: skinny teen apprentice, oversized head, huge bulging bloodshot eyes, buck teeth, turquoise geometric paint on the forehead and both cheeks, headband with a square gold skull plaque and a tall fan of turquoise feathers, crimson step-fret poncho, satchel. Voice: fast, nervous, energetic teenage boy.
-XOLO: small chubby pink male axolotl deity speckled with tiny orange and magenta dots, floating cross-legged, three magenta feathery gills, half-lidded bored yellow eyes, a vertical third eye on the forehead with a spinning purple-pink galaxy, stepped turquoise-and-gold crown. Voice: deep, slow, flat, bored male.
-SUN GOD: short, very rotund weary deity, bare belly painted with crimson spirals, droopy eyelids, red cheek stripes, huge round turquoise-and-gold mosaic headdress with red, orange and purple feathers, crimson cape, holding a painted ceramic cacao cup. Voice: slow, grumpy, tired old male.
-DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice a man's height, set into the wall; round eye sockets lit from inside; a glyph panel on its forehead; a coin slot between its square stone teeth; a round gold-and-turquoise refund button on its cheek. Voice: polite, cheerful, overly smooth automated female.
-SETTING: a dark underground ritual chamber full of flickering candles on stone ledges; soft in the background, a carved basalt sun-calendar disc with a small untouched obsidian button at its center. No sky, no sun.
-TIMELINE (dialogue in English, spoken exactly as quoted):
-0-4s: The machine's eyes light up turquoise with a hum; its panel glows with a skull glyph and a coin glyph. Teko recoils: "They sell death for one gold coin?!" Xolo, flat: "It was two before inflation." The Sun God sips his cacao.
-4-11s: Teko holds up a small worn gold coin, eyes huge: "If we buy death, nobody can die!" Xolo: "Your logic is terrifyingly wrong." Teko: "I know what I'm doing... I think." He drops the coin into the slot in the machine's teeth: clink, gears grind.
-11-17s: The machine shakes; its eyes turn a dull crimson red; loose stones float up into the air. Machine: "Death not found." Teko: "That's a good thing... right?" Xolo's galaxy eye spins faster. Xolo: "No."
-17-21s: Chaos, no dialogue: small clay skulls on the ledges come alive and dance; two cute chunky bone-white clay skeletons run up and down behind the characters; the steam from the Sun God's cup freezes in mid-air as a still curl of cotton wool.
-21-25s: Sun God stares at the frozen steam: "Now I have to deal with this too?" Xolo: "Technically, yes."
-25-33s: Teko hammers the refund button with both fists: "Give me my gold back!" Machine: "Refunds are available to deceased customers only." Teko, screaming: "BUT NOBODY CAN DIE ANYMORE!" Machine: "Thank you for your understanding." Xolo smirks.
-33-40s: Soft cosmic purple light and swirling cotton-wool smoke pour from the machine's mouth onto Xolo. Machine: "Death office vacant. Assigning new administrator." A ghostly purple-white smoke skull appears above Xolo's head inside a ring of small turquoise glyph tiles. Xolo: "Great. Another job I didn't ask for." The Sun God smiles for the first time: "Welcome to the club."
-40-45s: Teko shuffles up shyly: "Um... can I have my gold back?" Xolo slowly turns and looks straight into the lens, half-lidded: "The universe was a mistake anyway." Hold still on his face.
-RULES: Faces in the upper half of the frame. No entries or exits through the side edges. Refund button gold and turquoise, never black. Red and purple light soft, not neon. No text, letters, numbers, subtitles, logos, hologram, lens flare, plastic skin, gore or background music.
+TEKO: skinny teen apprentice, oversized head, huge bulging bloodshot eyes, buck teeth, turquoise paint on the forehead and both cheeks, gold skull plaque headband with a tall fan of turquoise feathers, crimson step-fret poncho, satchel.
+XOLO: small chubby pink male axolotl deity speckled with orange and magenta dots, floating cross-legged, magenta feathery gills, half-lidded bored yellow eyes, a vertical third eye with a spinning purple-pink galaxy, turquoise-and-gold crown.
+SUN GOD: short, very rotund weary deity, bare belly painted with crimson spirals, droopy eyelids, red cheek stripes, huge round turquoise-and-gold mosaic headdress with red, orange and purple feathers, crimson cape, painted cacao cup in hand.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull set into the wall, glowing eye sockets, a glyph panel on its forehead, a coin slot between its stone teeth, a round gold-and-turquoise refund button on its cheek, a hinged stone jaw.
+SETTING: a dark underground ritual chamber with flickering candles on stone ledges; soft in the background, a carved basalt sun-calendar disc with a small untouched obsidian button at its center. No sky, no sun.
+VOICE CAST (each voice fixed for the whole video, never swapped):
+TEKO = high-pitched, fast, squeaky nervous teenage boy.
+XOLO = very deep, slow, flat monotone male.
+SUN GOD = gravelly, slow, grumpy old man.
+MACHINE = calm, polite female announcer with a stone echo; its stone jaw opens and closes only when it speaks.
+AUDIO RULES: English only. One speaker at a time, a short pause after every line, each line spoken once, exactly as written. Only the speaking character's mouth moves; all other mouths stay closed. No narrator, no extra voices, no mumbling, no music.
+TIMELINE:
+0-5s: The machine's eyes light up turquoise with a hum. TEKO recoils and says: "They sell death for one gold coin?!" XOLO says: "It was two before inflation."
+5-11s: Teko holds up a small worn gold coin. TEKO says: "If we buy death, nobody can die!" XOLO says: "Your logic is terrifyingly wrong." Teko drops the coin into the slot: clink, gears grind.
+11-17s: The machine shakes; its eyes turn dull crimson; stones float up. MACHINE says: "Death not found." TEKO says: "That's a good thing... right?" XOLO says: "No."
+17-21s: No dialogue. Small clay skulls on the ledges dance; two cute clay skeletons run up and down in the background; the steam from the Sun God's cup freezes in mid-air.
+21-25s: SUN GOD stares at the frozen steam and says: "Now I have to deal with this too?"
+25-33s: Teko hammers the refund button with both fists. TEKO shouts: "Give me my gold back!" MACHINE says: "Refunds are for dead customers only." TEKO screams: "But nobody can die!" MACHINE says: "Thank you for your understanding."
+33-40s: Soft purple light and cotton-wool smoke pour from the machine's mouth onto Xolo; a purple-white smoke skull appears above his head. MACHINE says: "New administrator assigned." XOLO says: "Great. Another job I didn't ask for." The Sun God smiles. SUN GOD says: "Welcome to the club."
+40-45s: TEKO, shy, says: "Can I have my gold back?" Xolo turns and looks into the lens. XOLO says: "The universe was a mistake anyway." Silence, hold on his face.
+RULES: Faces in the upper half of the frame. No entries or exits through the side edges. Soft red and purple light, not neon. No text, letters, numbers, subtitles, logos, hologram, lens flare, plastic skin or gore.
 ```
 
 CapCut: ekran yazıları ve finaldeki siyah ekran + bildirim sesi (O bölümü). Siyah ekranı klibin sonuna 1 sn ekle (toplam 46 sn).
@@ -526,6 +534,65 @@ No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, 
 | KORO (00) | Alt kenarın ötesinden çok sayıda küçük, üst üste binen ses. |
 
 **Sıkışık sahneler:** 04B (6 sn, 3 replik) ve 05 (10 sn, 5 replik). Buzzy replikleri yetiştiremezse klibi 1–2 sn uzun üret ve araları CapCut'ta kırp; ya da kayıtları M tablosuna göre ayrı bindir.
+
+---
+
+## M2 · Seslendirme sorunları ve çözümleri
+
+Video modeli sesi ve ağız hareketini aynı anda üretiyor. Uzun ve çok konuşmacılı kliplerde tipik hatalar ve prompt'taki karşılıkları:
+
+| Belirti | Muhtemel sebep | Prompt'taki çözüm |
+|---|---|---|
+| Replik yanlış karaktere gidiyor; iki karakter aynı anda konuşuyor | "Xolo:" gibi senaryo biçimi model için belirsiz | Her replik "TEKO says: ..." biçiminde; AUDIO RULES: "Only the speaking character's mouth moves; all other mouths stay closed." |
+| Teko'nun ya da Xolo'nun sesi klip içinde veya klipten klibe değişiyor | Ses tarifi her sahnede farklı ya da yumuşak | Prompt'un başında sabit **VOICE CAST** bloğu; sesler birbirinden çok uzak: Teko ince ve hızlı, Xolo çok pes ve tekdüze, Sun God hırıltılı yaşlı, makine kadın anons sesi |
+| Makinenin replikleri Teko'ya ya da hiç kimseye gitmiyor | Ağzı olmayan bir nesnenin konuşması | Makineye menteşeli taş çene eklendi: "its stone jaw opens and closes only when it speaks." |
+| Replikler atlanıyor, kısalıyor ya da üst üste biniyor | Saniyede 2,5 kelimeden fazla diyalog | 45 sn'de 87 kelime; her replikten sonra kısa duraklama; uzun replikler kısaltıldı |
+| Büyük harfli replik bağırma yerine bozuk okunuyor | "BUT NOBODY CAN DIE ANYMORE!" | Küçük harf + "TEKO screams:" |
+| Arka planda mırıltı, anlatıcı ya da müzik | Negatif yok | "No narrator, no extra voices, no mumbling, no music." |
+
+**Bu sürümde kısaltılan replikler (senaryonun aslı G bölümünde):**
+- MAKİNE: "Refunds are available to deceased customers only." → "Refunds are for dead customers only."
+- TEKO: "BUT NOBODY CAN DIE ANYMORE!" → "But nobody can die!"
+- MAKİNE: "Death office vacant. Assigning new administrator." → "New administrator assigned."
+- TEKO: "Um... can I have my gold back?" → "Can I have my gold back?"
+- Çıkarılanlar (J3'te zaten yoktu): "I know what I'm doing... I think.", "Technically, yes.", "This is not in my job description.", "Flawless system."
+
+**Diğer prompt'lara eklemek için ses bloğu (kopyala-yapıştır):** Karakter tariflerinin hemen altına koy; o klipte olmayan karakterin satırını sil.
+```
+VOICE CAST (each voice fixed for the whole video, never swapped):
+TEKO = high-pitched, fast, squeaky nervous teenage boy.
+XOLO = very deep, slow, flat monotone male.
+SUN GOD = gravelly, slow, grumpy old man.
+MACHINE = calm, polite female announcer with a stone echo; its stone jaw opens and closes only when it speaks.
+AUDIO RULES: English only. One speaker at a time, a short pause after every line, each line spoken once, exactly as written. Only the speaking character's mouth moves; all other mouths stay closed. No narrator, no extra voices, no mumbling, no music.
+```
+
+**Üretimde sıralama:**
+1. Önce 45 sn klibi bu prompt'la üret. Ses doğruysa bitti.
+2. Görüntü iyi, ses kötüyse klibi **yeniden üretme**. Sesi CapCut'ta kapat; replikleri ayrı bir metin-ses aracında (hep aynı dört ses ayarıyla) kaydet ve aşağıdaki zaman çizelgesine göre bindir. Ağız hareketi aynı replik için üretildiğinden kabaca oturur.
+3. Ses ve görüntü ikisi de kötüyse 45 sn yerine J2'deki 2 × 30 sn yoluna geç: klip başına daha az replik, daha az hata. J2 prompt'larına yukarıdaki ses bloğunu ekle.
+
+**Dublaj zaman çizelgesi (45 sn klip):**
+
+| Zaman | Karakter | Replik |
+|---|---|---|
+| 00:01 | TEKO | They sell death for one gold coin?! |
+| 00:03 | XOLO | It was two before inflation. |
+| 00:06 | TEKO | If we buy death, nobody can die! |
+| 00:08 | XOLO | Your logic is terrifyingly wrong. |
+| 00:12 | MAKİNE | Death not found. |
+| 00:14 | TEKO | That's a good thing... right? |
+| 00:16 | XOLO | No. |
+| 00:22 | SUN GOD | Now I have to deal with this too? |
+| 00:26 | TEKO | Give me my gold back! |
+| 00:28 | MAKİNE | Refunds are for dead customers only. |
+| 00:30 | TEKO | But nobody can die! |
+| 00:31,5 | MAKİNE | Thank you for your understanding. |
+| 00:34 | MAKİNE | New administrator assigned. |
+| 00:36 | XOLO | Great. Another job I didn't ask for. |
+| 00:38,5 | SUN GOD | Welcome to the club. |
+| 00:41 | TEKO | Can I have my gold back? |
+| 00:43 | XOLO | The universe was a mistake anyway. |
 
 ---
 
