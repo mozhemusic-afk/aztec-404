@@ -1,5 +1,7 @@
 # AZTEC 404 — S01E03 DEATH NOT FOUND · Soğuk açılış ve knock knock esprisinin sonu
 
+> Bölümün tam üretim paketi: `docs/S01E03_DEATH_NOT_FOUND_Uretim_Paketi.md` (bu soğuk açılış = Sahne 1–2, Wan klip A).
+
 **Bağlantı:** S01E02 EVERY SCROLL'un Q bölümündeki iplikler (knock knock, Teko'nun dönüşü, camdaki delik).
 **Süre:** 12 saniye (2 sahne × 6 sn). DEATH NOT FOUND'un ilk 12 saniyesi.
 **Format:** 9:16, 1080×1920, 24 fps.
