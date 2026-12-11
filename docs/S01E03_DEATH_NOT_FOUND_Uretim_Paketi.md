@@ -1,23 +1,35 @@
-# AZTEC 404 — S01E03 · DEATH NOT FOUND · Üretim paketi
+# AZTEC 404 — S01E03 · DEATH NOT FOUND · Teko'nun Son Altın Parası · Üretim paketi
 
-MOZHE STUDIO · YouTube Shorts · 9:16 · 90 saniye · 15 sahne × 6 saniye · Buzzy (Wan) + ChatGPT (storyboard) + CapCut
+MOZHE STUDIO · YouTube Shorts · 9:16 · **60 saniye** (isteğe bağlı soğuk açılışla 66 sn) · Buzzy (Wan) + ChatGPT (storyboard) + CapCut
 
-Soğuk açılışın ayrıntısı: `docs/S01E03_DEATH_NOT_FOUND_Soguk_Acilis.md` · Karakter kilitleri ve sanat yönetimi: `docs/AZTEC404_EP03_Sanat_Yonetimi.md` · Dünya föyleri: `docs/AZTEC404_World_Sheets.md` · Seri kuralları: `docs/Seri_Kurallari.md`
+**Kaynak:** Kullanıcının senaryosu ("AZTEC 404 · EP 02 — DEATH NOT FOUND · Teko'nun Son Altın Parası", 7 sahne, 60 sn). Bu paket o senaryoyu esas alıyor ve önceki sürümün (Mictlan ve abonelik, commit d1a454b) yerine geçiyor. Önceki sürümdeki Mictlan önerisi E08 için git geçmişinde duruyor.
+
+Karakter kilitleri: `docs/AZTEC404_EP03_Sanat_Yonetimi.md` · Dünya föyleri: `docs/AZTEC404_World_Sheets.md` · Seri kuralları: `docs/Seri_Kurallari.md`
 
 ---
 
-## 0 · Notlar ve varsayımlar
+## 0 · Senaryo ile seri kuralları arasındaki çakışmalar ve uygulanan çözümler
 
-| # | Varsayım | Neden | Onay gerekli mi? |
+Senaryonun içeriği değiştirilmedi. Aşağıdaki maddeler yalnızca **nasıl üretileceği** ile ilgili; "Karar" sütunu bu pakette uygulanan varsayılan, "Onay" sütunu senin kararını bekleyenler.
+
+| # | Çakışma | Uygulanan çözüm | Onay |
 |---|---|---|---|
-| 1 | Hikâye sezon planındaki B02 çerçevesinden kuruldu: tema abonelik ekonomisi, Mictlan krizi para kazanma fırsatına çeviriyor, sistem daha kötü bir hâlde geri dönüyor, punchline Xolo'nun. | Bana tam bir DNF senaryosu verilmedi. | **Evet.** Elinde B02 senaryosu varsa onu esas al, bu paketi ona göre düzeltirim. |
-| 2 | Ölüm "silindi" çünkü Teko EP02'de cam kırılmadan önce depolama alanı boşaltmak için açılmayan bir nişi temizledi. | Soğuk açılıştaki "Death... not found" ile bağlanıyor. | Evet (hikâye kararı). |
-| 3 | **MICTLAN'ın tasarımı bir öneri.** Aşağıdaki kilit ve karakter föyü prompt'u benim önerim. | Mictlan için bir karakter föyü görmedim. | **Evet.** B02 için hazır bir Mictlan tasarımı varsa gönder; kilidi ona göre yeniden yazarım. |
-| 4 | Figüranlar (OLD MAN, FLAT MAN) bu bölüm için yeni, tek kullanımlık karakterler. | Ölümsüzlük şakaları için iki yüz gerekiyordu. | Hayır. |
-| 5 | "Teko'yu bul" oyunu, Teko geri döndüğü için **kil başparmak muska** oyununa dönüşüyor (bir figüranın boynunda). | EP02'deki "Teko'yu bul" planı Teko'nun dönüşüyle çelişiyordu. | Hayır; EP02 Q bölümü güncellendi. |
-| 6 | Dördüncü duvar yalnızca soğuk açılışta kırılıyor (sezon bütçesi). Sahne 15'te Xolo kameraya değil Teko'ya konuşuyor. | Seri kuralı. | Hayır. |
+| 1 | **Bölüm numarası:** Senaryoda "EP 02" yazıyor; sezon sıralamasında EP02 EVERY SCROLL, DEATH NOT FOUND ise E03. | Paket S01E03 olarak adlandırıldı. | Sıralama değiştiyse söyle. |
+| 2 | **Süre:** Seri standardı 90 sn / 15 × 6 sn; senaryo 60 sn ve sahne süreleri eşit değil. | Senaryonun süreleri korundu. Sahne 04, montaj (04A, 4 sn) ve diyalog (04B, 6 sn) olarak ikiye bölündü. | Hayır. |
+| 3 | **Ekranda yazı:** "DEATH — 1 GOLD COIN", "COSMIC SYSTEM FAILURE", "NEW ADMIN DETECTED…" Seri kuralı ekranda yazı istemiyor; ayrıca video modelleri yazıyı bozuk üretir. | Buzzy'de makinenin panelinde yalnızca **uydurma glifler** üretilir; İngilizce yazılar **CapCut'ta** taş oyma görünümlü katman olarak eklenir (O bölümü). Böylece kural, ekranda yazı istenen bu bölüm için bilinçli bir istisna olarak kaydediliyor. | Yazılar hiç olmasın, yalnızca glif ve diyalogla mı anlatılsın? Söylersen kaldırırım. |
+| 4 | **Para birimi:** Dünyada günlük para kakao çekirdeği; senaryoda altın para. | Altın para korunuyor. Kural genişletildi: kakao günlük para, **altın nadir ve değerli**. Teko'nun "son altını" bu yüzden önemli. Paranın üstünde güneş değil, küçük bir basamaklı piramit oyması var (güneşle karışmasın). | Hayır. |
+| 5 | **Güneş pikselleşiyor:** SUN LOCK güneşin hep kil sahanda yumurta olmasını istiyor. | Senaryonun bilinçli değişikliği sayıldı. Yumurta güneş donuyor ve kenarları **küçük kil küplere** dağılıyor; dijital glitch, RGB kayması yok. | Hayır. |
+| 6 | **Holografik kafatası:** Hologram neon ve plastik görünüm riski taşıyor. | Mor-beyaz **pamuk dumanından** bir kafatası ve etrafında dönen turkuaz glif taşları. Mor ışık yumuşak, dumanlı. | Hayır. |
+| 7 | **Diyalog dili:** Senaryo Türkçe; önceki bölümlerin diyalogları ve YouTube paketi İngilizce. | Diyaloglar İngilizceye uyarlandı (G bölümünde Türkçe asıllarıyla yan yana). Buzzy prompt'ları İngilizce replikli. | Türkçe seslendirme istersen prompt'lardaki replikleri Türkçeye çeviririm. |
+| 8 | **"Enflasyondan önce iki altındı":** Enflasyon fiyatı artırır; "önceden iki, şimdi bir" mantık hatası gibi okunabilir. | Senin replik korundu ("It was two before inflation."). | Alternatif: "It was half a coin before inflation." İstersen değiştiririm. |
+| 9 | **Teko'nun dönüşü ve knock knock:** EP02 Teko'nun izleyicinin akışına düşmesiyle bitiyor ve sabitlenmiş yorum izleyiciyi "Who's there?" yazmaya çağırıyor. Senaryo Teko'yu açıklamasız tapınakta başlatıyor. | **İsteğe bağlı Sahne 00 (6 sn):** Teko delikten tırmanıyor, "Knock knock / Who's there? / Death. / Death who?" Teko cevap veremeden **sert kesme** ve Sahne 01'de otomatın gözleri yanıyor. "Death who?" sorusunun cevabı otomatın kendisi oluyor ve "Death not found" punchline'ı Sahne 03'te makineye kalıyor (tekrar yok). Toplam 66 sn. | **Evet:** Sahne 00 kullanılsın mı? Önerim evet. |
+| 10 | **Basılmamış obsidyen düğme ipliği** ve Teko'nun iade düğmesine defalarca basması. | Otomat, **Sun Stone odasının yan duvarına** yerleştirildi (yeni set gerekmiyor, senaryodaki "karanlık yeraltı tapınağı" ile uyumlu). Taş disk ve ortasındaki obsidyen düğme geniş planlarda arka planda flu ve dokunulmamış. İade düğmesi **altın-turkuaz**, obsidyen değil; iki düğme karışmamalı. | Hayır. |
+| 11 | **Dördüncü duvar:** Sahne 07'de Xolo kameraya dönüyor. Sezon bütçesi E03 için tek bir 4. duvar anı öngörüyordu. | Senaryodaki an korunuyor. Sahne 00 kullanılırsa bölümde iki an olur (açılışta cam, finalde bakış). Kabul edilebilir; finaldeki bakış daha güçlü. | Hayır. |
+| 12 | **Sezon ipliği:** Sezon sıralaması E03'ün "ölüm aboneliği" ipliğini başlatmasını ve E08'in (NINE LEVELS OF HOLD, Mictlan) buna dayanmasını istiyor. Senaryoda abonelik yok. | Öneri (Q bölümü): E08'in yeni bağı **Teko'nun iade talebi**. Teko altınını geri almak için ölüler diyarının dokuz katlı müşteri hizmetlerinde beklemeye alınıyor; "Ölüm makamı boş" repliği de Mictlan'ın ortadan kaybolduğunu ima ediyor. Sezon sıralaması bu öneriyle güncellendi (öneri olarak işaretli). | **Evet.** |
+| 13 | **Xolo artık ölüm tanrısı:** Kalıcı kanon değişikliği. Sonraki bölümlerde görünüşü değişecek mi? | Öneri: Xolo'nun tacında küçük bir kemik beyazı kafatası boncuğu kalıcı olsun; duman kafatası yalnızca bu bölümde. E10 XOLO.EXE HAS STOPPED'da "ölüm tanrısı çöküyor" fikri doğal. | **Evet.** |
+| 14 | **Final siyahındaki sistem bildirimi sesi.** | Senaryodaki gibi yalnızca ses. | İsteğe bağlı: bildirim sesinden sonra makinenin sesi "Your refund request has been received." (E08'e köprü). |
 
-**Test durumu:** Bu paketteki hiçbir prompt Buzzy'de denenmedi. EP02 test turundaki dersler (oran ayarı, tek parça prompt, güneş tarifi, yan kenardan giriş yasağı) prompt'lara baştan yazıldı.
+**Test durumu:** Bu paketteki hiçbir prompt Buzzy'de denenmedi. EP02 test turundaki dersler (oran ayarı, tek parça prompt, güneş tarifi, yan kenardan giriş yasağı) baştan yazıldı.
 
 ---
 
@@ -25,355 +37,263 @@ Soğuk açılışın ayrıntısı: `docs/S01E03_DEATH_NOT_FOUND_Soguk_Acilis.md`
 
 | | |
 |---|---|
-| **Logline** | Teko yer açmak için ölümü siliyor. Kimse ölemiyor. Ölüm geri geliyor, ama artık abonelikle. |
-| **Tema** | Abonelik ekonomisi: bedava olan her şey bir gün paralı katmana dönüşür. |
-| **Ton** | Kara komedi, kansız. Ölüm burada kayıp değil, bekleyen yaşlıların randevusu. |
-| **Kanca (ilk 2 sn)** | Teko alt kenardan, camdaki delikten geri tırmanıyor: EP02'nin cevabı. |
-| **Punchline** | Xolo: "Even death has microtransactions now." |
-| **Sezon bağı** | Teko'nun bileğinde "ücretsiz deneme" bileziği; bir taşı sönüyor. E08'de ücretsiz deneme sürümü bitiyor. |
+| **Logline** | Teko son altınıyla ölümü satın alıyor ki kimse ölmesin. Ölüm bulunamıyor, evren bozuluyor ve iade politikası yalnızca ölüler için geçerli. |
+| **Tema** | Bürokrasi ve müşteri hizmetleri: sistem her zaman haklı, müşteri her zaman suçlu. |
+| **Odak karakter** | XOLO (sezon sıralamasıyla uyumlu): istemediği bir terfi alıyor. |
+| **Kanca (ilk 2 sn)** | Sahne 00 varsa Teko'nun delikten dönüşü; yoksa otomatın yanan gözleri. |
+| **Punchline** | Xolo, kameraya: "The universe was a mistake anyway." |
+| **Running gag** | "Can I have my gold back?" |
 
-**Yapı**
-
-| Bölüm | Sahneler | Süre | Ne oluyor |
+| Sahne | Zaman (60 sn) | Zaman (66 sn, Sahne 00 ile) | Olay |
 |---|---|---|---|
-| Soğuk açılış | 1–2 | 00:00–00:12 | Knock knock'un sonu: "Death... not found." |
-| Sorun | 3–4 | 00:12–00:24 | Taş dolu, bir niş boş. Teko ölümü silmiş. Düğme anı. |
-| Sonuç | 5–6 | 00:24–00:36 | Yaşlı adam ölemiyor; yassı adam "I'm fine." |
-| Emir | 7–8 | 00:36–00:48 | Sun God şikâyetlere gömülü: "Reinstall it." |
-| Geri yükleme | 9–11 | 00:48–01:06 | Mictlan tatilden dönüyor, ölümü abonelik paketlerine bölüyor. |
-| Yeni düzen | 12–13 | 01:06–01:18 | Yaşlı adam bir kakao çekirdeği ödüyor; yassı adam ücretsiz denemede. |
-| Final | 14–15 | 01:18–01:30 | "Please subscribe to continue." / "Even death has microtransactions now." |
+| 00 | — | 00:00–00:06 | Knock knock, sert kesme (isteğe bağlı) |
+| 01 | 00:00–00:06 | 00:06–00:12 | Ölüm otomatı: 1 altın |
+| 02 | 00:06–00:14 | 00:12–00:20 | Teko'nun büyük fikri; altın makineye |
+| 03 | 00:14–00:22 | 00:20–00:28 | Hata 404: "Death not found." |
+| 04A | 00:22–00:26 | 00:28–00:32 | Montaj: kafatasları, hayalet, iskeletler, güneş |
+| 04B | 00:26–00:32 | 00:32–00:38 | Sun God: "Görev tanımımda yok." |
+| 05 | 00:32–00:42 | 00:38–00:48 | İade: yalnızca ölü müşteriler |
+| 06 | 00:42–00:53 | 00:48–00:59 | Xolo yeni ölüm tanrısı |
+| 07 | 00:53–01:00 | 00:59–01:06 | "Evren zaten bir hataydı." Siyah, bildirim sesi |
 
 ---
 
 ## F · Dünya yasaları (bu bölüm için)
 
-1. **SUN LOCK:** Gökyüzü görünen her karede (Sahne 1, 2, 5, 6, 12, 13) güneş sağ üstte, uzakta, tek ve kil sahanda yumurta. "THE SUN (clay fried egg)" kısaltması yasak; her prompt'ta tam tarif var. Sun Stone odası ve ofis kapalı mekân, güneş yok.
-2. **Dikey dünya yasası:** Kimse kadraja sağdan ya da soldan girmez. Teko alttan tırmanıyor, Mictlan'ın hamağı yukarıdan iniyor, taş bloğu yukarıdan düşüyor, yaşlı adamın dumanı alt kenardan aşağı süzülüyor, kodeksler alt kenardaki kapıdan giriyor. Kamera yalnızca dikey hareket eder; bu bölümde kamera kilitli.
-3. **Camdaki delik kalıcı:** Sahne 1–2'de camın ortasında çatlaklı delik var. Diğer sahnelerde cam görünmez (dördüncü duvar kırılmıyor).
-4. **Glif UI dili:** Ekranda yazı yok. "Depolama dolu" = nişlerin hepsi dolu ve bazı glifler kızıl kor ışığıyla çatlamış. "Yükleniyor" = nişte dönen tütsü dumanı halkası. Paketler = bir, iki ve üç kakao çekirdeği glifli üç taş tablet. Ücretsiz deneme = glif taşlı bileklik; süre azaldıkça taşlar sönüyor.
-5. **Para birimi kakao çekirdeği:** Ödeme her zaman küçük kahverengi kil çekirdekle. Sun God'un fincanındaki kakao ile karışmasın diye çekirdekler tek tek ve elde gösterilir.
-6. **Dualar ve ruhlar pamuk dumanı:** Yaşlı adamın ölümü üzüntü değil, pratik pamuk-tütsü dumanına dönüşerek aşağı süzülme. Kan, ceset, iskelet yok.
-7. **Basılmamış obsidyen düğme:** Sahne 3, 4 ve 15'te taşın ortasında görünür. Sahne 4'te Teko'nun eli üstünde durur, basmaz. (Sezon ipliği.)
-8. **Kil başparmak muska:** Sahne 6'da arka plandaki bir figüranın boynunda (oyunun yeni hâli, bkz. Q).
+1. **SUN LOCK:** Güneş yalnızca 00 ve 04A'da görünüyor (04A2 ve 04A3 meydan planlarında da gökyüzü görünebilir). Her yerde sağ üstte, uzakta, tek, kil sahanda yumurta. 04A4'te bilinçli istisna: donuyor ve kenarları kil küplere dağılıyor.
+2. **Mekân:** Sun Stone odası. Otomat yan duvarda; taş disk ve obsidyen düğme arka planda flu, dokunulmamış. Mumlar titriyor; sıcak ışık.
+3. **Dikey dünya yasası:** Kimse kadraja sağdan ya da soldan girmez. Hayalet yukarıdan düşer, taşlar yukarı süzülür, mor ışık otomatın ağzından Xolo'nun üstüne iner. Kamera kilitli.
+4. **Glif UI:** Otomatın panelinde uydurma glifler: kafatası + tek para (fiyat), kızıl korla çatlamış glif (hata). İngilizce yazılar yalnızca CapCut katmanı.
+5. **Para:** Altın nadir ve değerli; kakao günlük para. Teko'nun parası: küçük, dövülmüş antik altın, üstünde basamaklı piramit.
+6. **Ölüm ve ruhlar:** Kemik beyazı kil, sevimli ve tıknaz; hayaletler pamuk dumanı. Kan, korku yok.
+7. **Renk:** Hata anında otomatın turkuaz ışığı mat kızıl kora döner; neon değil. Xolo'nun terfi ışığı yumuşak, dumanlı kozmik mor.
+8. **Kil başparmak muska:** 04A2'de canlanan kasabalının boynunda.
 
 ---
 
-## G · Senaryo (EN, 90 saniye)
+## G · Senaryo (İngilizce uyarlama, Türkçe asılla)
 
-```
-COLD OPEN
+| Sahne | Karakter | EN (üretimde kullanılan) | TR (asıl) |
+|---|---|---|---|
+| 00 | TEKO / KORO | Knock knock. / Who's there? / Death. / Death who? | (isteğe bağlı ek) |
+| 01 | TEKO | They sell death for one gold coin?! | Ölümü bir altına mı satıyorlar?! |
+| 01 | XOLO | It was two before inflation. | Enflasyondan önce iki altındı. |
+| 02 | TEKO | If we buy death, nobody can die! | Ölümü satın alırsak kimse ölemez! |
+| 02 | XOLO | Your logic is terrifyingly wrong. | Mantığın korkutucu derecede yanlış. |
+| 02 | TEKO | I know what I'm doing... I think. | Ben ne yaptığımı biliyorum... sanırım. |
+| 03 | MAKİNE | Death not found. | Ölüm bulunamadı. |
+| 03 | TEKO | That's a good thing... right? | Bu iyi bir şey... değil mi? |
+| 03 | XOLO | No. | Hayır. |
+| 04B | SUN GOD | Now I have to deal with this too? | Şimdi bununla da mı ben uğraşacağım? |
+| 04B | XOLO | Technically, yes. | Teknik olarak evet. |
+| 04B | SUN GOD | This is not in my job description. | Benim görev tanımımda bu yok. |
+| 05 | TEKO | Give me my gold back! | Altınımı geri ver! |
+| 05 | MAKİNE | Refunds are available to deceased customers only. | İade işlemleri yalnızca ölü müşteriler için geçerlidir. |
+| 05 | TEKO | BUT NOBODY CAN DIE ANYMORE! | AMA ARTIK KİMSE ÖLEMİYOR! |
+| 05 | MAKİNE | Thank you for your understanding. | Anlayışınız için teşekkür ederiz. |
+| 05 | XOLO | Flawless system. | Mükemmel bir sistem. |
+| 06 | MAKİNE | Death office vacant. Assigning new administrator. | Ölüm makamı boş. Yeni yönetici atanıyor. |
+| 06 | XOLO | Great. Another job I didn't ask for. | Harika. İstemediğim bir iş daha. |
+| 06 | SUN GOD | Welcome to the club. | Aramıza hoş geldin. |
+| 07 | TEKO | Um... can I have my gold back? | Şey... altınımı geri alabilir miyim? |
+| 07 | XOLO | The universe was a mistake anyway. | Evren zaten bir hataydı. |
 
-1. EXT. PYRAMID TOP — BEHIND THE GLASS — DAY (00:00–00:06)
-The cracked hole in the glass. XOLO floats, bored.
-A tiny clay hand grips the bottom edge. Another. TEKO hauls himself up, dusty, panting.
-CHORUS (O.S., from below, many tiny voices): Who's there? Who's there?
-TEKO (to Xolo, delighted): They answered!
-XOLO (flat): All week. Finish it.
-
-2. SAME (00:06–00:12)
-TEKO (to the lens): Knock knock.
-CHORUS: Who's there?
-TEKO: Death.
-CHORUS: Death who?
-Teko sweeps his arms toward the bottom edge: a grand entrance.
-A small puff of smoke rises. Nothing in it. Silence. A feather falls.
-XOLO: Death... not found.
-                                              TITLE CARD (glyph): none — the line is the title.
-
-3. INT. SUN STONE CHAMBER (00:12–00:18)
-Every niche glows, crammed; some glyphs cracked with red embers. One niche is dark.
-XOLO: Something's missing.
-TEKO (proud): I cleaned up! We were out of space.
-
-4. SAME (00:18–00:24)
-XOLO: You deleted death.
-TEKO: Nobody ever opened it!
-His hand drifts to the obsidian button. Hovers. He pulls it back.
-
-5. EXT. CITY PLAZA — DAY (00:24–00:30)
-The OLD MAN lies on a mat, hands folded, ready. Nothing happens. A fly.
-OLD MAN (one eye open): ...Any minute now.
-
-6. SAME (00:30–00:36)
-A stone block drops on the FLAT MAN. Thud. He peels up, tortilla-thin.
-FLAT MAN: I'm fine.
-(Background: a townsperson wears a clay thumb amulet.)
-
-7. INT. SUN GOD'S OFFICE (00:36–00:42)
-SUN GOD, buried to the chin in complaint codices.
-SUN GOD: Nobody dies. Everybody complains.
-Teko points at Xolo. Xolo points at Teko.
-
-8. SAME (00:42–00:48)
-SUN GOD: Reinstall it. Now.
-XOLO: He won't like this.
-
-9. INT. SUN STONE CHAMBER (00:48–00:54)
-Teko presses the empty niche. A smoke loading ring. Jade light.
-A hammock lowers. MICTLAN yawns.
-MICTLAN: Ugh. I was on vacation.
-
-10. SAME (00:54–01:00)
-TEKO: People can't die! Please come back.
-MICTLAN (counting cacao beans): Death was free. That was the problem.
-
-11. SAME (01:00–01:06)
-Three tablets slide out: one, two, three beans.
-MICTLAN: Basic. Plus. Premium.
-TEKO: And free?
-MICTLAN: Free trial.
-Click — a glyph bracelet appears on Teko's wrist.
-
-12. EXT. CITY PLAZA (01:06–01:12)
-The Old Man drops one bean into a stone slot. Thunk.
-OLD MAN: Finally.
-He dissolves into soft smoke, drifting down.
-
-13. SAME (01:12–01:18)
-The Flat Man pats his flat, empty pockets. Looks at his own bracelet.
-FLAT MAN: Free trial it is.
-
-14. INT. SUN STONE CHAMBER (01:18–01:24)
-Teko knocks on the niche.
-TEKO: Knock knock.
-AUTOMATED VOICE (polite, cheerful): Please subscribe to continue.
-
-15. SAME (01:24–01:30)
-XOLO (to Teko): Even death has microtransactions now.
-On Teko's bracelet, one tile goes dark. Click. Teko stares. Hold.
-                                                              END
-```
+**Ekran yazıları (CapCut katmanı, EN):** 01: `DEATH — 1 GOLD COIN` · 03: `COSMIC SYSTEM FAILURE` · 06: `NEW ADMIN DETECTED` / `XOLO` / `DEATH GOD — ACCESS GRANTED`
 
 ---
 
 ## H · Shot list
 
-| # | Zaman | Mekân | Plan | Karakterler | Aksiyon / replik | Not |
-|---|---|---|---|---|---|---|
-| 1 | 00:00–00:06 | Piramit tepesi (cam) | Orta, kilitli | Teko, Xolo | Alttan tırmanış; koro; "They answered!" / "All week. Finish it." | Delik ve çatlaklar camın ortasında; güneş sağ üstte |
-| 2 | 00:06–00:12 | Piramit tepesi (cam) | Yakın | Teko, Xolo (flu) | Knock knock; boş duman; "Death... not found." | 6 sn'de 6 replik: sıkışık, bkz. risk |
-| 3 | 00:12–00:18 | Sun Stone odası | Orta | Teko, Xolo | Dolu nişler, boş niş; "Something's missing." / "I cleaned up!..." | Düğme görünür |
-| 4 | 00:18–00:24 | Sun Stone odası | Orta yakın | Teko, Xolo | "You deleted death." / "Nobody ever opened it!" Eli düğmede durur | **Düğme anı** |
-| 5 | 00:24–00:30 | Meydan | Orta, hafif üstten | Yaşlı adam | Hasırda bekliyor; sinek; "...Any minute now." | Yüz kadrajın üst yarısında |
-| 6 | 00:30–00:36 | Meydan | Orta geniş | Yassı adam, figüranlar | Taş düşer; "I'm fine." | Kil başparmak muska arka planda |
-| 7 | 00:36–00:42 | Sun God ofisi | Orta | Sun God, Teko, Xolo | "Nobody dies. Everybody complains." Birbirini gösterme | Kodeksler alt kenardan giriyor |
-| 8 | 00:42–00:48 | Sun God ofisi | Orta yakın | Sun God, Xolo | "Reinstall it. Now." / "He won't like this." | |
-| 9 | 00:48–00:54 | Sun Stone odası | Orta | Teko, Mictlan | Duman yükleme halkası; hamak iner; "Ugh. I was on vacation." | Bölümdeki tek soğuk ışık (yeşim) burada başlıyor |
-| 10 | 00:54–01:00 | Sun Stone odası | Orta | Teko, Mictlan | "People can't die!..." / "Death was free..." | Kakao çekirdekleri elde |
-| 11 | 01:00–01:06 | Sun Stone odası | Orta geniş | Mictlan, Teko, Xolo | Üç tablet; "Basic. Plus. Premium." / "And free?" / "Free trial." Bileklik | **E08 ipliği** |
-| 12 | 01:06–01:12 | Meydan | Orta | Yaşlı adam | Bir çekirdek öder; "Finally."; dumana dönüşüp aşağı süzülür | Hüzün yok, rahatlama |
-| 13 | 01:12–01:18 | Meydan | Orta | Yassı adam | Boş ceplerine bakar; "Free trial it is." | |
-| 14 | 01:18–01:24 | Sun Stone odası | Orta yakın | Teko, Xolo | "Knock knock." / "Please subscribe to continue." | Otomatik ses nişten |
-| 15 | 01:24–01:30 | Sun Stone odası | Orta | Xolo, Teko | "Even death has microtransactions now." Bileklikte bir taş söner | Xolo kameraya bakmaz; düğme görünür |
+| # | Süre | Plan | Karakterler | Aksiyon | Not |
+|---|---|---|---|---|---|
+| 00 | 6 sn | Orta | Teko, Xolo | Delikten tırmanış, knock knock; "Death who?"da sert kesme | İsteğe bağlı; cam ve delik görünür |
+| 01 | 6 sn | Orta geniş | Teko, Xolo, Sun God, otomat | Gözler yanar; fiyat glifi | Arka planda disk ve obsidyen düğme |
+| 02 | 8 sn | Orta yakın | Teko, Xolo, otomat | Altın; para yuvaya düşer | Para insert'i gerekirse ayrı üret |
+| 03 | 8 sn | Orta geniş | Teko, Xolo, otomat | Sarsıntı, kızıl göz, yükselen taşlar | "Death not found." |
+| 04A | 4 sn | 4 × 1 sn | Figüranlar | Kafatası, hayalet, iskeletler, güneş | 4 ayrı klip, CapCut'ta 1'er sn |
+| 04B | 6 sn | Orta yakın | Sun God, Xolo | Donmuş buhar | 6 sn'de 3 replik: sıkışık |
+| 05 | 10 sn | Orta | Teko, Xolo, otomat | İade düğmesine vurma | Düğme altın-turkuaz |
+| 06 | 11 sn | Orta | Xolo, Sun God, otomat | Mor ışık, duman kafatası | Sun God'un ilk gülümsemesi |
+| 07 | 7 sn | Orta yakın | Teko, Xolo | Xolo kameraya döner | Son 1 sn siyah + bildirim sesi |
 
 ---
 
 ## I · Color script
 
-| Sahneler | Mekân | Hâkim renk | Işık | Duygu |
-|---|---|---|---|---|
-| 1–2 | Piramit tepesi | Gök mavisi, kızıl poncho, antik altın yumurta güneş | Sıcak gün ışığı, sağ üstten | Zafer → boşluk |
-| 3–4 | Sun Stone odası | Obsidyen, turkuaz glifler, **kızıl kor** (dolu depo) | Meşale, sıcak; kor ışıkları alarm gibi | Suçluluk |
-| 5–6 | Meydan | Kireç taşı, turkuaz ve kızıl kumaşlar | Düz, öğle ışığı | Absürt sabır |
-| 7–8 | Ofis | Kahverengi kâğıt kodeksler, bazalt | Pencereden tek sıcak ışık huzmesi, gerisi loş | Bürokratik yorgunluk |
-| 9–11 | Sun Stone odası | Obsidyen + **soluk yeşim** (Mictlan), kızıl-siyah hamak | Meşale sıcağı + nişten soğuk yeşim ışığı | Tuhaf rahatlama, sonra satış |
-| 12–13 | Meydan | Bölüm 5–6'nın aynısı, biraz daha altın | Akşamüstüne yaklaşan sıcak ışık | Huzur ve ironi |
-| 14–15 | Sun Stone odası | Obsidyen, turkuaz; bileklikte sönen taş | Meşale; yeşim ışık zayıflamış | Kuru kabulleniş |
-
-**Kural:** Mictlan bölümdeki tek soğuk ışığı getiriyor: yumuşak, mineral, soluk yeşim. Neon değil, parlamıyor; taşın üstüne düşen bir yansıma gibi. Bölümün geri kalanı sıcak.
+| Sahne | Hâkim renk | Işık | Duygu |
+|---|---|---|---|
+| 00 | Gök mavisi, kızıl poncho, yumurta güneş | Gün ışığı | Zafer |
+| 01–02 | Obsidyen, mum sarısı, turkuaz göz ışığı | Sıcak mumlar + turkuaz | Merak, açgözlülük |
+| 03 | Mat kızıl kor | Turkuaz kızıla döner | Panik |
+| 04A | Kemik beyazı, gün ışığı, kil küpler | Değişken | Kaos |
+| 04B–05 | Mum ışığı, kızıl göz sönük | Sıcak | Bürokratik çaresizlik |
+| 06 | Yumuşak kozmik mor duman | Mor + mum | Terfi (istenmeyen) |
+| 07 | Mum ışığı, sönen mor; siyah | Sıcak, sonra karanlık | Kuru nihilizm |
 
 ---
 
-## J · Video prompt'ları (Buzzy, 15 × 6 saniye)
+## Otomat (yeni ana prop) · tasarım kilidi
 
-**Her üretimde kontrol listesi (EP02 test turundan):**
-1. Buzzy oran ayarı **9:16** (çıktı 720×1280). Yatay çıkarsa sil.
-2. Prompt'u tek parça yapıştır; yer tutucu yok.
-3. Gökyüzü görünüyorsa güneş gökte, sağ üstte, uzakta, tek. Yerde veya sunakta yumurta varsa klip çöpe.
-4. Yan kenardan giriş ya da çıkış yok.
-5. Yüz ve ağız kadrajın üst yarısında; alt %25 ve sağ %15 boş.
+```
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+```
+**Prop föyü prompt'u (EN):**
+```
+Prop design sheet, stylized 3D clay-puppet stop-motion, neutral warm-grey background, soft even key light, no text, no labels, no letters, no numbers. DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster. Four views: front with turquoise eyes lit, three-quarter, side, and front with deep dull crimson eyes and a cracked ember glyph on the forehead panel. Detail strip: the coin slot in the teeth, the round gold-and-turquoise refund button, the brass gears at the jaw hinge, a single small worn hammered antique-gold coin with a tiny stepped pyramid carved on it. No neon, no modern screen, no plastic.
+```
+**Ses:** Kibar, neşeli, fazla düzgün otomatik kadın sesi; hafif taş yankısı.
 
-**Referans görseller:** `docs/refs/` içindeki metinsiz Teko, Xolo ve Sun God kırpımları. Mictlan için referans yok; önce aşağıdaki Mictlan föyünü üret, onaylanırsa `docs/refs/MICTLAN_*` olarak kaydet. Sahne 2'den itibaren bir önceki klibin son karesini de ekle.
+---
 
-**Diyalog:** Replikler prompt'ların içinde, İngilizce ve tırnak içinde; ses tipleri her prompt'ta yazılı. MICTLAN: yavaş, uykulu, kadife gibi pes erkek sesi. Koro (Sahne 1–2) ve otomatik ses (Sahne 14) kadraj dışından. Ses klipten klibe değişirse CapCut'ta M bölümündeki kaydı bindir.
+## J · Video prompt'ları (Buzzy)
 
-**Wan klip grupları (Buzzy'de Wan 45 sn'ye kadar):**
+**Her üretimde kontrol listesi:** (1) Oran ayarı 9:16, çıktı 720×1280. (2) Tek parça yapıştır. (3) Gökyüzü görünüyorsa güneş sağ üstte, tek, kil yumurta; yerde ya da masada yumurta yok. (4) Yan kenardan giriş yok. (5) Yüz ve ağız üst yarıda; alt %25 ve sağ %15 boş.
 
-| Klip | Sahneler | Süre | Neden bu gruplama |
-|---|---|---|---|
-| A | 1–2 | 12 sn | Soğuk açılış tek klip; soğuk açılış belgesindeki 12 sn prompt'u kullan |
-| B | 3–4 | 12 sn | Aynı oda, aynı iki karakter |
-| C | 5–6 | 12 sn | Meydan; iki figüran |
-| D | 7–8 | 12 sn | Ofis |
-| E | 9–11 | 18 sn | Mictlan'ın girişi ve satış; Mictlan tutarlılığı için tek klip |
-| F | 12–13 | 12 sn | Meydan, yeni düzen |
-| G | 14–15 | 12 sn | Final |
+**Referans görseller:** `docs/refs/` içindeki metinsiz Teko, Xolo, Sun God kırpımları. Otomat için önce prop föyünü üret, onaylarsan referans olarak ekle.
 
-Wan'da gruplamak için: grubun ilk prompt'unu al; sonraki sahnelerin yalnızca aksiyon satırını "Then:" ile altına ekle; karakter satırlarını grubun tüm karakterleri için bir kez yaz; negatifleri en sonda bir kez bırak. Sahne 11'de üç replik ve bir bileklik var; 18 sn'lik E klibi kalabalıklaşırsa 9 ve 10–11 olarak ikiye böl.
+**Süreler:** Prompt başlıklarında sahne süresi yazıyor. Buzzy bu süreyi seçtirmiyorsa bir üst süreyi seç ve fazlasını CapCut'ta kes.
 
-### Buzzy tek parça prompt'ları · Sahne 1–15 (6 sn, kopyala-yapıştır)
+**Wan klip grupları:**
 
-**Sahne 1 · Geri dönüş**
+| Klip | Sahneler | Süre |
+|---|---|---|
+| A | 00 + 01 (00 kullanılmazsa yalnızca 01) | 12 sn |
+| B | 02 + 03 | 16 sn |
+| C1–C4 | 04A1, 04A2, 04A3, 04A4 (ayrı ayrı) | 4'er sn, kurguda 1'er sn |
+| D | 04B + 05 | 16 sn |
+| E | 06 + 07 | 18 sn |
+
+Wan'da gruplamak için: ilk prompt'u al, sonraki sahnenin aksiyon satırını "Then:" ile ekle, grupta yeni karakter varsa satırını ekle, negatifleri sonda bir kez bırak. A klibinde 00'dan 01'e geçiş sert kesme olmalı; Wan geçişi yumuşatırsa ikisini ayrı üret.
+
+### Tek parça prompt'lar (kopyala-yapıştır)
+
+**Sahne 00 · Knock knock (isteğe bağlı soğuk açılış) · 6 sn**
 ```
 Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, medium shot. Xolo floats in the upper part of the frame, bored. A tiny clay hand grips the bottom edge of the frame, then a second hand; Teko hauls himself up into the frame from below, dusty and panting. From below the bottom edge, a muffled chorus of many tiny overlapping voices calls: "Who's there? Who's there?" Teko turns to Xolo, delighted: "They answered!" Xolo, flat: "All week. Finish it."
+Locked camera, medium shot. Xolo floats bored in the upper right third of the frame. A tiny clay hand grips the bottom edge of the frame, then a second hand; Teko hauls himself up into the frame from below, dusty and panting, and faces the lens proudly: "Knock knock." A muffled chorus of many tiny overlapping voices from below the bottom edge: "Who's there?" Teko, dramatic: "Death." Chorus: "Death who?" Teko opens his mouth to answer and freezes.
 Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice. Dialogue in English, spoken exactly as written in quotes.
 Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, blue sky. A jagged hole in an invisible pane of glass in the center of the frame, cracks around it. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
+Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface.
 ```
 
-**Sahne 2 · Death... not found**
+**Sahne 01 · Ölüm otomatı · 6 sn**
 ```
 Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, close-up on Teko from the chest up, Xolo soft and out of focus floating behind his shoulder in the upper right third of the frame. Teko faces the lens, puffs out his chest: "Knock knock." The muffled chorus from below: "Who's there?" Teko: "Death." Chorus: "Death who?" Teko sweeps both arms toward the bottom edge of the frame like presenting a grand entrance; a small puff of sculpted cotton-wool incense smoke rises from the bottom edge and drifts away, revealing nothing. Teko waits, gestures again, confused. The chorus goes silent. A single turquoise feather falls. Xolo, slowly and flatly: "Death... not found."
-Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice. Dialogue in English, spoken exactly as written in quotes.
-Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, blue sky. A jagged hole in an invisible pane of glass in the center of the frame, cracks around it. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. No skeleton, no death figure, no skull character appears.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Locked camera, medium-wide shot. Candles flicker in the dark. The eye sockets of the giant skull automaton suddenly light up turquoise with a deep hum; the panel on its forehead lights up with two invented glyphs, a small skull and a single coin. Teko, in front of it, recoils in shock: "They sell death for one gold coin?!" Xolo, floating beside him, flatly: "It was two before inflation." In the background the Sun God calmly takes a sip from his painted cacao cup.
+Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice; SUN GOD speaks in a slow, grumpy, tired old male voice; the DEATH MACHINE speaks in a polite, cheerful, overly smooth automated female voice with a slight stone echo. Dialogue in English, spoken exactly as written in quotes.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
+Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
 ```
 
-**Sahne 3 · Boş niş**
+**Sahne 02 · Teko'nun büyük fikri · 8 sn**
 ```
 Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, medium shot. Every glyph niche around the great stone disc is crammed and glowing, a few glyphs cracked with a dull red ember light, as if the stone is completely full. One niche is dark and empty. Xolo floats in front of the empty niche and says flatly: "Something's missing." Teko pops up beside him, proud, hands on hips: "I cleaned up! We were out of space."
-Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice. Dialogue in English, spoken exactly as written in quotes.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Locked camera, medium close-up. Teko pulls a single small worn hammered antique-gold coin with a tiny stepped-pyramid carved on it out of his satchel and holds it up; his huge eyes grow even bigger with excitement: "If we buy death, nobody can die!" Xolo, floating beside him: "Your logic is terrifyingly wrong." Teko, already moving: "I know what I'm doing... I think." He drops the coin into the slot between the skull's stone teeth: a metallic clink, then heavy grinding gears.
+Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice; the DEATH MACHINE speaks in a polite, cheerful, overly smooth automated female voice with a slight stone echo. Dialogue in English, spoken exactly as written in quotes.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
 Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
 ```
 
-**Sahne 4 · Kimse açmıyordu**
+**Sahne 03 · Hata 404 · 8 sn**
 ```
 Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, medium close-up. Xolo turns to Teko, flat: "You deleted death." Teko throws up his hands: "Nobody ever opened it!" While talking, Teko's hand drifts toward the small obsidian button at the center of the disc, hovers a finger's width above it, stops; he pulls the hand back and hides it behind his back.
-Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice. Dialogue in English, spoken exactly as written in quotes.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Locked camera, medium-wide shot. The skull automaton starts to shake; the turquoise light in its eye sockets turns a deep dull crimson red; the glyph on its forehead cracks with a red ember glow. Loose stones of the chamber floor and walls slowly float up into the air. The machine says politely: "Death not found." Teko, hopeful: "That's a good thing... right?" The galaxy in Xolo's third eye starts spinning faster. Xolo: "No."
+Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice; the DEATH MACHINE speaks in a polite, cheerful, overly smooth automated female voice with a slight stone echo. Dialogue in English, spoken exactly as written in quotes.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
+Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. The red is a dull ember glow, not neon.
+```
+
+**Sahne 04A1 · Montaj · dans eden kafatasları · 4 sn**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+Locked camera, close shot. A row of small decorative bone-white clay skulls on a stone shelf suddenly come alive, jaws clacking, and bob and dance side to side in rhythm.
+No dialogue.
+Setting: a dim stone shrine niche lit by clay candles. No sky, no sun.
 Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
 ```
 
-**Sahne 5 · Any minute now**
+**Sahne 04A2 · Montaj · ruh bedene geri düşüyor · 4 sn**
 ```
 Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-OLD MAN: a tiny elderly clay townsman with a round simple face, tufted white eyebrows, a few wisps of white hair, plain turquoise woven clothes.
-Locked camera, medium shot from slightly above. The Old Man lies on a woven mat on the plaza floor, hands folded on his chest, eyes closed, serene, ready. A long beat; nothing happens. A fly lands on his nose and leaves. He opens one eye and says in a tiny, patient, creaky voice: "...Any minute now."
-Dialogue in English, spoken exactly as written in quotes.
+Locked camera, medium shot. A small translucent ghost made of soft sculpted cotton-wool smoke, shaped like a plain clay townsman, drops from the top of the frame back into his own body lying on a woven mat; the body sits bolt upright, blinking. He wears a tiny clay thumb with a crimson step-fret pattern on a cord as an amulet.
+No dialogue.
 Background: a sunlit Aztec city plaza of hand-carved porous stone, a massive stepped pyramid with no ornaments behind, turquoise-and-crimson banners, small round-cornered clay houses. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
 Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface.
 ```
 
-**Sahne 6 · Yassı adam**
+**Sahne 04A3 · Montaj · koşuşan iskeletler · 4 sn**
 ```
 Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-FLAT MAN: a plain round-faced clay townsman in simple crimson woven clothes.
-Locked camera, medium-wide shot. A huge carved stone block drops straight down from the top edge of the frame onto the Flat Man with a dull thud. A beat. He peels himself off the plaza floor, paper-thin and flat as a tortilla, wobbles upright and says in a tiny squeaky voice: "I'm fine." He walks away toward the bottom edge, flapping slightly. In the background, small clay townspeople stare; one of them wears a small clay thumb with a crimson step-fret pattern on a cord as an amulet.
-Dialogue in English, spoken exactly as written in quotes.
+Locked camera, medium-wide shot. Three cute, chunky bone-white clay skeletons with tiny woven loincloths run around the plaza in panic, waving their arms, bumping into each other, moving only up and down the frame.
+No dialogue.
 Background: a sunlit Aztec city plaza of hand-carved porous stone, a massive stepped pyramid with no ornaments behind, turquoise-and-crimson banners, small round-cornered clay houses. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No blood, no injury details.
+Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. Cute, not scary.
 ```
 
-**Sahne 7 · Herkes şikâyetçi**
+**Sahne 04A4 · Montaj · güneş donuyor · 4 sn**
 ```
 Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
-XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, medium shot. The Sun God sits behind his desk buried to the chin in a mountain of folded bark-paper complaint codices; more codices slide in through the doorway at the bottom of the frame. He says wearily: "Nobody dies. Everybody complains." Teko, standing in front of the desk, immediately points at Xolo; Xolo, floating beside Teko, slowly points back at Teko.
-Voices: SUN GOD speaks in a slow, grumpy, tired old male voice; TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice. Dialogue in English, spoken exactly as written in quotes.
-Setting: a cramped low-ceilinged stone office, a heavy carved basalt desk, a glowing stepped-doorway wall niche with faint invented turquoise glyphs, a small high window with a shaft of warm light, sun out of frame. No sun anywhere in the image.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
+Locked camera, the sky. The only sun, a giant clay fried egg with a cream-white wobbly rim and a plump glossy antique-gold yolk, no face, no rays, sits high in the upper right. It freezes with a stutter, and its edges break into a pattern of tiny square clay cubes, like a clay version of pixels, while the rest of the egg stays still.
+No dialogue.
+A pale blue day sky with soft handmade clay clouds, nothing else in frame.
+Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. No digital glitch effect, no RGB split, no realistic sun, no second sun.
 ```
 
-**Sahne 8 · Yeniden kur**
+**Sahne 04B · Görev tanımım değil · 6 sn**
 ```
 Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, medium close-up. The Sun God pushes his head up out of the codex pile and says, slow and firm: "Reinstall it. Now." Xolo floats beside the desk, gills drifting, and says flatly: "He won't like this."
+Locked camera, medium close-up. The steam rising from the Sun God's painted cacao cup has frozen in the air as a still curl of sculpted cotton wool. He stares at it, then says wearily: "Now I have to deal with this too?" Xolo, floating beside him: "Technically, yes." Sun God: "This is not in my job description."
 Voices: SUN GOD speaks in a slow, grumpy, tired old male voice; XOLO speaks in a deep, slow, flat, bored male voice. Dialogue in English, spoken exactly as written in quotes.
-Setting: a cramped low-ceilinged stone office, a heavy carved basalt desk, a glowing stepped-doorway wall niche with faint invented turquoise glyphs, a small high window with a shaft of warm light, sun out of frame. No sun anywhere in the image.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
 Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
 ```
 
-**Sahne 9 · Mictlan geri yükleniyor**
-```
-Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
-MICTLAN: tall, lanky, lazy lord of the dead sculpted in pale bone-white clay, a gentle rounded skull-like face with heavy-lidded sleepy eye sockets holding two tiny warm ember pupils, a lazy toothy half-smile, long thin limbs, a loose black-and-crimson woven robe with a fringe of small bone beads, a crown of dried paper marigold flowers and soft grey owl feathers; always reclining in a woven crimson-and-black hammock; moves slowly, as if everything is too much effort.
-Locked camera, medium shot. Teko presses the dark empty niche. A slow ring of sculpted cotton-wool incense smoke fills the niche round and round, like a loading circle, then a cool pale jade glow spills out. A woven crimson-and-black hammock lowers from the niche into the frame from above with Mictlan reclining in it, yawning hugely. Mictlan says sleepily: "Ugh. I was on vacation."
-Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; MICTLAN speaks in a slow, sleepy, velvety low male voice. Dialogue in English, spoken exactly as written in quotes.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. The jade glow is soft and mineral, not neon.
-```
-
-**Sahne 10 · Ölüm bedavaydı**
-```
-Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
-MICTLAN: tall, lanky, lazy lord of the dead sculpted in pale bone-white clay, a gentle rounded skull-like face with heavy-lidded sleepy eye sockets holding two tiny warm ember pupils, a lazy toothy half-smile, long thin limbs, a loose black-and-crimson woven robe with a fringe of small bone beads, a crown of dried paper marigold flowers and soft grey owl feathers; always reclining in a woven crimson-and-black hammock; moves slowly, as if everything is too much effort.
-Locked camera, medium shot. Teko pleads up at Mictlan with clasped hands: "People can't die! Please come back." Mictlan, lying in the hammock, slowly counts small brown clay cacao beans from one bony hand to the other and says without looking at Teko: "Death was free. That was the problem."
-Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; MICTLAN speaks in a slow, sleepy, velvety low male voice. Dialogue in English, spoken exactly as written in quotes.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
-```
-
-**Sahne 11 · Basic, Plus, Premium**
-```
-Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
-MICTLAN: tall, lanky, lazy lord of the dead sculpted in pale bone-white clay, a gentle rounded skull-like face with heavy-lidded sleepy eye sockets holding two tiny warm ember pupils, a lazy toothy half-smile, long thin limbs, a loose black-and-crimson woven robe with a fringe of small bone beads, a crown of dried paper marigold flowers and soft grey owl feathers; always reclining in a woven crimson-and-black hammock; moves slowly, as if everything is too much effort.
-XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, medium-wide shot. Three carved stone tablets slide out of the wall beside the disc, each glowing softly turquoise with an invented glyph of one, two or three cacao beans. Mictlan gestures at them lazily: "Basic. Plus. Premium." Teko: "And free?" Mictlan smiles: "Free trial." At that moment a small stone bracelet of seven glyph tiles appears on Teko's wrist with a soft click. Xolo floats nearby, flat.
-Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; MICTLAN speaks in a slow, sleepy, velvety low male voice; XOLO speaks in a deep, slow, flat, bored male voice. Dialogue in English, spoken exactly as written in quotes.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
-```
-
-**Sahne 12 · Sonunda**
-```
-Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-OLD MAN: a tiny elderly clay townsman with a round simple face, tufted white eyebrows, a few wisps of white hair, plain turquoise woven clothes.
-Locked camera, medium shot. The Old Man, sitting on his mat, drops one small clay cacao bean into a small carved stone slot beside him; the slot closes with a soft thunk. He lies back, folds his hands, smiles and says softly: "Finally." He gently dissolves into soft sculpted cotton-wool smoke that drifts slowly down through the bottom edge of the frame.
-Dialogue in English, spoken exactly as written in quotes.
-Background: a sunlit Aztec city plaza of hand-carved porous stone, a massive stepped pyramid with no ornaments behind, turquoise-and-crimson banners, small round-cornered clay houses. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No corpse, no skeleton, no sadness.
-```
-
-**Sahne 13 · Ücretsiz deneme**
-```
-Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-FLAT MAN: a plain round-faced clay townsman in simple crimson woven clothes.
-Locked camera, medium shot. The Flat Man, still paper-thin, pats his flat empty pockets, finds nothing, looks at the small new stone glyph bracelet on his wrist, shrugs and says in a tiny squeaky voice: "Free trial it is." He flaps away toward the bottom edge of the frame.
-Dialogue in English, spoken exactly as written in quotes.
-Background: a sunlit Aztec city plaza of hand-carved porous stone, a massive stepped pyramid with no ornaments behind, turquoise-and-crimson banners, small round-cornered clay houses. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface.
-```
-
-**Sahne 14 · Knock knock (yine)**
+**Sahne 05 · Para iadesi · 10 sn**
 ```
 Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, medium close-up. The hammock is gone; the niche glows softly. Teko knocks on the niche three times: "Knock knock." A polite, cheerful automated voice answers from inside the niche: "Please subscribe to continue." Teko slowly turns to Xolo, deflated.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Locked camera, medium shot. Teko frantically hammers the round gold-and-turquoise refund button on the skull automaton's cheek again and again: "Give me my gold back!" The machine, politely: "Refunds are available to deceased customers only." Teko, screaming: "BUT NOBODY CAN DIE ANYMORE!" The machine: "Thank you for your understanding." Xolo floats cross-legged in the upper part of the frame, watching with a dry smirk: "Flawless system."
+Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice; the DEATH MACHINE speaks in a polite, cheerful, overly smooth automated female voice with a slight stone echo. Dialogue in English, spoken exactly as written in quotes.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
+Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. The refund button is gold and turquoise, not black obsidian.
+```
+
+**Sahne 06 · Yeni ölüm tanrısı · 11 sn**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Locked camera, medium shot. A burst of soft cosmic purple light and swirling sculpted cotton-wool smoke pours from the skull automaton's mouth and falls onto Xolo. The machine announces: "Death office vacant. Assigning new administrator." Xolo's third eye glows; above his head a floating ghostly skull made of soft purple-white cotton-wool smoke appears, circled by a slow ring of small turquoise glyph tiles. Xolo, flat: "Great. Another job I didn't ask for." Behind him, for the first time, the Sun God smiles: "Welcome to the club."
+Voices: XOLO speaks in a deep, slow, flat, bored male voice; SUN GOD speaks in a slow, grumpy, tired old male voice; the DEATH MACHINE speaks in a polite, cheerful, overly smooth automated female voice with a slight stone echo. Dialogue in English, spoken exactly as written in quotes.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
+Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music. The purple light is soft and smoky, not neon, not a hologram.
+```
+
+**Sahne 07 · Final · 7 sn**
+```
+Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
+XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+Locked camera, medium close-up. Xolo floats with the faint smoke skull above his head. Teko shuffles up to him shyly, fiddling with his poncho: "Um... can I have my gold back?" Xolo slowly turns his head to look straight into the lens, eyes half-lidded, and says flatly: "The universe was a mistake anyway." Hold on his face.
 Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice. Dialogue in English, spoken exactly as written in quotes.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
-Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
-```
-
-**Sahne 15 · Microtransactions**
-```
-Stylized 3D clay-puppet stop-motion animation, vertical 9:16 portrait frame, 24fps animated on twos. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
-XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Locked camera, medium shot. Xolo floats beside Teko and says flatly to him, not to the camera: "Even death has microtransactions now." Teko looks down at his wrist: on the small stone bracelet, one of the glyph tiles goes dark with a tiny soft click. Teko stares at it. Hold.
-Voices: TEKO speaks in a fast, nervous, energetic teenage boy voice; XOLO speaks in a deep, slow, flat, bored male voice. Dialogue in English, spoken exactly as written in quotes.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
 Nobody enters or exits through the left or right edges. No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, no background music.
 ```
 
@@ -381,298 +301,189 @@ Nobody enters or exits through the left or right edges. No text, no letters, no 
 
 ## K · Storyboard (ChatGPT)
 
-EP02'deki yöntemin aynısı (`docs/S01E02_EVERY_SCROLL_Uretim_Paketi.md`, K bölümü):
-1. ChatGPT'de her keyframe için **ayrı bir görsel** iste (1024×1536, dikey). Beş paneli tek görselde isteme; 3:2 tuvale sıkışınca hep bozuluyor.
-2. L bölümündeki KF prompt'larını tek tek yapıştır. Referans olarak `docs/refs/` kırpımlarını ekle.
-3. Görselleri `KF01.png … KF15.png` olarak bir klasöre kaydet ve föyleri birleştir:
-```
-python3 tools/storyboard_sheet.py PANELS_DIR OUT_DIR --per-sheet 5
-```
-**Dikkat:** Script'in altyazıları şu an EP02 shot list'inden geliyor. E03 föylerinde altyazılar yanlış olur; ya altyazısız kullan ya da script'e E03 shot list'i eklenmeli (henüz yapılmadı).
+EP02 K bölümündeki yöntem: her keyframe için ayrı görsel (1024×1536), L bölümündeki prompt'larla, `docs/refs/` referanslarıyla. Föy birleştirme script'i (`tools/storyboard_sheet.py`) şimdilik EP02 altyazılarını yazıyor; E03 föylerini altyazısız kullan.
 
 ---
 
-## L · Keyframe prompt'ları (15)
+## L · Keyframe prompt'ları (12)
 
-**KF01 · Geri dönüş**
+**KF00 · Knock knock (isteğe bağlı soğuk açılış)**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Medium shot, locked camera. TEKO hauling himself up over the bottom edge of the frame with both clay hands, dusty, panting, delighted; XOLO floating calm and bored in the upper right third of the frame. A jagged hole in the invisible glass in the center of the frame, cracks around it.
+Medium shot. TEKO hauled up over the bottom edge of the frame with both clay hands, dusty, facing the lens with a proud dramatic expression, mouth open mid-word; XOLO floating calm and bored in the upper right third. A jagged hole in the invisible glass in the center of the frame, cracks around it.
 Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, blue sky. A jagged hole in an invisible pane of glass in the center of the frame, cracks around it. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
+No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface.
 ```
 
-**KF02 · Death... not found**
+**KF01 · Ölüm otomatı**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Close-up, locked camera. TEKO with both arms swept toward the bottom edge of the frame in a grand presenting gesture, frozen mid-pose, confused smile; a small puff of sculpted cotton-wool incense smoke drifting away from the bottom edge, empty. XOLO soft and out of focus behind his shoulder in the upper right third. A single turquoise feather falling.
-Background, soft and out of focus: the flat stone top of a stepped Aztec pyramid with no ornaments, blue sky. A jagged hole in an invisible pane of glass in the center of the frame, cracks around it. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, No skeleton, no death figure, no skull character appears.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Medium-wide shot. The giant carved basalt skull automaton with its eye sockets freshly lit turquoise, forehead panel glowing with a skull glyph and a single coin glyph; TEKO in front of it recoiling in shock, huge eyes; XOLO floating beside him, flat; SUN GOD in the background sipping from his painted cacao cup.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
+No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
 ```
 
-**KF03 · Boş niş**
+**KF02 · Teko'nun büyük fikri**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Medium shot. The great carved stone disc, every glyph niche crammed and glowing turquoise, a few glyphs cracked with dull red ember light; one niche dark and empty. XOLO floating in front of the empty niche, looking at it, flat; TEKO beside him, proud, hands on hips. The small obsidian button visible at the disc center.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Medium close-up. TEKO holding a single small worn hammered antique-gold coin with a tiny stepped-pyramid carved on it up in front of his face, eyes huge with excitement, the stone teeth and coin slot of the skull automaton beside him; XOLO floating at his shoulder, flat, unimpressed.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
 No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
 ```
 
-**KF04 · Kimse açmıyordu**
+**KF03 · Hata 404**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Medium close-up. TEKO, mid-argument, his hand hovering a finger's width above the small polished obsidian button at the center of the carved disc, about to pull back; XOLO beside him, flat, unimpressed. Warm torchlight.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Medium-wide shot. The skull automaton shaking, its eye sockets glowing deep dull crimson red, the forehead glyph cracked with red ember light; loose stones floating up into the air around the chamber; TEKO with a hopeful nervous smile; XOLO floating, his third-eye galaxy spinning fast, flat face.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
+No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, The red is a dull ember glow, not neon.
+```
+
+**KF04A1 · Montaj · dans eden kafatasları**
+```
+Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+Close shot. A row of small bone-white clay skulls on a candlelit stone shelf, alive, jaws open, dancing.
+Setting: a dim stone shrine niche lit by clay candles. No sky, no sun.
 No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
 ```
 
-**KF05 · Any minute now**
+**KF04A2 · Montaj · ruh bedene geri düşüyor**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-OLD MAN: a tiny elderly clay townsman with a round simple face, tufted white eyebrows, a few wisps of white hair, plain turquoise woven clothes.
-Medium shot from slightly above. The OLD MAN lying on a woven mat on the sunlit plaza floor, hands folded on his chest, one eye open, patient and slightly annoyed. His face in the upper half of the frame.
+Medium shot. A small clay townsman sitting bolt upright on a woven mat on the plaza, startled, the last wisps of a cotton-wool smoke ghost sinking into him from above; a tiny clay thumb amulet with a crimson step-fret pattern on a cord around his neck.
 Background: a sunlit Aztec city plaza of hand-carved porous stone, a massive stepped pyramid with no ornaments behind, turquoise-and-crimson banners, small round-cornered clay houses. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
 No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface.
 ```
 
-**KF06 · Yassı adam**
+**KF04A3 · Montaj · koşuşan iskeletler**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-FLAT MAN: a plain round-faced clay townsman in simple crimson woven clothes.
-Medium-wide shot. The FLAT MAN standing upright, paper-thin and flat as a tortilla, wobbling, giving a tiny thumbs-up, the huge carved stone block behind him; small clay townspeople staring in the background, one wearing a tiny clay thumb amulet with a crimson step-fret pattern.
+Medium-wide shot. Three cute chunky bone-white clay skeletons with tiny woven loincloths running around the sunlit plaza in panic, waving their arms.
 Background: a sunlit Aztec city plaza of hand-carved porous stone, a massive stepped pyramid with no ornaments behind, turquoise-and-crimson banners, small round-cornered clay houses. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No blood, no injury details.
+No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. Cute, not scary.
 ```
 
-**KF07 · Herkes şikâyetçi**
+**KF04A4 · Montaj · güneş donuyor**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
-XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Medium shot. SUN GOD buried to the chin behind his desk in a mountain of folded bark-paper codices, weary; in front of the desk TEKO pointing at XOLO, XOLO floating and slowly pointing back at TEKO.
-Setting: a cramped low-ceilinged stone office, a heavy carved basalt desk, a glowing stepped-doorway wall niche with faint invented turquoise glyphs, a small high window with a shaft of warm light, sun out of frame. No sun anywhere in the image.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
+The sky. The only sun, a giant clay fried egg high in the upper right, cream-white wobbly rim, glossy antique-gold yolk, no face, no rays, frozen, its edges breaking into tiny square clay cubes like clay pixels.
+A pale blue day sky with soft handmade clay clouds, nothing else in frame.
+No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, No digital glitch effect, no RGB split, no realistic sun, no second sun.
 ```
 
-**KF08 · Yeniden kur**
+**KF04B · Görev tanımım değil**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Medium close-up. SUN GOD's head pushing up out of a pile of folded bark-paper codices, firm, tired eyes; XOLO floating beside the desk, flat, gills drifting.
-Setting: a cramped low-ceilinged stone office, a heavy carved basalt desk, a glowing stepped-doorway wall niche with faint invented turquoise glyphs, a small high window with a shaft of warm light, sun out of frame. No sun anywhere in the image.
+Medium close-up. SUN GOD staring wearily at his painted cacao cup, its steam frozen mid-air as a still curl of sculpted cotton wool; XOLO floating beside him, flat.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
 No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
 ```
 
-**KF09 · Mictlan geri yükleniyor**
-```
-Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
-MICTLAN: tall, lanky, lazy lord of the dead sculpted in pale bone-white clay, a gentle rounded skull-like face with heavy-lidded sleepy eye sockets holding two tiny warm ember pupils, a lazy toothy half-smile, long thin limbs, a loose black-and-crimson woven robe with a fringe of small bone beads, a crown of dried paper marigold flowers and soft grey owl feathers; always reclining in a woven crimson-and-black hammock; moves slowly, as if everything is too much effort.
-Medium shot. A woven crimson-and-black hammock lowering from a niche in the carved stone disc, MICTLAN reclining in it mid-yawn, a cool pale jade glow behind him; TEKO below, looking up, nervous. A fading ring of incense smoke around the niche.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, The jade glow is soft and mineral, not neon.
-```
-
-**KF10 · Ölüm bedavaydı**
-```
-Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
-MICTLAN: tall, lanky, lazy lord of the dead sculpted in pale bone-white clay, a gentle rounded skull-like face with heavy-lidded sleepy eye sockets holding two tiny warm ember pupils, a lazy toothy half-smile, long thin limbs, a loose black-and-crimson woven robe with a fringe of small bone beads, a crown of dried paper marigold flowers and soft grey owl feathers; always reclining in a woven crimson-and-black hammock; moves slowly, as if everything is too much effort.
-Medium shot. MICTLAN reclining in his hammock, lazily counting small brown clay cacao beans from one bony hand into the other, not looking down; TEKO below with clasped hands, pleading.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
-```
-
-**KF11 · Basic, Plus, Premium**
-```
-Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
-MICTLAN: tall, lanky, lazy lord of the dead sculpted in pale bone-white clay, a gentle rounded skull-like face with heavy-lidded sleepy eye sockets holding two tiny warm ember pupils, a lazy toothy half-smile, long thin limbs, a loose black-and-crimson woven robe with a fringe of small bone beads, a crown of dried paper marigold flowers and soft grey owl feathers; always reclining in a woven crimson-and-black hammock; moves slowly, as if everything is too much effort.
-XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Medium-wide shot. Three carved stone tablets slid out of the wall, glowing softly turquoise with invented glyphs of one, two and three cacao beans; MICTLAN in his hammock gesturing at them lazily, smiling; TEKO looking at a small new stone bracelet of seven glyph tiles on his wrist; XOLO floating nearby, flat.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
-```
-
-**KF12 · Sonunda**
-```
-Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-OLD MAN: a tiny elderly clay townsman with a round simple face, tufted white eyebrows, a few wisps of white hair, plain turquoise woven clothes.
-Medium shot. The OLD MAN lying back on his mat, smiling peacefully, his body gently dissolving into soft sculpted cotton-wool smoke drifting downward; a small carved stone slot beside him, just closed.
-Background: a sunlit Aztec city plaza of hand-carved porous stone, a massive stepped pyramid with no ornaments behind, turquoise-and-crimson banners, small round-cornered clay houses. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface. No corpse, no skeleton, no sadness.
-```
-
-**KF13 · Ücretsiz deneme**
-```
-Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
-FLAT MAN: a plain round-faced clay townsman in simple crimson woven clothes.
-Medium shot. The FLAT MAN, paper-thin, patting his flat empty pockets, looking at a small stone glyph bracelet on his wrist, shrugging.
-Background: a sunlit Aztec city plaza of hand-carved porous stone, a massive stepped pyramid with no ornaments behind, turquoise-and-crimson banners, small round-cornered clay houses. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no glow.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, No second sun, no sunburst, no golden disc on the pyramid, no fried egg on any surface.
-```
-
-**KF14 · Knock knock (yine)**
+**KF05 · Para iadesi**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Medium close-up. TEKO knocking with his knuckles on a softly glowing niche in the carved stone disc, three small ripples of light around his knuckles; XOLO soft in the upper right third, flat.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
-No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Medium shot. TEKO hammering the round gold-and-turquoise refund button on the skull automaton's cheek with both fists, screaming; XOLO floating cross-legged in the upper right third, dry smirk.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
+No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, The refund button is gold and turquoise, not black obsidian.
 ```
 
-**KF15 · Microtransactions**
+**KF06 · Yeni ölüm tanrısı**
+```
+Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
+XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
+DEATH MACHINE: a huge ancient vending automaton shaped like a carved dark basalt skull, twice as tall as a man, set into the side wall of the chamber; deep round eye sockets lit from inside with soft turquoise light; a flat carved stone panel on its forehead showing softly glowing invented glyphs; a narrow coin slot between its square stone teeth; a round worn gold-and-turquoise refund button on its left cheek; small brass gears visible through cracks at the hinge of its jaw; chipped turquoise mosaic inlay and worn antique-gold trim; grotesque-cute, more vending machine than monster.
+Medium shot. XOLO floating in a soft column of cosmic purple light and swirling cotton-wool smoke from the skull automaton's mouth, third eye glowing, a ghostly purple-white smoke skull floating above his head inside a ring of small turquoise glyph tiles, flat face; SUN GOD behind him smiling for the first time.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
+No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore, The purple light is soft and smoky, not neon, not a hologram.
+```
+
+**KF07 · Final**
 ```
 Stylized 3D clay-puppet stop-motion animation frame, vertical 9:16 portrait. Matte sculpted clay skin with fingerprints, hand-carved porous stone, coarse woven textiles with embroidered step-fret patterns, worn hammered antique gold, chipped turquoise. Grotesque-cute character design. One warm motivated key light, soft falloff into deep shadows.
 TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
-Medium shot. XOLO floating beside TEKO, flat, mid-sentence, looking at Teko; TEKO looking down at a small stone bracelet of seven glyph tiles on his wrist, one tile dark. The small obsidian button visible at the disc center behind them.
-Setting: an underground ritual chamber, a colossal carved basalt sun-calendar disc on the back wall with a small round polished black obsidian button at its exact center, palm-sized; a ring of niches around the disc with softly glowing invented turquoise glyphs; roots braided with obsidian cords running from ceiling cracks into the disc; torches in wall sockets. No sky, no sun.
+Medium close-up. XOLO looking straight into the lens, half-lidded, flat, a faint purple-white smoke skull above his head; TEKO beside him shy, fiddling with his poncho.
+Setting: a dark underground ritual chamber lit by dozens of flickering clay candles on stone ledges; the giant skull automaton fills one side wall; soft and out of focus in the background, a colossal carved basalt sun-calendar disc with a small round polished black obsidian button at its exact center, untouched; roots braided with obsidian cords hanging from ceiling cracks. No sky, no sun.
 No text, no letters, no numbers, no subtitles, no logos, no watermark, no neon, no lens flare, no glossy plastic skin, no orange-and-teal grading, no gore,
 ```
 
 ---
 
-## MICTLAN · Karakter brief'i (ÖNERİ, onay bekliyor)
+## M · Seslendirme
 
-**Rol:** Ölüler diyarının tembel efendisi. Ölümün kendisi değil, ölümün işletmecisi. Kötü değil; sadece tatilini bölmenizden hoşlanmıyor ve fırsatı görünce hemen paraya çeviriyor. Sezonun "start-up kurucusu" tanrısı.
+| Karakter | Ses yönlendirmesi |
+|---|---|
+| TEKO | Hızlı, gergin, enerjik genç erkek. 05'te bağırış tam çatlak sesle. 07'de küçük, utangaç. |
+| XOLO | Derin, yavaş, düz, sıkılmış erkek. "No." tek hece, hiç vurgusuz. Final repliği kameraya, en yavaş hâliyle. |
+| SUN GOD | Yavaş, huysuz, yorgun yaşlı erkek. 06'daki "Welcome to the club." hafif gülümseyerek, ilk sıcak replik. |
+| MAKİNE | Kibar, neşeli, fazla düzgün otomatik kadın sesi, hafif taş yankısı. Felaket anında bile aynı ton. |
+| KORO (00) | Alt kenarın ötesinden çok sayıda küçük, üst üste binen ses. |
 
-**Siluet testi:** Uzun, ince, yatay. Teko yukarı uzanan bir şekil (tüyler), Xolo yuvarlak, Sun God geniş ve kare; Mictlan hamakta yatan uzun bir yay. Kadrajda her zaman yatay durur.
-
-**Kişilik:** Yavaş, yorgun, kibar, hesapçı. Hiç bağırmaz. Konuşurken başkasına bakmaz; çekirdek sayar.
-
-**Ses:** Yavaş, uykulu, kadife gibi pes erkek sesi; her cümlenin sonunda hafif bir esneme.
-
-**Renk:** Kemik beyazı kil, kızıl-siyah dokuma, kuru kadife çiçeği turuncusu (küçük vurgu), gri baykuş tüyü. Gözlerde iki küçük sıcak kor. Getirdiği ışık soluk yeşim.
-
-**Kaçınılacaklar:** Korkunç iskelet, kanlı kafatası, Day of the Dead şeker kafatası süslemesi (Meksika kültürel motifini Aztek tanrısına yapıştırmamak için), parlayan neon gözler, kapüşonlu "azrail".
-
-**Kilit (EN, prompt'larda kullanılan):**
-```
-MICTLAN: tall, lanky, lazy lord of the dead sculpted in pale bone-white clay, a gentle rounded skull-like face with heavy-lidded sleepy eye sockets holding two tiny warm ember pupils, a lazy toothy half-smile, long thin limbs, a loose black-and-crimson woven robe with a fringe of small bone beads, a crown of dried paper marigold flowers and soft grey owl feathers; always reclining in a woven crimson-and-black hammock; moves slowly, as if everything is too much effort.
-```
-
-**Karakter föyü prompt'u (EN):**
-```
-Character turnaround sheet, stylized 3D clay-puppet stop-motion character design, neutral warm-grey studio background, soft even key light, no text, no labels, no letters. MICTLAN: tall, lanky, lazy lord of the dead sculpted in pale bone-white clay, a gentle rounded skull-like face with heavy-lidded sleepy eye sockets holding two tiny warm ember pupils, a lazy toothy half-smile, long thin limbs, a loose black-and-crimson woven robe with a fringe of small bone beads, a crown of dried paper marigold flowers and soft grey owl feathers; always reclining in a woven crimson-and-black hammock; moves slowly, as if everything is too much effort. Five views in one row: front, three-quarter, side, back, and reclining in his hammock. Below: four expression heads — sleepy, bored, smug salesman smile, mid-yawn. Matte sculpted clay with fingerprints, coarse woven textiles with embroidered step-fret patterns. Grotesque-cute, gentle, not scary. No gore, no sugar-skull decoration, no neon, no glowing eyes, no glossy plastic skin.
-```
-
-**Onay sorusu:** B02 için hazır bir Mictlan tasarımı var mı? Varsa föyü gönder; kilidi ve 9–11. sahne prompt'larını ona göre yeniden yazarım.
+**Sıkışık sahneler:** 04B (6 sn, 3 replik) ve 05 (10 sn, 5 replik). Buzzy replikleri yetiştiremezse klibi 1–2 sn uzun üret ve araları CapCut'ta kırp; ya da kayıtları M tablosuna göre ayrı bindir.
 
 ---
 
-## Figüranlar
+## N · Ses efekti planı
 
-| Figüran | Kilit (EN) | Kullanım |
-|---|---|---|
-| **OLD MAN** |  | Sahne 5, 12. Tek kullanımlık. Sesi küçük, sabırlı, gıcırtılı. |
-| **FLAT MAN** |  | Sahne 6, 13. Ezildikten sonra kâğıt inceliğinde, tortilla gibi yassı. Sesi küçük ve cırlak. |
-| **Kil başparmak muskalı figüran** | small clay townsperson wearing a tiny clay thumb with a crimson step-fret pattern on a cord as an amulet | Sahne 6 arka planı. Muska oyunu (Q). |
-| **Koro** | Görünmez; alt kenarın ötesinden çok sayıda küçük, üst üste binen ses | Sahne 1–2 |
-| **Otomatik ses** | Görünmez; nişin içinden kibar, neşeli, robotik olmayan ama fazla düzgün bir kadın ya da erkek sesi | Sahne 14 |
-
----
-
-## M · Seslendirme senaryosu (VO)
-
-| # | Karakter | Replik (EN) | Ses yönlendirmesi | Süre hedefi |
-|---|---|---|---|---|
-| 1 | KORO | Who's there? Who's there? | Alttan, boğuk, üst üste binen çok sayıda küçük ses | 1,5 sn |
-| 1 | TEKO | They answered! | Sevinçli, nefes nefese | 1 sn |
-| 1 | XOLO | All week. Finish it. | Düz, yavaş | 1,5 sn |
-| 2 | TEKO | Knock knock. | Gururlu, kameraya | 0,8 sn |
-| 2 | KORO | Who's there? | Merakla | 0,7 sn |
-| 2 | TEKO | Death. | Dramatik | 0,6 sn |
-| 2 | KORO | Death who? | | 0,7 sn |
-| 2 | XOLO | Death... not found. | Uzun duraklama, düz | 1,8 sn |
-| 3 | XOLO | Something's missing. | Düz | 1,2 sn |
-| 3 | TEKO | I cleaned up! We were out of space. | Gururlu, hızlı | 1,8 sn |
-| 4 | XOLO | You deleted death. | Düz, suçlamadan | 1,2 sn |
-| 4 | TEKO | Nobody ever opened it! | Savunmacı | 1,2 sn |
-| 5 | OLD MAN | ...Any minute now. | Küçük, sabırlı, gıcırtılı | 1,4 sn |
-| 6 | FLAT MAN | I'm fine. | Küçük, cırlak, neşeli | 0,8 sn |
-| 7 | SUN GOD | Nobody dies. Everybody complains. | Yavaş, huysuz, yorgun | 2,2 sn |
-| 8 | SUN GOD | Reinstall it. Now. | Kararlı | 1,4 sn |
-| 8 | XOLO | He won't like this. | Düz | 1,2 sn |
-| 9 | MICTLAN | Ugh. I was on vacation. | Esneyerek, kadife, pes | 2 sn |
-| 10 | TEKO | People can't die! Please come back. | Yalvaran, hızlı | 1,8 sn |
-| 10 | MICTLAN | Death was free. That was the problem. | Yavaş, çekirdek sayarken | 2,4 sn |
-| 11 | MICTLAN | Basic. Plus. Premium. | Satıcı tonu, her kelimede bir tablet | 1,8 sn |
-| 11 | TEKO | And free? | Umutlu | 0,7 sn |
-| 11 | MICTLAN | Free trial. | Gülümseyerek | 0,9 sn |
-| 12 | OLD MAN | Finally. | Rahatlamış, yumuşak | 0,9 sn |
-| 13 | FLAT MAN | Free trial it is. | Omuz silkerek | 1,2 sn |
-| 14 | TEKO | Knock knock. | Umutsuz bir deneme | 0,8 sn |
-| 14 | OTOMATİK SES | Please subscribe to continue. | Kibar, neşeli, fazla düzgün | 1,8 sn |
-| 15 | XOLO | Even death has microtransactions now. | Düz, Teko'ya, kameraya değil | 2,4 sn |
-
-**Risk:** Sahne 2'de 6 sn'ye altı replik ve bir jest sığıyor (yaklaşık 5 sn konuşma). Wan tek 12 sn klipte (A) daha rahat; sıkışırsa koro repliklerini CapCut'ta ayrı ses olarak üst üste bindir.
-
----
-
-## N · Müzik ve ses efekti planı
-
-- **Müzik yok** (Buzzy prompt'larında "no background music"). Sessizlik espriyi taşıyor. İstenirse yalnızca Sahne 11'de çok kısa, sahte bir "kurumsal satış jingle"ı, 2 sn.
-- **SFX listesi:**
-  - 1: kil eller taşa tutunuyor, nefes nefese; alttan koro.
-  - 2: duman "puf"u; tam sessizlik; tüyün düşüşü (çok hafif hışırtı).
-  - 3: kızıl kor gliflerde hafif çatırtı, "dolu" uğultusu.
-  - 4: düğmenin yanında kısa bir gerilim sessizliği (tüm ortam sesi kesilir, el çekilince geri gelir).
-  - 5: sinek vızıltısı.
-  - 6: tok "thud", sonra yapışkan kil soyulma sesi, yürürken kâğıt hışırtısı.
-  - 7: kodekslerin kayarak gelişi.
-  - 9: dönen dumanın düşük uğultusu (yükleme), hamak iplerinin gıcırtısı, uzun esneme.
-  - 10: kil çekirdeklerin tıkırtısı.
-  - 11: taş tabletlerin kayışı ×3, bilekliğin "klik"i.
-  - 12: çekirdeğin "tunk"u, yumuşak bir nefes, dumanın hafif hışırtısı.
-  - 14: üç tıklama, nişte kısa bir "ding" yok (ekran sesi değil, taş sesi).
-  - 15: bileklikte küçük, yumuşak "klik". Son karede tam sessizlik.
+Müzik yok.
+- 01: Derin uğultu, gözler yanarken taş sürtünmesi; mum çıtırtısı. Sun God'un yudumu.
+- 02: Metalik para sesi, ağır dişli sesleri.
+- 03: Gümbürtü, sarsıntı; yükselen taşların hafif sürtünmesi; kızıl ışığa geçişte alçalan uğultu.
+- 04A: Her plan için tek ses: takırdayan çeneler, "puf", koşan kemik takırtısı, güneşte kil kırılma çıtırtısı.
+- 04B: Ani sessizlik (buhar donduğunda ortam sesi de donar).
+- 05: Düğmeye vuruşlar (her biri farklı perdede küçük bir "tık"), makinenin kibar bip'i yok (taş dünya).
+- 06: Yükselen mor uğultu, dönen glif taşlarının tıkırtısı.
+- 07: Kameraya dönüşte tam sessizlik. Siyah ekranda kısa bir sistem bildirimi sesi: taş ve küçük bronz çan karışımı, telefon "ding"i değil.
 
 ---
 
 ## O · CapCut kurgu planı
 
-Proje 1080×1920, 24 fps, toplam tam 01:30:00.
+Proje 1080×1920, 24 fps. Toplam 01:00:00 (Sahne 00 ile 01:06:00).
 
-1. Klipleri V1'e diz (A–G ya da 15 × 6 sn). 6 sn kliplerde her klibi tam 6 sn'de kes.
-2. **Soğuk açılış sonu (00:11–00:12):** "Death... not found." repliğinden sonraki son 12 kare sessiz kalsın; başlık kartı yok, replik başlıktır.
-3. **Sahne 4 düğme anı:** Teko'nun eli düğmenin üstündeyken ortam sesini 12 kare kes; el çekilince geri getir.
-4. **Sahne 9 yükleme halkası:** Video modeli dönen duman halkasını üretmezse, dumanı ayrı bir plaka olarak üret ve nişin üstüne döndürerek bindir (360° / 2 sn). Yazı ya da yüzde göstergesi ekleme.
-5. **Sahne 12 dumanı:** Duman alt kenardan çıkmalı; Shorts arayüz şablonuyla kontrol et.
-6. **Sahne 15:** Bileklikte sönen taşı gerekirse 4 karelik bir maske ve parlaklık düşüşüyle güçlendir. Son kareyi 12 kare tut.
-7. **Döngü:** Son kare (Sun Stone odası, Teko bileğine bakıyor) ile ilk kare (piramit, delik) arasında fade yok.
-8. Diyaloglar Buzzy kliplerinden; ses tutmazsa M bölümündeki kaydı bindir. Koro ve otomatik ses gerekirse ayrı ses katmanı.
-9. Altyazı yok, logo yok, filigran yok.
-10. Export: 1080×1920, 24 fps, MP4, yüksek bit hızı.
+1. Klipleri sırayla diz; her sahneyi H tablosundaki süreye kes.
+2. **Sahne 00 → 01:** "Death who?"dan sonra Teko ağzını açtığı anda sert kesme; 01'in ilk karesi karanlık, gözler 4. karede yanar.
+3. **Ekran yazıları:** Otomatın alın paneline oturan, taş oyma görünümlü (kabartma, hafif turkuaz iç ışık) beyaz ya da açık turkuaz harfler. Neon parlama efekti yok. Panelin perspektifine göre hafif eğ. 01: `DEATH — 1 GOLD COIN` (gözler yandıktan sonra 3. karede). 03: `COSMIC SYSTEM FAILURE` (kızıl renkte, sarsıntıyla titreyen). 06: `NEW ADMIN DETECTED` → `XOLO` → `DEATH GOD — ACCESS GRANTED`, Xolo'nun duman kafatasının hemen altında, her satır 1 sn arayla. Hepsi üst %12 ve alt %25 güvenli alanların dışında kalmamalı.
+4. **04A montajı:** Dört klibin en iyi 1'er saniyesi, kesmeler sert. 04A4'te güneşin donması için gerekirse son kareyi 6 kare dondur.
+5. **04B:** Buharın donmasını video modeli üretemezse buhar karesini dondurup yalnızca karakterleri oynat (maske).
+6. **07 sonu:** Xolo'nun repliğinden sonra 12 kare tut, sonra tek karede tam siyah (#000000), bildirim sesi, 1 sn siyah. Fade yok.
+7. Diyaloglar Buzzy kliplerinden; ses tutmazsa ayrı kayıt bindir.
+8. Altyazı yok (ekran yazıları dışında), logo yok.
+9. Export: 1080×1920, 24 fps, MP4, yüksek bit hızı.
 
 ---
 
 ## P · YouTube paketi
 
 **Başlık**
-- **A (önerilen, 35 karakter):** Someone Deleted Death | AZTEC 404
-- **B (40 karakter):** Death Is Now a Subscription | AZTEC 404
-
-**Kanca cümlesi (açıklamanın ilk satırı):** To free up space, Teko deleted death.
+- **A (önerilen):** He Paid His Last Gold Coin for Death | AZTEC 404
+- **B:** The Axolotl Is the New God of Death | AZTEC 404
 
 **Açıklama**
 ```
-To free up space, Teko deleted death.
+Death costs one gold coin. Teko has exactly one.
 
-Episode three. Nobody can die. The old are waiting, the flattened are fine, and the Sun God is drowning in complaints. So they reinstall death — and the Lord of the Dead comes back from vacation with a pricing plan.
+Episode three. Teko buys death so nobody can die. Death is not found. The universe breaks, the refund policy only covers dead customers, and someone has to take the job nobody wants.
 
-Basic. Plus. Premium. Or a free trial.
+Can he have his gold back? No.
 
 AZTEC 404 is an original animated comedy series by MOZHE STUDIO — set inside the Fifth Sun, a glitchy cosmic reality run by exhausted gods, a nihilistic axolotl and one apprentice who should never touch anything.
 
@@ -683,17 +494,17 @@ The series is inspired by Aztec mythology. Characters, technology and events are
 
 **Sabitlenmiş yorum:**
 ```
-Which plan are you on? Basic, Plus or Premium? 👇
+Should Xolo give Teko his gold back? 👇
 ```
 
 **Hashtag'ler**
 ```
-#AZTEC404 #MozheStudio #Shorts #AnimatedShort #AdultAnimation #DarkComedy #AbsurdHumor #ClayAnimation #StopMotionStyle #3DAnimation #TechSatire #Subscriptions #Microtransactions #FreeTrial #AztecMythology #Mictlantecuhtli #Mythology #Mesoamerica #Axolotl #AncientGods #FunnyAnimation #IndieAnimation #AnimatedSeries #EggSun #KnockKnock #Episode3
+#AZTEC404 #MozheStudio #Shorts #AnimatedShort #AdultAnimation #DarkComedy #AbsurdHumor #ClayAnimation #StopMotionStyle #3DAnimation #Bureaucracy #CustomerService #RefundPolicy #AztecMythology #Mythology #Mesoamerica #Axolotl #GodOfDeath #AncientGods #FunnyAnimation #IndieAnimation #AnimatedSeries #EggSun #Episode3
 ```
 
 **YouTube Studio etiketleri:**
 ```
-aztec 404, mozhe studio, death not found, someone deleted death, death subscription, free trial, microtransactions satire, subscription economy, knock knock joke, aztec mythology animation, mictlantecuhtli, lord of the dead, clay animation style, 3d animated short, dark comedy animation, adult animation short, aztec gods, axolotl, new animated series
+aztec 404, mozhe studio, death not found, last gold coin, god of death, axolotl god, refund policy joke, customer service satire, bureaucracy parody, cosmic system failure, aztec mythology animation, clay animation style, 3d animated short, dark comedy animation, adult animation short, aztec gods, axolotl, new animated series
 ```
 
 ---
@@ -702,49 +513,45 @@ aztec 404, mozhe studio, death not found, someone deleted death, death subscript
 
 | İplik | Bu bölümde | Sonra |
 |---|---|---|
-| **Knock knock** | Soğuk açılışta tamamlandı ("Death... not found"). Sahne 14'te geri dönüş: "Please subscribe to continue." | Kapandı. Tekrar kullanılmamalı. |
-| **Ücretsiz deneme** | Sahne 11'de Teko'nun bileğine glif bileklik takılıyor; Sahne 15'te bir taş sönüyor. | **E08 NINE LEVELS OF HOLD:** Teko'nun "hayatın ücretsiz deneme sürümü" bitiyor. Arada (E04–E07) bileklik her bölümde görünür ve her bölümde bir taş daha sönük olmalı. Bileklikte **7 taş** öneriyorum: E03 sonunda 6 yanık; E04 5, E05 4, E06 3, E07 2, E08'de son taş söner. |
-| **Kil başparmak muska** ("Teko'yu bul" yerine) | Sahne 6'da bir figüranın boynunda. | E04–E06'da her bölümde bir figüranda 1–2 sn. Topluluk sekmesi: "Did you spot the thumb?" |
-| **Obsidyen düğme** | Sahne 4'te Teko'nun eli üstünde durur, basmaz. Sahne 3 ve 15'te görünür. | Her bölümde. |
-| **Camdaki delik** | Sahne 1–2'de görünür. | Kalıcı; cam her göründüğünde delik de görünür. |
-| **Mictlan** | İlk görünüş, abonelik sistemi. | E08'de geri dönüşü doğal (ücretsiz deneme bitince fatura ondan gelir). |
+| **Knock knock** | Sahne 00 kullanılırsa tamamlanıyor: "Death who?" sorusunun cevabı otomat. | Kapanır. |
+| **Teko'nun dönüşü / camdaki delik** | Sahne 00'da Teko delikten dönüyor; delik kalıcı. | Sahne 00 kullanılmazsa Teko'nun dönüşü açıklamasız kalır. |
+| **Teko'nun altını** (yeni running gag) | Altın makinede kaldı; "Can I have my gold back?" | **E08 NINE LEVELS OF HOLD (öneri):** Teko iadesi için ölüler diyarının dokuz katlı müşteri hizmetlerinde beklemeye alınıyor; en altta tatildeki Mictlan. Sezon sıralamasındaki "ölüm aboneliği" bağının yerine geçiyor. |
+| **Xolo ölüm tanrısı** | İstemediği terfi. | Tacında küçük bir kemik beyazı kafatası boncuğu (öneri). E08'de Mictlan makamına oturan Xolo'yu bulur; E10 XOLO.EXE HAS STOPPED'da ölüm tanrısı çöker. |
+| **Obsidyen düğme** | 01, 03, 06'da arka planda, dokunulmamış. | Her bölümde. |
+| **Kil başparmak muska** | 04A2'de canlanan kasabalının boynunda. | E04–E06'da birer figüranda. |
+| **Sun God'un ilk gülümsemesi** | 06. | Nadir kalmalı; sezonda en fazla bir kez daha. |
 
 ---
 
 ## R · Thumbnail
 
-**Fikir:** Tek şey: Mictlan hamağında, elinde üç fiyat tableti, karşısında şaşkın Teko. Okunacak tek soru: "Ölüm paralı mı?"
+**Fikir:** Duman kafatası taçlı, sıkılmış Xolo; önünde avucu boş, yalvaran Teko.
 
-**Prompt (EN):**
 ```
-Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay-puppet stop-motion animation. MICTLAN: tall, lanky, lazy lord of the dead sculpted in pale bone-white clay, a gentle rounded skull-like face with heavy-lidded sleepy eye sockets holding two tiny warm ember pupils, a lazy toothy half-smile, long thin limbs, a loose black-and-crimson woven robe with a fringe of small bone beads, a crown of dried paper marigold flowers and soft grey owl feathers; always reclining in a woven crimson-and-black hammock; moves slowly, as if everything is too much effort. He lazily holds up three small carved stone tablets fanned like playing cards, each glowing softly turquoise with an invented glyph of one, two and three small cacao beans, a smug salesman half-smile. In the lower left foreground, TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes, buck teeth, turquoise geometric paint on the forehead and both cheeks, a tall fan of turquoise feathers, crimson poncho — staring at the tablets in horror, a small stone bracelet of seven glyph tiles on his wrist. Underground stone chamber, a carved sun-calendar disc behind, warm torchlight plus a soft pale jade glow from behind Mictlan. Series palette: obsidian black, turquoise, antique gold, crimson, bone white. Clean empty space in the top fifth for a title. No text, no letters, no numbers, no logos, no watermark, no neon, no gore, no sugar-skull decoration, no sun.
+Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay-puppet stop-motion animation. In the center, XOLO: small chubby pink male axolotl deity with skin speckled in tiny orange and magenta dots, three magenta feathery gills on each side, half-lidded bored yellow eyes and a glowing vertical third eye with a purple-pink galaxy, floating cross-legged; above his head a ghostly purple-white skull of soft sculpted cotton-wool smoke inside a ring of small turquoise glyph tiles; utterly unimpressed. In the lower left foreground, TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes, buck teeth, turquoise geometric paint on the forehead and both cheeks, tall fan of turquoise feathers, crimson poncho, holding out an empty open palm, pleading. Behind them, the giant carved basalt skull automaton with deep dull crimson eyes. Candlelit dark chamber, soft smoky purple light. Series palette: obsidian black, turquoise, antique gold, crimson, cosmic purple, axolotl pink. Clean empty space in the top fifth for a title. No text, no letters, no numbers, no logos, no watermark, no neon, no hologram, no gore, no sun.
 ```
-**Başlık (Canva'da eklenecek, görselde üretilmeyecek):** "DEATH NOT FOUND" · köşede "EP 03".
+**Başlık (Canva'da):** "DEATH NOT FOUND" · köşede "EP 03".
 
 ---
 
 ## S–T · Devamlılık ve kalite kontrol
 
 **S. Series bible güncellemesi**
-- **Kanon:** S01 EP03 DEATH NOT FOUND. Teko delikten geri döndü; camdaki delik kaldı. Teko yer açmak için ölümü sildi. Mictlan ölümü abonelik olarak geri kurdu: Basic, Plus, Premium ve ücretsiz deneme. Ödeme kakao çekirdeğiyle. Teko ücretsiz denemede.
-- **Yeni karakter:** Mictlan (tasarım onay bekliyor).
-- **Kalıcı hata kaydı önerisi:** Ölüm artık bir abonelik; sezonun geri kalanında hiçbir karakter "bedava" ölemez.
-- **4. duvar:** Yalnızca soğuk açılışta.
+- **Kanon:** S01 EP03. Ölüm, Sun Stone odasındaki bir otomattan bir altına satılıyordu. Teko son altınıyla ölümü satın aldı; ölüm bulunamadı; evren bozuldu. Ölüm makamı boşaldı ve **Xolo yeni ölüm tanrısı** oldu. Teko'nun altını makinede.
+- **Kural güncellemeleri:** Altın nadir para, kakao günlük para. Ekran yazısı bu bölümde bilinçli istisna (CapCut katmanı).
 
-**T. Kalite kontrol (her klip için)**
+**T. Kalite kontrol**
 
 | # | Kontrol | Sahneler |
 |---|---|---|
 | 1 | Oran 9:16, 720×1280 | Hepsi |
-| 2 | Güneş: gökyüzü görünüyorsa sağ üstte, uzakta, tek, kil sahanda yumurta; kapalı mekânda güneş yok | 1, 2, 5, 6, 12, 13 / 3, 4, 7–11, 14, 15 |
+| 2 | Güneş: gökte, sağ üstte, tek, kil yumurta; 04A4'te kil küplere dağılma, dijital glitch yok; kapalı mekânda güneş yok | 00, 04A2–04A4 / diğerleri |
 | 3 | Yan kenardan giriş ya da çıkış yok | Hepsi |
-| 4 | Camdaki delik ve çatlaklar camın ortasında | 1, 2 |
-| 5 | Obsidyen düğme görünür, basılmıyor | 3, 4, 15 |
-| 6 | Ekranda yazı, harf, rakam yok; tabletlerdeki glifler uydurma ve rakamsız | Hepsi, özellikle 11 |
-| 7 | Para kakao çekirdeği; fincandaki kakaoyla karışmıyor | 10, 11, 12 |
-| 8 | Karakter kilitleri: Teko'nun alnında ve iki yanağında turkuaz boya; Xolo'nun turuncu-macenta benekleri; Sun God'un kostümündeki güneş yüzleri takı, gökteki güneş değil | Hepsi |
-| 9 | Mictlan'ın ışığı soluk yeşim, neon değil; gözleri kor, parlamıyor | 9–11 |
-| 10 | Kan, ceset, iskelet yok; yaşlı adamın ölümü dumana dönüşme | 6, 12 |
-| 11 | Bileklik: Sahne 11'de görünür; Sahne 15'te 7 taştan biri sönük | 11, 14, 15 |
-| 12 | Xolo Sahne 15'te kameraya değil Teko'ya bakıyor | 15 |
-| 13 | Yüz ve ağız üst yarıda; alt %25 ve sağ %15 boş | Hepsi |
+| 4 | Video modelinin ürettiği karede okunabilir harf ya da rakam yok (yazılar yalnızca CapCut'ta) | 01, 03, 06 |
+| 5 | İade düğmesi altın-turkuaz; obsidyen düğme arka planda dokunulmamış | 01, 03, 05, 06 |
+| 6 | Paranın üstünde güneş değil piramit | 02 |
+| 7 | Kızıl ve mor ışıklar mat, dumanlı; neon ya da hologram yok | 03, 06 |
+| 8 | İskeletler ve kafatasları sevimli, tıknaz, kemik beyazı kil; korku ya da kan yok | 04A |
+| 9 | Karakter kilitleri: Teko'nun alnında ve iki yanağında turkuaz boya; Xolo'nun turuncu-macenta benekleri; Sun God'un kostümündeki güneş yüzleri takı | Hepsi |
+| 10 | Xolo yalnızca 07'de kameraya bakıyor | 07 |
+| 11 | Yüz ve ağız üst yarıda; alt %25 ve sağ %15 boş | Hepsi |

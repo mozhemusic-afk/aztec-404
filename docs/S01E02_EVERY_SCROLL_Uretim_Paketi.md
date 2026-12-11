@@ -808,9 +808,9 @@ v3'ün etkileşimi yalnızca bu bölümde kalmıyor; Sezon 1'in sonraki bölüml
 
 | İplik | Bu bölümde | Sonraki bölümlerde |
 |---|---|---|
-| **Knock knock** | Teko şakayı başlatıyor, cevap alamıyor; sabitlenmiş yorum izleyicileri "Who's there?" yazmaya çağırıyor | **Yazıldı:** S01E03 DEATH NOT FOUND soğuk açılışı. Alt kenarın ötesinden yorum korosu "Who's there?" diye bağırıyor; Teko: "Death." / "Death who?" Ölümün girişini sunuyor, Ölüm gelmiyor. Xolo: "Death... not found." Başlık. Ayrıntı: `docs/S01E03_DEATH_NOT_FOUND_Soguk_Acilis.md` |
+| **Knock knock** | Teko şakayı başlatıyor, cevap alamıyor; sabitlenmiş yorum izleyicileri "Who's there?" yazmaya çağırıyor | **Öneri:** S01E03 DEATH NOT FOUND'un isteğe bağlı Sahne 00'ı (6 sn). Teko delikten tırmanıyor: "Knock knock" / "Who's there?" / "Death." / "Death who?" Teko cevap veremeden sert kesme; cevap, gözleri yanan ölüm otomatı. Ayrıntı: `docs/S01E03_DEATH_NOT_FOUND_Uretim_Paketi.md` |
 | **Teko'yu bul → kil başparmak muska** | Teko izleyicinin akışına düşüyor | Teko S01E03'te geri döndüğü için oyun değişti: S01E03'ten itibaren her bölümde bir figüranın boynunda 1–2 saniyelik küçük bir **kil başparmak muska** gizleniyor (crimson step-fret desenli). Topluluk sekmesi: "Did you spot the thumb?" Ayrıntı: `docs/S01E03_DEATH_NOT_FOUND_Uretim_Paketi.md`, Q bölümü. |
-| **Teko'nun dönüşü** | Döngüde Teko camın arkasında, sanki geri dönmüş gibi | S01E03 (DEATH NOT FOUND), Teko'nun alt kenardan, delikten geri tırmanmasıyla açılıyor. Kanon: Teko geri döndü ama camdaki delik kaldı. |
+| **Teko'nun dönüşü** | Döngüde Teko camın arkasında, sanki geri dönmüş gibi | S01E03'ün isteğe bağlı Sahne 00'ında Teko alt kenardan, delikten geri tırmanıyor. Sahne 00 kullanılmazsa dönüş açıklamasız kalır. Kanon: camdaki delik kalıcı. |
 | **Kil başparmak** | İzleyicinin başparmağı kile dönüyor: "Now it's in the show." | İleride izleyici, dizinin "görünmez karakteri" olarak kullanılabilir. Sezon boyunca en fazla bir kez daha. |
 
 ---
@@ -843,7 +843,7 @@ Vertical 9:16 YouTube Shorts thumbnail, stylized 3D clay animation with handcraf
 - **Kanon:** S01 EP02, EVERY SCROLL. Dördüncü duvar çatlak; B01'deki yetersiz bütçeli yeniden başlatmadan kalan bir hata kaydı olarak okunabilir (sezon planındaki "kazalar evrene kalıcı hata kayıtları bırakıyor" kuralı). Teko camı kırdı ve izleyicinin akışına düştü. Camdaki delik kalıcı.
 - **Görsel dil kuralı:** Dikey dünya yasası, cam ve başparmak. Başparmak serideki tek kil olmayan nesne; bu bölümde bir kez kile döndü.
 - **Karakter gelişimi:** Teko ilk kez kendi dünyasının dışını merak ediyor ve dışarı çıkıyor. Bu, Sezon 1'de kazara düğmelere basan Teko'dan bilinçli olarak sınırı geçen bir Teko'ya geçiş.
-- **Açık iplikler:** Kil başparmak muska oyunu ("Teko'yu bul"un yerine). Knock knock'un sonu ve Teko'nun dönüşü S01E03 soğuk açılışında yazıldı.
+- **Açık iplikler:** Kil başparmak muska oyunu ("Teko'yu bul"un yerine). Knock knock'un sonu ve Teko'nun dönüşü S01E03'ün isteğe bağlı Sahne 00'ında.
 - **4. duvar bütçesi:** Bölümün tamamı dördüncü duvarı yıkıyor. Sezonun kalanında yalnızca Q bölümündeki küçük iplikler kullanılmalı.
 
 **T. Kalite kontrol**

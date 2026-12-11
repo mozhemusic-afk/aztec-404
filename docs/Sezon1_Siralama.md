@@ -15,12 +15,12 @@
 |---|---|---|---|---|
 | E01 | THE SUN DIDN'T RISE | B01 | XOLO | Kanon |
 | E02 | EVERY SCROLL | Yeni | XOLO | Bölümün tamamı dördüncü duvarı yıkıyor |
-| E03 | DEATH NOT FOUND | B02 | XOLO | Ölüm aboneliği ipliğini başlatıyor (E08 için şart). EVERY SCROLL'un ipliklerini taşıyor. |
+| E03 | DEATH NOT FOUND | B02 | XOLO | **Senaryo kullanıcıdan geldi (60 sn):** Teko son altınıyla ölümü satın alıyor, ölüm bulunamıyor, Xolo yeni ölüm tanrısı oluyor. Abonelik yok; E08 bağı **Teko'nun iade talebi** (öneri). Paket: `docs/S01E03_DEATH_NOT_FOUND_Uretim_Paketi.md` |
 | E04 | NEW FIRE UPDATE | B04 | SUN GOD | |
 | E05 | SMOKING MIRROR | B03 | TEZCA | TEZCA'nın ilk görünüşü. EVERY SCROLL'la aynı temayı işlediği için ondan üç bölüm uzakta. |
 | E06 | SWIPE OF THE GODS | B05 | SUN GOD | MEZTLI |
 | E07 | GODGPT | B06 yerine | SUN GOD | ORA. THE ORACLE IS DOWN'ın yerine geçiyor (EP03 paketindeki öneri). |
-| E08 | NINE LEVELS OF HOLD | B07 | MICTLAN | E03'teki ölüm aboneliğine dayanıyor; Xolo'nun geçmişine ilk ipucu |
+| E08 | NINE LEVELS OF HOLD | B07 | MICTLAN | **Öneri (E03 senaryosu sonrası):** Teko altınının iadesi için ölüler diyarının dokuz katlı müşteri hizmetlerinde beklemeye alınıyor; en altta tatildeki Mictlan, makamında Xolo'yu buluyor. Xolo'nun geçmişine ilk ipucu |
 | E09 | OUT OF OFFICE | B08 | SUN GOD | Teko'nun kırılma bölümü |
 | E10 | XOLO.EXE HAS STOPPED | B09 | XOLO | Xolo'nun kırılma bölümü |
 | E11 | END OF SUPPORT | B10 | XOLO | Final |
