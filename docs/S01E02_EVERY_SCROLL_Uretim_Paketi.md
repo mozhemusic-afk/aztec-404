@@ -540,9 +540,54 @@ Nobody enters or exits through the left or right edges. No second sun, no sunbur
 
 ---
 
-## K · Storyboard prompt'ları (yazısız, dikey)
+## K · Storyboard (ChatGPT ve diğer görsel araçlar)
 
-Her board, yan yana dizilmiş beş dikey 9:16 kareden oluşan yatay bir sayfa.
+### Neden storyboard'lar hep hatalı çıkıyor?
+
+Eski yöntem beş dikey 9:16 kareyi tek bir yatay görsele sığdırmayı istiyordu. Bu yöntemin yapısal sorunları var:
+
+| Sorun | Sebep |
+|---|---|
+| Kareler eziliyor ya da oranı bozuluyor | Beş 9:16 kare yan yana yaklaşık 2,8:1'lik bir sayfa ister. ChatGPT'nin yatay görseli 3:2 (1536×1024); kareler bu alana sığmaz. |
+| Karakterler kareden kareye değişiyor | Model aynı görselde beş ayrı Teko çiziyor; her biri ayrı bir yorum. |
+| Rakam, etiket, konuşma balonu çıkıyor | "Storyboard" kelimesi modelde numaralı, yazılı sayfa kalıbını çağırıyor. |
+| Güneş, cam ve kurallar unutuluyor | Tek prompt beş sahneyi taşırken her sahnenin ayrıntısı kısalıyor. |
+
+### Yeni yöntem: her kare ayrı görsel, sayfayı biz dizeriz
+
+1. **ChatGPT'de tek bir sohbet aç** ve Teko, Xolo, Sun God karakter sayfalarını ilk mesajda yükle.
+2. Aşağıdaki **açılış mesajını** gönder.
+3. Keyframe'leri **tek tek** iste: Sanat Yönetimi Paketi'ndeki (`S01E02_EVERY_SCROLL_Sanat_Yonetimi.md`, 9. bölüm) KF01–KF15 prompt'larını sırayla yapıştır. Her görseli dikey (1024×1536) iste.
+4. İyi çıkan ilk kareden sonra her yeni isteğin başına şunu ekle: *"Same characters and the same rendering style as the image you made for KF01."*
+5. Görselleri `KF01.png` … `KF15.png` olarak bir klasöre kaydet.
+6. Storyboard sayfalarını script'le oluştur:
+   ```bash
+   python3 tools/storyboard_sheet.py klasor/ storyboard/
+   ```
+   Script her kareyi 9:16'ya kırpar, beşer beşer üç sayfaya dizer; altına sahne numarası, zaman ve diyalog yazar, karenin üstüne Shorts güvenli alan çizgilerini çizer. Eksik kareler gri yer tutucu olarak görünür, yani sayfa üretim sürerken de kurulabilir.
+
+Yazıyı model değil script eklediği için sayfadaki yazılar her zaman doğru.
+
+**Kırpma payı:** ChatGPT'nin dikey görseli 2:3, Shorts 9:16. Script her iki yandan yaklaşık %8 keser. Bu yüzden açılış mesajı önemli her şeyi yan kenarlardan uzak tutmayı istiyor.
+
+**ChatGPT açılış mesajı (EN, bir kez gönderilir):**
+```
+I'm making a vertical animated short. I attached the character sheets for TEKO, XOLO and SUN GOD. I will send you 15 image prompts, one at a time. For every image:
+- Make ONE single image, portrait 1024x1536. Never a grid, never several panels.
+- Keep every important element inside the central area; the left and right 8% will be cropped.
+- Match the attached character sheets exactly: same faces, costumes, colors and proportions in every image.
+- Stylized 3D clay-puppet stop-motion look, handmade materials, one warm key light.
+- Absolutely no lettering of any kind: no text, numbers, labels, captions, speech bubbles, logos or watermarks.
+- If the sky is visible, the only sun is a giant clay fried egg in the upper right of the sky. Never a normal sun, never a fried egg as food.
+- XOLO is male and always looks bored with half-closed eyes, never surprised.
+Reply only with the image.
+```
+
+**Hızlı kontrol (her kare için):** Tek görsel mi? Yazı var mı? Karakterler karakter sayfasına uyuyor mu? Güneş doğru mu? Cam izleri karakterlerin önünde mi? Sorun varsa aynı sohbette yalnızca hatayı söyle (*"Remove the numbers"*, *"Xolo looks surprised; make him bored, eyelids half closed"*); prompt'u baştan yapıştırma.
+
+### Eski tek sayfalık storyboard prompt'ları (önerilmez)
+
+Aşağıdaki üç prompt yukarıdaki sorunları taşıyor; yalnızca hızlı bir taslak için duruyor.
 
 **Storyboard 1 · Part 1**
 ```
