@@ -563,6 +563,8 @@ Professional animation storyboard sheet, wide landscape page with five tall vert
 
 ## L · Keyframe prompt'ları
 
+**Yer tutucusuz, kopyala-yapıştır sürümler:** `docs/S01E02_EVERY_SCROLL_Sanat_Yonetimi.md`, 9. bölüm. Aşağıdakiler kısa sürümler.
+
 **Kullanım:** Köşeli parantezli adlar yer tutucudur; araca göndermeden önce metnin kendisiyle değiştirilir (EP03 Sanat Yönetimi Paketi ve F bölümü). `[STYLE LOCK]` + ilgili karakter kilitleri + VERTICAL WORLD / THE SUN / THE GLASS / THE THUMB tanımları + aşağıdaki satır + `[NEGATIVE]`. Sahne 9 tam siyah olduğu için keyframe'i yok; KF09 siyahtan hemen önceki an. **SUN LOCK:** Gökyüzü görünen her keyframe'e THE SUN tanımı ve güneş negatifi eklenir (docs/Seri_Kurallari.md); güneş görünmüyorsa "sun out of frame" yazılır.
 
 **KF01 · Açılış ve döngü noktası · Camın içinden bakan yüz**
