@@ -30,7 +30,7 @@ Video ve görsel modelleri "sunny", "sunlight" ya da "sky" kelimelerini gördü�
 1. **Gökyüzü kadrajdaysa, güneş adıyla yazılır.** "Sunny plaza" yerine: *"the plaza in bright daylight, the clay fried-egg sun high in the sky"*.
 2. **Güneş kadraj dışındaysa bu da açıkça yazılır.** Yalnızca ışığı gerekiyorsa: *"warm daylight from the fried-egg sun, sun out of frame"*. Bu, modelin kendi güneşini eklemesini önler.
 3. **THE SUN tanımı, gökyüzünün göründüğü her prompt'un CHARACTERS satırının yanına eklenir**, karakter kilitleri gibi.
-4. **Video prompt'larında her parçanın STYLE satırına** şu eklenir: *"Whenever the sun is visible, it is THE SUN (clay fried egg)."*
+4. **Video prompt'larında her parçanın STYLE satırına** şu eklenir: *"Whenever the sky is visible, the only sun is THE SUN: a giant clay fried egg hanging high in the sky, far away; never a fried egg as a food prop on any surface."* Kısaltma ("THE SUN (clay fried egg)") kullanılmaz: Buzzy testinde yumurtayı sunağa yemek olarak koydu.
 5. **Kontrol:** Üretilen her klipte güneş kontrol edilir. Normal bir güneş belirirse klip yeniden üretilir ya da CapCut'ta yumurta güneş plakasıyla değiştirilir.
 
 ---
