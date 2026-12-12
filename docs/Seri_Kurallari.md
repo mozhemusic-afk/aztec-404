@@ -1,0 +1,59 @@
+# AZTEC 404 · Seri Kuralları (bütün bölümler için bağlayıcı)
+
+Bu belge, her bölümün üretim paketinden önce gelir. Bir bölüm paketi bu kurallarla çelişirse, senaryo bilinçli olarak aksini söylemedikçe bu belge geçerlidir.
+
+---
+
+## 0 · Karakter kanonu
+
+- **XOLO dişi (she/her).** Kullanıcı kararı; önceki "Xolo erkek" kararının yerine geçer. Ses: pes, boğuk, yavaş, düz, sıkılmış yetişkin kadın sesi (alto); ince, çocuksu ya da tatlı ses değil. Prompt kilidi: `XOLO (female, she/her): small chubby pink female axolotl deity ...`. Bütün prompt'larda ve belgelerde güncellendi.
+- Teko erkek (genç), Sun God erkek (yaşlı). E03'teki ölüm otomatı erkek anons sesli; bölümlerde Xolo dışında kadın ses kullanılacaksa Xolo'nunkinden belirgin farklı olmalı.
+
+## 1 · SUN LOCK: Güneş her zaman kızarmış yumurta
+
+**Kural:** Bir sahnede güneş görünüyorsa, **her bölümde ve her planda** kızarmış yumurta şeklindedir. Bu kural B01 THE SUN DIDN'T RISE'tan beri kanon (sezon planı: "Güneş bütün sezon sahanda yumurta olarak kalıyor. Görsel tutarlılık için her sahne promptunda yazılıyor.").
+
+**Tek istisna:** Senaryonun güneşi bilinçli olarak değiştirdiği anlar. Bu anlar aşağıdaki istisna listesine yazılır; listede olmayan hiçbir sahnede güneş başka bir biçimde görünemez.
+
+**Görsel tanım:** B01'deki güneş tasarımı referans alınmalı. B01'den bir kare gelene kadar geçici tanım:
+
+```
+THE SUN: the series' sun is a giant clay fried egg hanging in the sky: soft, wobbly cream-white rim with sculpted ripples, a plump glossy antique-gold yolk in the center, slightly off-round and handmade; no face, no rays, no glow halo. It is the only sun in the sky.
+```
+
+**Negatif (güneşin göründüğü her prompt'a eklenir):**
+```
+No realistic round sun, no sunburst, no lens flare, no glowing disc, no sun with rays.
+```
+
+---
+
+## 2 · Prompt'ta güneş nasıl yazılır?
+
+Video ve görsel modelleri "sunny", "sunlight" ya da "sky" kelimelerini gördüğünde varsayılan olarak gerçek, yuvarlak ve parlayan bir güneş çizer. Bu yüzden:
+
+1. **Gökyüzü kadrajdaysa, güneş adıyla yazılır.** "Sunny plaza" yerine: *"the plaza in bright daylight, the clay fried-egg sun high in the sky"*.
+2. **Güneş kadraj dışındaysa bu da açıkça yazılır.** Yalnızca ışığı gerekiyorsa: *"warm daylight from the fried-egg sun, sun out of frame"*. Bu, modelin kendi güneşini eklemesini önler.
+3. **THE SUN tanımı, gökyüzünün göründüğü her prompt'un CHARACTERS satırının yanına eklenir**, karakter kilitleri gibi.
+4. **Video prompt'larında her parçanın STYLE satırına** şu eklenir: *"Whenever the sky is visible, the only sun is THE SUN: a giant clay fried egg hanging high in the sky, far away; never a fried egg as a food prop on any surface."* Kısaltma ("THE SUN (clay fried egg)") kullanılmaz: Buzzy testinde yumurtayı sunağa yemek olarak koydu.
+5. **Kontrol:** Üretilen her klipte güneş kontrol edilir. Normal bir güneş belirirse klip yeniden üretilir ya da CapCut'ta yumurta güneş plakasıyla değiştirilir.
+
+---
+
+## 3 · İstisna listesi (senaryonun güneşi değiştirdiği anlar)
+
+| Bölüm | Sahne | Güneşe ne oluyor | Kural |
+|---|---|---|---|
+| E02 EVERY SCROLL | Sahne 9 | Xolo güneşi söndürüyor, ekran tamamen kararıyor | Söndükten sonra görüntü yok; sönmeden önceki kare yumurta |
+| E04 NEW FIRE UPDATE | Güncelleme anı | Yumurta güneş %99'da takılı bir yükleme halkasına dönüşüyor (sezon planı) | Bölüm sonunda yine aynı yumurta |
+| E07 GODGPT | Sahne 9–13 | Yumurta güneş mantar gibi fırlıyor, yerine ORA geçiyor | Sahne 14'te yumurta güneş yerine dönüyor |
+| E09 OUT OF OFFICE | Gün boyu | Günde üç gün doğumu, sonunda üç güneş aynı anda batıyor (sezon planı) | Üç güneşin üçü de yumurta |
+| E11 END OF SUPPORT | Final | SOL-6 yeni güneş olarak geliyor (beyaz-krom, pürüzsüz küre) | SOL-6 ayrı bir karakter; Beşinci Güneş yumurtası ve hatalarıyla birlikte hayatta kalıyor |
+
+Yeni bir bölüm güneşi değiştirecekse önce bu listeye eklenir.
+
+---
+
+## 4 · Açık konu
+
+**B01'den güneşin göründüğü bir kare gerekiyor.** Yukarıdaki görsel tanım geçici. Özellikle iki şeyin doğrulanması lazım: güneşin bir yüzü var mı, ve yumurta bir tabağın (sahanın) içinde mi duruyor yoksa doğrudan gökyüzünde mi? Sezon planı "dev bir sahanda yumurta" diyor; tanım buna göre güncellenebilir.

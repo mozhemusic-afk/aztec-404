@@ -2,6 +2,8 @@
 
 **Kaynaklar:** EP03 Üretim Paketi (PDF), Sun God, Xolo ve Teko karakter sayfaları, S02 EP01 thumbnail'ı.
 **Format:** Projeye uygun olarak 9:16, 1080×1920.
+
+> **Numara notu:** 3. bölüm artık DEATH NOT FOUND (EVERY SCROLL 2. bölüm oldu). Bu paketteki "EP03" etiketi, GODGPT'nin yeni yeri belirlenene kadar çalışma adı olarak kalıyor.
 **Bu belgenin amacı:** Üretim paketindeki prompt'ları referans görsellere göre kilitlemek, ORA'yı tasarlamak, bölümün color script'ini kurmak ve 15 keyframe prompt'unu üretime hazır hâle getirmek.
 
 ---
@@ -41,7 +43,7 @@ Stylized 3D clay-puppet animation frame with handcrafted stop-motion materials: 
 **NEGATIVE (EN), her prompt'un sonuna eklenir:**
 
 ```
-No text, no letters, no subtitles, no logos, no watermark, no letterbox bars. No glossy plastic skin, no neon tubes, no lens flare, no orange-and-teal grading, no digital fog, no motion blur.
+No text, no letters, no subtitles, no logos, no watermark, no letterbox bars. No realistic round sun, no sunburst, no glossy plastic skin, no neon tubes, no lens flare, no orange-and-teal grading, no digital fog, no motion blur.
 ```
 
 > **Yeşil rengin kuralı:** Toksik yeşil seri paletinde yok. Bu bilinçli bir seçim olmalı: **yalnızca ORA ve ORA'nın etkisi yeşil olabilir.** Yeşilin neon gibi okunmaması için prompt'larda "toxic green" yerine şu ifade kullanılmalı: *"phosphorescent jade-green glow, like glowing ceramic glaze"*.
@@ -50,21 +52,27 @@ No text, no letters, no subtitles, no logos, no watermark, no letterbox bars. No
 
 ## 3 · KARAKTER KİLİTLERİ (referans sayfalarına göre düzeltildi)
 
+**Föy kontrolü (S01E02 sırasında, üç föy yeniden incelendi):**
+- **Teko:** Turkuaz boya gözlerin çevresinde değil, alında (glif) ve iki yanakta. Kulaklar belirgin biçimde büyük. Kilit düzeltildi.
+- **Xolo:** Pembe tende küçük turuncu ve macenta benekler var. Kilide eklendi. Föydeki ifade listesi: Nötr (kayıtsız), Alaycı, Şaşkın (nadiren), Sinirli (pek değil), Düşünen (gibi yapıyor), Kozmik farkındalık.
+- **Sun God:** Başlığın arkasında ve göğüs kolyesinde **ışınlı, yüzlü bir güneş motifi** var. Prompt'lardaki "no sunburst / no sun with rays" negatifleri modelin bu takıları silmesine ya da onları gökteki güneş sanmasına yol açabilir. Kilide "bu oymalar takı, gökteki güneş değil" notu eklendi.
+- **Metinsiz referans kırpımları:** `docs/refs/` (her karakter için hero, turnaround, ifadeler). Föylerin kendisinde başlık ve etiket yazıları var; referans olarak tam föy verilirse model bu yazıları çıktıya kopyalayabilir. Buzzy ve ChatGPT'ye bu kırpımlar verilmeli.
+
 PDF'teki CHARACTERS satırı birkaç ayırt edici özelliği atlıyor: Sun God'un çıplak göbeği ve spiral boyası, Teko'nun kafatası plakası ve çantası, Xolo'nun tacı. Bu tanımlar o eksikleri tamamlıyor.
 
 **SUN GOD**
 ```
-SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; holds a painted ceramic cacao cup.
+SUN GOD: short, very rotund weary deity, bare round belly painted with crimson spirals, heavy drooping eyelids with dark bags, two red vertical paint stripes on each cheek, gap-toothed tired frown; enormous circular sun-disc headdress of turquoise-and-gold mosaic with a carved tongue-out sun mask at the crown and a fan of red, orange and purple feathers; gold-and-turquoise ear spools, gold sun-face pendant on a beaded collar; maroon-crimson cape and loincloth with gold step-fret borders; the carved sun-face ornaments on his costume (back of the headdress, chest pendant) are jewelry, not the sun in the sky; holds a painted ceramic cacao cup.
 ```
 
 **TEKO**
 ```
-TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint around the eyes; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
+TEKO: skinny teenage temple apprentice with an oversized head, huge bulging bloodshot eyes with dark bags, buck teeth, messy black hair, thin chin tattoo lines, turquoise geometric paint on the forehead and both cheeks, large ears; headband with a square gold skull plaque and a tall fan of turquoise feathers; dangling gold skull earrings; crimson poncho with cream step-fret pattern, black obsidian tongue-out pendant, leather satchel stuffed with scrolls, turquoise-strapped sandals.
 ```
 
 **XOLO**
 ```
-XOLO: small chubby pink axolotl deity floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
+XOLO: small chubby pink female axolotl deity with skin speckled in tiny orange and magenta dots, floating cross-legged, three magenta feathery gills on each side of the head, two half-lidded bored yellow eyes plus a vertical third eye on the forehead holding a slowly spinning purple-pink galaxy; stepped turquoise-and-gold crown with a purple gem; round turquoise-and-gold ear discs; crimson-and-purple poncho with a gold sun-face medallion; long curled tail.
 ```
 
 ---
@@ -93,7 +101,7 @@ Small skinny apprentice silhouette beside the front view for scale, half the mas
 
 ## 5 · Tanımsız tasarımlar
 
-**Kızarmış yumurta güneş (Beşinci Güneş).** ⚠️ Sezon planına göre yumurta güneş B01'den beri kanon. Bu yüzden görsel tasarımı B01 görüntülerinde zaten var olmalı. Aşağıdaki tanım **yalnızca B01'den kare gelmezse** kullanılacak bir yedek. B01'deki güneşin yüzü yoksa bu kurgu korunur; varsa ters çevrilir. Önerim güneşin **yüzsüz** olması. Sahne 9'da güneş fırlayıp yerine ORA geçtiğinde gökyüzü ilk kez bir yüz kazanıyor. Yüzsüz güneşten yüzlü güneşe geçiş, el değiştirmeyi kendi başına anlatıyor.
+**Kızarmış yumurta güneş (Beşinci Güneş).** Güncel ve bağlayıcı tanım artık `docs/Seri_Kurallari.md` dosyasındaki SUN LOCK'ta. Bu bölümdeki istisna: Sahne 9–13'te güneşin yerini ORA alıyor, Sahne 14'te yumurta güneş geri dönüyor. ⚠️ Sezon planına göre yumurta güneş B01'den beri kanon. Bu yüzden görsel tasarımı B01 görüntülerinde zaten var olmalı. Aşağıdaki tanım **yalnızca B01'den kare gelmezse** kullanılacak bir yedek. B01'deki güneşin yüzü yoksa bu kurgu korunur; varsa ters çevrilir. Önerim güneşin **yüzsüz** olması. Sahne 9'da güneş fırlayıp yerine ORA geçtiğinde gökyüzü ilk kez bir yüz kazanıyor. Yüzsüz güneşten yüzlü güneşe geçiş, el değiştirmeyi kendi başına anlatıyor.
 ```
 The Fifth Sun hanging in the sky like a giant clay fried egg: soft, wobbly cream-white rim with sculpted ripples, a plump glossy antique-gold yolk in the center, slightly off-round and handmade; no face.
 ```
@@ -143,7 +151,7 @@ Clay townspeople with round simple faces, plain crimson and turquoise woven clot
 2. **Sahne 12'de "tek renk Xolo'nun gözü".** Bir önceki keyframe'de (KF11) yeşil ORA güneşi gökyüzünde. ORA kadraja girerse tek renk noktası kuralı bozulur. **Çözüm:** KF12 gökyüzünü kadraj dışında bırakan bir açıyla çekilir.
 3. **Sahne 8 ile Sahne 9 arasında ORA'nın konumu.** Sahne 8'de ORA'nın yüzü piramide yansıtılıyor, Sahne 9'da maske gökyüzüne yükseliyor. Önerim şu: Sahne 8'deki görüntü, Sun Stone odasından piramidin cephesine yansıyan yeşil bir projeksiyon. Sahne 9'da fiziksel maske piramidin tepesindeki tapınaktan, kablolarını kopararak yükseliyor.
 4. **Birden fazla eylem içeren sahneler (3, 9, 13, 14).** Her keyframe tek bir an göstermeli. Aşağıdaki prompt'larda her biri için tek bir an seçildi; diğer eylem video prompt'unda kalıyor.
-5. ~~Thumbnail numarası~~ **Çözüldü.** Konsept Havuzu'na göre "S02 EP01" thumbnail'ı 2. sezona ayrılan EVERY SCROLL bölümüne ait. EP03 ile ilgisi yok.
+5. ~~Thumbnail numarası~~ **Çözüldü.** Konsept Havuzu'na göre "S02 EP01" thumbnail'ı EVERY SCROLL'a ait; bölüm artık S01E02, etiketi "EP 02" olarak düzeltilmeli. EP03 ile ilgisi yok.
 6. **Basılmayan düğme (sezon ipliği) EP03'te eksik.** Sun Stone'un ortasındaki küçük obsidyen düğme her bölümde 1–2 saniyelik bir easter egg olarak görünmeli. EP03'ün üç sahnesi (3, 4 ve 5) Sun Stone odasında geçiyor ama hiçbirinde düğme yok. Bu yüzden KF03 ve KF05'e eklendi. Sahne 5'teki şaka için önerim: Teko kola uzanmadan önce eli bir an düğmenin üzerinde duruyor, sonra vazgeçip kolu çekiyor.
 
 ---
@@ -169,7 +177,7 @@ Macro insert shot. A thick braided cable of obsidian cord and tree root jammed i
 
 **KF04 · İkili plan · Ölçek ve tepki karşıtlığı**
 ```
-Medium two-shot, eye level, 35mm feel, inside the Sun Stone chamber. ORA looms in the background, centered, frontal and perfectly symmetric, twice Teko's height, eyes glowing green. Foreground left: TEKO mid-bounce, both feet off the floor, arms up, delighted. Foreground right: XOLO floating cross-legged, flat bored face, the galaxy in his third eye slowed down, looking at ORA rather than at Teko. Triangle composition: ORA at the apex, Teko and Xolo at the base corners.
+Medium two-shot, eye level, 35mm feel, inside the Sun Stone chamber. ORA looms in the background, centered, frontal and perfectly symmetric, twice Teko's height, eyes glowing green. Foreground left: TEKO mid-bounce, both feet off the floor, arms up, delighted. Foreground right: XOLO floating cross-legged, flat bored face, the galaxy in her third eye slowed down, looking at ORA rather than at Teko. Triangle composition: ORA at the apex, Teko and Xolo at the base corners.
 ```
 
 **KF05 · Antisipasyon · Diyagonal gerilim**
@@ -209,7 +217,7 @@ Same composition and camera as the previous frame, slightly closer. Birds frozen
 
 **KF12 · Tek tanık · Tek renk noktası**
 ```
-Wide shot at eye level, framed below the horizon so the sky is out of frame. The entire plaza, the pyramid steps and the kneeling crowd are solid grey stone, statue-like, frozen mid-gesture. XOLO floats in the center of the frame in full color: pink skin, magenta gills, his third eye a glowing, spinning purple-pink galaxy, the only color and the only living thing in the image. His expression stays flat. Large negative space of grey around him.
+Wide shot at eye level, framed below the horizon so the sky is out of frame. The entire plaza, the pyramid steps and the kneeling crowd are solid grey stone, statue-like, frozen mid-gesture. XOLO floats in the center of the frame in full color: pink skin, magenta gills, her third eye a glowing, spinning purple-pink galaxy, the only color and the only living thing in the image. His expression stays flat. Large negative space of grey around him.
 ```
 
 **KF13 · Kırılganlık · İnsanca dua**
