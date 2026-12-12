@@ -226,7 +226,7 @@ Sezon 1 mini serisinin ilk bölümü: 90 saniye. Senaryo `docs/BRUNO_ZIP_S01_Min
 |---|---|---|
 | Senaryo, shot list, prompt'lar | Claude | `docs/` altındaki üretim paketleri |
 | Karakter ve ortam sayfaları, keyframe'ler | ChatGPT (görsel) | Kilitli referans görseller, KF görselleri |
-| Video | Seedance, HappyWan vb. | 5–15 sn'lik part'lar (başlangıç karesi = keyframe) |
+| Video | HappyWan | Bölüm başına 3 × 30 sn part, her part beş çekim; 1080p, 16:9 (ilk kare = keyframe). Ayarlar: Sanat Yönetimi §8 |
 | Kurgu, ses, müzik | CapCut | Ana kopya 16:9 (1920×1080), dikey sürüm 9:16 (1080×1920), 24 fps |
 
 **Tutarlılığın üç kuralı:**

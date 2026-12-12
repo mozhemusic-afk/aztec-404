@@ -2,6 +2,7 @@
 
 **Kaynaklar:** Bruno & Zip karakter sayfası (ön + yan görünüm), Gemi-Ev ortam konsepti (16:9), Seri Kitabı v1.
 **Format:** Ana kopya **16:9** (1920×1080 veya üstü), 24 fps. Her plan **dikey 9:16 kırpmaya uygun** kompoze edilir: Reels, Shorts ve TikTok sürümleri ana kopyadan kırpılır (bkz. §7).
+**Video aracı:** HappyWan, 30 saniyelik çok çekimli part'lar (bkz. §8).
 **Bu belgenin amacı:** Bütün bölümlerin ortak kullandığı STYLE LOCK, NEGATIVE ve karakter kilitlerini tek bir yerde tutmak. Bölüm üretim paketleri bu kilitlere `[STYLE LOCK]`, `[BRUNO]` gibi etiketlerle atıf yapar. Bir kilit değişirse yalnızca burada güncellenir.
 
 ---
@@ -227,4 +228,86 @@ Dikey kırpma, 16:9 karenin küçük bir parçasını 1080×1920'ye büyütür (
 - Reels profil ızgarasında kapak **3:4 orta kırpma** olarak görünür; kapak görselinde yüzler ortada tutulur.
 - Instagram'da 90 saniyelik Reels sorunsuz; ilk 3 saniye (kanca) burada en önemli kısım.
 - **YouTube'da Shorts sayılması için video dikey olmalı;** 16:9 yüklenen 90 saniyelik bölüm normal video olur. Bu yüzden iki ayrı yükleme yapılır ve #Shorts etiketi yalnızca dikey sürüme konur.
+
+---
+
+## 8 · HappyWan üretim ayarları (30 saniyelik part'lar)
+
+Her bölüm **3 × 30 sn** part'tan oluşur. Her part tek bir HappyWan üretimidir: zaman kodlu **beş çekim**, aralarında **sert kesme**. HappyWan uzun, çok çekimli klipleri tek seferde üretebiliyor ve sesi de birlikte üretiyor; prompt yapısı buna göre kuruldu.
+
+### 8.1 Ayarlar
+
+| Ayar | Değer | Neden |
+|---|---|---|
+| Süre | **30 sn** | Bir part = 5 sahne × 6 sn |
+| Çözünürlük | **1080p** | Dikey kırpma 1,78× büyütüyor; 720p dikeyde yumuşak kalır |
+| En-boy oranı | **16:9** (yalnızca dikey özel klipler 9:16) | Ana kopya yatay |
+| İlk kare | Part'ın keyframe'i (KF01, KF06, KF11) | Kompozisyon, ışık ve oran bu kareden gelir |
+| Bitiş karesi | Yalnızca Part 3'te, araç destekliyorsa: KF02 | Bölümler arası döngü karesini garantiler |
+| Ses | Açık: yalnızca ambiyans ve efekt | Karakter sesleri ve müzik CapCut'ta |
+| Negatif prompt | §2'deki NEGATIVE | Alan yoksa prompt'un sonundaki CONSTRAINTS satırı yeterli |
+
+### 8.2 Referans görsellerin sırası
+
+Prompt'lar görselleri numarayla çağırır (*Bruno (Image 1)*). Sıra her bölümde aynı kalır:
+
+| Sıra | Görsel |
+|---|---|
+| Image 1 | Bruno, karakter sayfasından tek başına kırpılmış (logosuz) |
+| Image 2 | Zip, karakter sayfasından tek başına kırpılmış (logosuz) |
+| Image 3 | D0 ölçek sayfası (4,4:1) |
+| Image 4 | Mekân: dış çekimlerde Gemi-Ev konsepti, iç çekimlerde D5 |
+| Image 5 | Bölümün yan unsuru: D4 (Krank ve martılar) ya da D7 (prop'lar) |
+
+- Platform görselleri **@Image1** gibi bir sözdizimiyle çağırıyorsa prompt'taki *(Image 1)* ifadeleri o biçime çevrilir.
+- Platform ilk kare ile referans görselleri **birlikte kabul etmiyorsa** ilk kare seçilir; keyframe zaten karakterleri, ölçeği ve mekânı taşıyor. CAST satırındaki tarifler o durumda da kalır.
+
+### 8.3 Prompt yapısı
+
+```
+OVERALL: stil + 16:9 dikey güvenli kompozisyon + "Five shots with hard cuts."
+CAST: her karakter tek cümle + (Image N) + Zip'in ölçek cümlesi
+SHOT 1 [00-06s] plan, kamera, tek aksiyon. Sound: o çekimin efektleri.
+HARD CUT.
+SHOT 2 [06-12s] ...
+... SHOT 5 [24-30s]
+SOUND: ambience and sound effects only, synced to the action. No music, no voices, no speech.
+CONSTRAINTS: hard cuts only; characters identical to references; Zip < 1/4 of Bruno; mouths closed; no text, logos, watermark; no extra characters.
+```
+
+**Kurallar:**
+- Kilitlerin uzun hâli (§3) görsel prompt'ları içindir. Video prompt'larında karakterler **tek cümleyle** tanımlanır, çünkü tasarım görsellerden ve ilk kareden gelir. Uzun kilit 30 saniyelik prompt'u şişirir ve çekim talimatlarını sulandırır.
+- Prompt hedefi **3.500 karakterin altı.**
+- Her çekimde **tek aksiyon** ve tek kamera. Hareketli kamera bölüm başına bir kez.
+- Her çekimde karakter adı tekrar yazılır ("he" yerine "Bruno"): model kimin ne yaptığını karıştırmaz.
+- Çekimin sesi o çekimin satırında yazılır; model efekti aksiyona senkronlar.
+- Zip'in ölçek cümlesi her part'ın CAST satırında **mutlaka** bulunur.
+
+### 8.4 Ses
+
+HappyWan sesi görüntüyle birlikte üretir. Kullanım:
+- **Klipte kalan:** dalga, rüzgâr, şlap, tık, gıcırtı gibi ambiyans ve efektler.
+- **CapCut'ta eklenen:** karakter sesleri (homurtu, mırıltı, cıvıltı) ve müzik. Karakter seslerinin seri boyunca aynı kalması için modelin üretmesine bırakılmaz.
+- Model konuşma, şarkı ya da müzik üretirse o part'ın sesi kapatılır, efektler bölüm paketindeki M listesinden eklenir.
+
+### 8.5 Yedek plan: tek sahneyi yeniden üretmek
+
+30 saniyelik üretimde beş çekimden biri bozuk çıkabilir (oran kaymış, karakter değişmiş, çekim atlanmış). Bütün part yeniden üretilmez:
+1. Bozuk sahnenin keyframe'ini ilk kare yap (her sahnenin bir KF'si var).
+2. OVERALL, CAST, o sahnenin SHOT satırı, SOUND ve CONSTRAINTS ile **6 sn** üret (zaman kodu [00-06s] olarak yazılır, HARD CUT satırları çıkarılır).
+3. CapCut'ta 30 saniyelik klibin o 6 saniyesinin üstüne koy.
+
+Aynı part'ta üç ya da daha fazla sahne bozuksa part'ı yeniden üretmek daha hızlı olur.
+
+### 8.6 Part kontrol listesi
+
+| Kontrol | Ölçüt |
+|---|---|
+| Çekim sayısı | Beş çekim var, her biri yaklaşık 6 sn, kesmeler sert |
+| Oran | Zip her çekimde Bruno'nun dizini geçmiyor |
+| Gözlük | Zip'in gözlüğü yalnızca prompt'ta yazan anda gözünde |
+| Turkuaz parıltı | Yalnızca spiral parçada |
+| Yazı | Karede harf, logo, filigran yok; tebeşir çizimleri yalnızca resim |
+| Dikey güvenli sütun | Yüzler ve aksiyon karenin orta üçte birinde |
+| Ses | Konuşma ve müzik yok |
 

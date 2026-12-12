@@ -183,63 +183,77 @@ STYLE LOCK, NEGATIVE ve karakter kilitleri (BRUNO, ZIP, KRANK, GULLS, MINIK, GEM
 
 ---
 
-## I · Video prompt'ları (3 × 30 saniye)
+## I · Video prompt'ları (HappyWan · 3 × 30 saniye)
 
-**Kullanım kuralları:**
-- Part 1'in başlangıç karesi KF01, Part 2'nin KF06, Part 3'ün KF11.
-- Her part'a referans olarak eklenir: logosu kırpılmış karakter sayfası (Bruno ve Zip ayrı ayrı), Gemi-Ev ortam konsepti. Part 3'te KRANK ve martılar için Sanat Yönetimi D4 sayfası.
-- Diyalog yok; karakter sesleri ayrı hazırlanıp CapCut'ta senkronlanır (bkz. L). Araç ses üretiyorsa yalnızca ambiyans ve efekt istenir.
-- Araçta en-boy oranı **16:9** ve mümkün olan en yüksek çözünürlük seçilir. `[FRAME LOCK]` metni Sanat Yönetimi §2'de.
+Her part tek bir HappyWan üretimi: **30 sn, 1080p, 16:9**, beş çekim, aralarında sert kesme. Ayarlar, görsel sırası ve yedek plan için Sanat Yönetimi §8. Aşağıdaki prompt'lar kilitler açılmış hâlde, **olduğu gibi yapıştırılır**.
+
+| Part | İlk kare | Görseller (sırayla) | Bitiş karesi (araç destekliyorsa) |
+|---|---|---|---|
+| 1 · 00:00–00:30 | KF01 | Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 D4 Krank/martılar | — |
+| 2 · 00:30–01:00 | KF06 | Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 D5 iç mekânlar · Image 5 D7 prop'lar | — |
+| 3 · 01:00–01:30 | KF11 | Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 D4 Krank/martılar | **KF02** (döngü karesi) |
+
+- Negatif prompt alanı varsa Sanat Yönetimi §2'deki NEGATIVE oraya yapıştırılır.
 - Sahne 8 ve 12'de aksiyon yatay ilerler; dikey sürümde pencere CapCut'ta kaydırılır, prompt değişmez.
-- Araç 30 saniyelik klip üretmiyorsa her part 15'er saniyelik iki parçaya bölünür: [0-15s] ve [15-30s]. İkinci parçanın başlangıç karesi, birinci parçanın son karesidir.
+- Bir çekim bozuk çıkarsa bütün part yeniden üretilmez: yalnızca o sahne, kendi keyframe'iyle 6 sn olarak yeniden üretilir (§8.5).
 
 ### PART 1 · 00:00–00:30
 ```
-STYLE: [STYLE LOCK]. [FRAME LOCK]. Widescreen 16:9, 24fps. Silent physical comedy: no talking, mouths closed except for humming.
-CHARACTERS: [BRUNO] wearing a tiny white apron, [ZIP] with goggles pushed up on his forehead, [KRANK] in his chrome toaster. THE SPIRAL PART, THE PANCAKE LAUNCHER as defined.
-OPENING FRAME: KF01. Bruno's veranda, a pancake mid-air spinning toward his face.
-[0-6s] Slow motion, close, static: the pancake splats flat onto Bruno's face; banana slices slide off one by one; he does not move.
-[6-12s] Cut to dawn, static low wide shot from the wet sand at the waterline: a weathered wooden crate drifts in and bumps against the end of the roller-conveyor pier; a turquoise spiral on its side glows once; the rollers carry it toward the orange workshop; in the foreground Krank peeks out of his toaster.
-[12-18s] Bruno's veranda, medium static, warm morning light: Bruno, eyes closed, places banana slices on a pancake with tiny tweezers in a perfectly straight row; only his fingers move, delicately.
-[18-24s] Close static on Bruno and the pancake: the turquoise corrugated roof rattles three times; rust dust drifts down onto the pancake; Bruno freezes; one eyebrow rises slowly and holds; nothing else moves.
-[24-30s] Inside Zip's cluttered orange workshop, low camera at raccoon eye level: Zip pries the crate open and lifts out an old tennis-ball launcher; he touches its brass gear and the spiral glows turquoise; his goggles snap down over his eyes; he scribbles a chalk drawing on the chalkboard behind him.
-CLOSING FRAME: Zip with goggles down, chalk in hand, the launcher beside him, the spiral gear glowing.
+OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. A tiny tropical island where the tide washes up old technology; palette of lagoon turquoise, warm sand, sunshine yellow and coral orange; warm sun key light, turquoise fill. Silent physical comedy. 16:9 widescreen, the characters and key action kept in the central third of the frame, faces in the middle band. Five shots with hard cuts.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla with a silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes, heavy expressive brow; today he wears a tiny white apron. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange-framed aviator goggles pushed up on his forehead; less than a quarter of Bruno's height (scale as Image 3). Krank (Image 5): a grumpy coral-orange hermit crab living in a chrome toaster. Place: the shipwreck house of Image 4.
+SHOT 1 [00-06s] Close, slow motion, static, warm morning light on Bruno's veranda: a soft golden pancake splats flat onto Bruno's face and wobbles like jelly; banana slices slide off one by one; Bruno does not move. Sound: wet splat, slices dropping.
+HARD CUT.
+SHOT 2 [06-12s] Dawn, static low wide shot from the wet sand, the end of the roller-conveyor pier in the exact center: a weathered wooden crate drifts in and bumps the pier; a turquoise spiral on its side glows once; the rollers carry it toward the orange workshop; Krank peeks out of his toaster in the lower center foreground. Sound: soft waves, a wooden knock, rollers clicking.
+HARD CUT.
+SHOT 3 [12-18s] Bruno's veranda, medium static, eye level, symmetrical: Bruno sits at a small table, eyes closed in bliss, placing banana slices on a pancake with tiny tweezers in a perfectly straight row; the tiny bonsai on the railing behind him. Sound: tiny tweezer clicks, birds.
+HARD CUT.
+SHOT 4 [18-24s] Close static on Bruno and the pancake: the turquoise corrugated roof rattles three times; rust dust drifts down onto the pancake; Bruno freezes; one eyebrow rises slowly and holds. Sound: three metal rattles, then silence.
+HARD CUT.
+SHOT 5 [24-30s] Inside Zip's cluttered orange workshop, low camera at raccoon eye level: Zip pries the crate open and lifts out an old dented green tennis-ball launcher; he touches its brass gear and the embossed spiral glows soft turquoise; his goggles snap down over his eyes; he scribbles a simple chalk drawing on the chalkboard behind him. Sound: crowbar creak, goggle click, chalk scratching.
+SOUND: ambience and sound effects only, synced to the action. No music, no voices, no speech.
+CONSTRAINTS: hard cuts only, no transitions; keep every character identical to the reference images in every shot; Zip always less than a quarter of Bruno's height; mouths closed, no talking; only the brass spiral glows turquoise; chalk drawings are pictures only; no on-screen text, no subtitles, no logos, no watermark; no extra characters.
 ```
 
 ### PART 2 · 00:30–01:00
 ```
-STYLE: [STYLE LOCK]. [FRAME LOCK]. Widescreen 16:9, 24fps. Silent physical comedy: no talking, mouths closed except for humming. Pancakes are soft and bouncy, they splat and wobble like jelly.
-CHARACTERS: [BRUNO] wearing a tiny white apron, [ZIP] with goggles pushed up on his forehead. THE SPIRAL PART, THE PANCAKE LAUNCHER as defined. Zip is tiny, less than a quarter of Bruno's height: the tips of his ears reach only Bruno's knee.
-OPENING FRAME: KF06. Bruno's veranda, Zip hanging upside down from the roof edge holding a small chalkboard.
-[0-6s] Medium static: Zip hangs upside down from the edge of the turquoise roof showing a chalk drawing of a bicycle; Bruno crosses his arms and turns his head away.
-[6-12s] Same shot, slow push in on Bruno: Zip flips the board to a drawing of a giant tower of pancakes; Bruno's amber eyes slowly grow huge and sparkle.
-[12-18s] Wide static: Bruno pedals a rusty bicycle generator; the pancake launcher flips one perfect golden pancake onto his plate; Bruno's giant hand and Zip's tiny paw high-five; the force sends Zip into a somersault; he lands and bows.
-[18-24s] Same wide static shot, faster: pancakes fire across the veranda and splat onto the wooden hull, the porthole and the roof, wobbling; Bruno pedals in panic, legs a blur.
-[24-30s] Close on the machine, then medium: Zip presses the small stop switch and it snaps off in his paw; the spiral gear glows brighter; Bruno lifts his feet off the pedals but the machine speeds up anyway, shaking, firing faster.
-CLOSING FRAME: The launcher shaking at full speed, spiral gear blazing, Bruno with feet in the air, Zip holding the broken switch.
+OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. A tiny tropical island; palette of lagoon turquoise, warm sand, sunshine yellow and coral orange; bright warm morning light, turquoise fill. Silent physical comedy. 16:9 widescreen, the characters and key action kept in the central third of the frame, faces in the middle band. Five shots with hard cuts. Pancakes are soft and bouncy; they splat and wobble like jelly.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla with a silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes, heavy expressive brow, wearing a tiny white apron. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange-framed aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, his ear tips reach only Bruno's knee (scale as Image 3). The pancake launcher (Image 5): an old dented green tennis-ball launcher with a frying pan bolted on top, a small stop switch, a brass spiral gear, its cable running to a rusty bicycle generator. Place: Bruno's veranda (Image 4).
+SHOT 1 [00-06s] Medium static: Zip hangs upside down from the edge of the turquoise roof at the top of the frame, showing a small chalkboard with a chalk drawing of a bicycle; Bruno sits below at his table, crosses his arms and turns his head away. Sound: roof creak, a short huff.
+HARD CUT.
+SHOT 2 [06-12s] Same framing, slow push in on Bruno: Zip flips the chalkboard to a drawing of a giant tower of pancakes; Bruno's amber eyes slowly grow huge and sparkle. Sound: board flip, a tiny sparkle.
+HARD CUT.
+SHOT 3 [12-18s] Wide static: Bruno pedals the bicycle generator; the launcher on the table flips one perfect golden pancake onto his plate; Zip stands on the table beside the plate, his head at Bruno's chest level; Bruno's single fingertip and Zip's whole tiny paw high-five; the force sends Zip into a somersault; he lands and bows. Sound: dynamo hum, pancake flip, soft pat.
+HARD CUT.
+SHOT 4 [18-24s] Same wide static shot, faster: pancakes fire across the veranda and splat onto the wooden hull, the giant brass porthole right above Bruno and the underside of the roof, wobbling; Bruno pedals in panic, legs a blur. Sound: splat splat splat, rising motor.
+HARD CUT.
+SHOT 5 [24-30s] Close on the machine, then medium: Zip presses the small stop switch and it snaps off in his paw; the brass spiral gear glows brighter turquoise; Bruno lifts both feet off the pedals but the machine speeds up anyway, shaking, firing faster. Sound: a snap, a screaming motor.
+SOUND: ambience and sound effects only, synced to the action. No music, no voices, no speech.
+CONSTRAINTS: hard cuts only, no transitions; keep every character identical to the reference images in every shot; Zip always less than a quarter of Bruno's height; mouths closed, no talking; only the brass spiral glows turquoise; chalk drawings are pictures only; no on-screen text, no subtitles, no logos, no watermark; no extra characters.
 ```
 
 ### PART 3 · 01:00–01:30
 ```
-STYLE: [STYLE LOCK]. [FRAME LOCK]. Widescreen 16:9, 24fps. Silent physical comedy: no talking, mouths closed except for humming. Pancakes are soft and bouncy, they splat and wobble like jelly.
-CHARACTERS: [BRUNO] wearing a tiny white apron, [ZIP] with goggles pushed up on his forehead, [KRANK] in his chrome toaster, [GULLS], [MINIK]. THE SPIRAL PART, THE JAR, THE PANCAKE LAUNCHER as defined.
-OPENING FRAME: KF11. High view of the ship house, pancakes flying over the lagoon, gulls swooping.
-[0-6s] Exterior high shot, the camera slowly circling the ship house, the yellow propeller turning: pancakes shoot off the veranda like frisbees over the turquoise lagoon; three seagulls catch them mid-air; the smallest, fluffy one carries a pancake back to the veranda, drops it on Bruno's plate and flies off shyly.
-[6-12s] Slow motion, medium shot on the veranda, soft light with floating dust: a pancake spins toward the tiny bonsai on the railing shelf; Bruno dives horizontally through the air and raises a frying pan with great tenderness; the pancake bounces off; the bonsai is safe.
-[12-18s] Medium static: Zip yanks the power cable out of Krank's chrome toaster; the machine keeps running; Zip pries the glowing brass gear out and the machine dies at once with a puff of smoke; Krank climbs out, glares, and marches off down the stairs carrying his toaster.
-[18-24s] Wide static, pancakes stuck everywhere: Bruno lifts one pancake, places a single banana slice on it with his tweezers and holds it out to Zip; Zip takes it and grins.
-[24-30s] Close on the shelf in the workshop: Zip drops the brass gear into an empty glass jar; it glows once. Cut to dawn, static low wide shot from the wet sand, the same composition as the second scene: a new wooden crate drifts in and bumps against the end of the roller pier; its spiral glows once.
-CLOSING FRAME: Identical composition to the dawn shot at 6s: the crate at the end of the pier, the ship house above, pale gold dawn.
+OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. A tiny tropical island; palette of lagoon turquoise, warm sand, sunshine yellow and coral orange; warm sun key light, turquoise fill. Silent physical comedy. 16:9 widescreen, the characters and key action kept in the central third of the frame, faces in the middle band. Five shots with hard cuts. Pancakes are soft and bouncy; they splat and wobble like jelly.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla with a silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes, heavy expressive brow, wearing a tiny white apron. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange-framed aviator goggles pushed up on his forehead; less than a quarter of Bruno's height (scale as Image 3). Krank and the three seagulls (Image 5): Krank, a grumpy coral-orange hermit crab in a chrome toaster; Gak tall and smug, Tombul round and chubby, Minnoş small, fluffy and shy. Minik: Bruno's tiny bonsai in a coral-orange pot. Place: the shipwreck house of Image 4.
+SHOT 1 [00-06s] Exterior high shot, the camera slowly circling the ship house, the yellow propeller turning: pancakes shoot off the veranda like frisbees over the turquoise lagoon; Gak and Tombul catch them mid-air; Minnoş carries one back, drops it on Bruno's plate and flies off shyly. Sound: gull squawks, wind, whooshes.
+HARD CUT.
+SHOT 2 [06-12s] Slow motion, medium shot on the veranda, soft light with floating dust: a pancake spins toward the bonsai on the railing shelf; Bruno dives horizontally through the air and raises a frying pan with great tenderness; the pancake bounces off; the bonsai is safe. Sound: everything muffled, a single heartbeat, a soft boing.
+HARD CUT.
+SHOT 3 [12-18s] Medium static: Zip yanks the power cable out of Krank's toaster; the machine keeps running; Zip pries the glowing brass gear out and the machine dies at once with a puff of smoke; Krank climbs out, glares, and marches off down the stairs carrying his toaster, in the lower part of the frame. Sound: plug pop, motor winding down, puff, angry claw clicks.
+HARD CUT.
+SHOT 4 [18-24s] Wide static, calm warm light, pancakes stuck everywhere: Bruno places a single banana slice on one pancake with his tweezers and holds it out; tiny Zip stands on the table and takes it with both arms, the pancake almost as big as he is, and grins. Sound: quiet island ambience, a soft tweezer click.
+HARD CUT.
+SHOT 5 [24-30s] [24-27s] Close on a shelf above Zip's workbench: Zip's paw drops the brass gear into an empty glass jar with a cork stopper; it glows once. HARD CUT. [27-30s] Dawn, static low wide shot from the wet sand, the end of the roller-conveyor pier in the exact center, same composition as the dawn shot in Part 1: a new wooden crate drifts in and bumps the pier; its spiral glows once. Sound: a glass clink, then soft waves and a wooden knock.
+SOUND: ambience and sound effects only, synced to the action. No music, no voices, no speech.
+CONSTRAINTS: hard cuts only, no transitions; keep every character identical to the reference images in every shot; Zip always less than a quarter of Bruno's height; mouths closed, no talking; only the brass spiral glows turquoise; no on-screen text, no subtitles, no logos, no watermark; no extra characters.
 ```
 
-### EK · Sahne 11 dikey sürüm (yalnızca Reels/Shorts/TikTok için, 6 sn)
-Başlangıç karesi: **KF11-V**. Araçta en-boy oranı **9:16**. Bu klip dikey kurguda Sahne 11'in yerine geçer; yatay kopyada kullanılmaz.
+### EK · Sahne 11 dikey sürüm (yalnızca Reels/Shorts/TikTok, 6 sn)
+HappyWan: **6 sn, 1080p, 9:16**, ilk kare **KF11-V**, görseller Part 3 ile aynı. Bu klip dikey kurguda Sahne 11'in yerine geçer.
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps. Silent physical comedy, no talking.
-CHARACTERS: [GULLS], [BRUNO] small in the distance on the veranda. THE PANCAKE LAUNCHER as defined. Pancakes are soft and bouncy, they splat and wobble like jelly.
-OPENING FRAME: KF11-V. The ship house in the lower half, sky and lagoon above, pancakes flying upward.
-[0-6s] Vertical shot from low over the lagoon looking up at [GEMI-EV], the yellow propeller turning, the camera slowly rising: pancakes shoot up out of the veranda like frisbees into the turquoise sky; GAK catches one in his beak, TOMBUL catches three in a stack; MINNOŞ, the smallest fluffy gull, glides down and gently drops one back onto Bruno's plate, then flies off shyly.
-CLOSING FRAME: The sky full of gulls and pancakes, the ship house at the bottom of the frame.
+Premium stylized 3D animated series, soft rounded forms, tactile fur, bright rim light. Vertical 9:16. Silent physical comedy, pancakes soft and bouncy. The three seagulls of Image 5: Gak tall and smug, Tombul round and chubby, Minnoş small, fluffy and shy. The shipwreck house of Image 4.
+SHOT 1 [00-06s] Vertical shot from low over the turquoise lagoon looking up at the ship house, the yellow propeller turning, the camera slowly rising: pancakes shoot up out of the veranda like frisbees into the sky; Gak catches one in his beak, Tombul catches three in a stack; Minnoş glides down and gently drops one back onto the veranda, then flies off shyly. Sound: gull squawks, wind, whooshes.
+SOUND: ambience and sound effects only. No music, no voices. CONSTRAINTS: keep characters identical to the references; no on-screen text, no logos, no watermark.
 ```
 
 ---
@@ -413,7 +427,7 @@ Diyalog yok. Karakter sesleri bölümler boyunca aynı kalan imzalar: izleyici k
 4. **Sahne 10'daki turbo:** Anahtarın koptuğu karede 2 karelik bir zoom-in punch (%105) ve hafif kamera sarsıntısı ekle.
 5. **Sahne 12'deki ağır çekim:** Araç yeterince ağır çekim üretmediyse klibi %50'ye yavaşlat (optical flow açık).
 6. **Sahne 1 (kanca):** Ağır çekim yetersizse aynı yöntem. Kanca 6 saniyeyi doldurmuyorsa son kareyi dondur ve muz dilimlerinin kaymasını keyframe'li pozisyon animasyonuyla uzat.
-7. Karakter seslerini L bölümündeki zamanlara, efektleri M bölümüne göre yerleştir.
+7. HappyWan'ın ürettiği ambiyans ve efekt sesi klipte kalır. Karakter seslerini L bölümündeki zamanlara göre, müziği ve eksik kalan efektleri M bölümüne göre ekle. Model istenmeyen bir ses (konuşma, müzik) üretmişse o part'ın sesi kapatılır ve efektler M'den eklenir.
 8. Altyazı ekleme, logo veya filigran ekleme.
 9. **Birleşik bölüm için ayrı export:** Sahne 1'i (00:00–00:06) çıkarılmış bir kopya kaydet: 01:24.
 10. Export: 1920×1080, 24 fps, MP4, yüksek bit hızı.
