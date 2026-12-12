@@ -156,7 +156,7 @@ Vertical 9:16 establishing shot of [GEMI-EV], matching the attached environment 
 
 ## 6 · Video prompt notları
 
-- **Ses:** Diyalog yok. Prompt'larda konuşma tarif edilmez. Araç ses üretiyorsa yalnızca ambiyans ve efekt istenir; karakter sesleri (homurtu, mırıltı, cıvıltı) CapCut'ta eklenir. Model karakterleri konuşturursa prompt'a *"no talking, mouths closed except for humming"* eklenir.
+- **Ses:** Diyalog yok, kelime yok. Müzik, efektler ve kelimesiz karakter sesleri (homurtu, mırıltı, cıvıltı) HappyWan'da görüntüyle birlikte üretilir; ayrıntı §8.4.
 - **Gözlük:** Zip'in gözlüğü alnında durur, yalnızca fikir anlarında iner. Modeller gözlüğü ya hep gözde tutuyor ya da kaybediyor; her part prompt'unda konumu yazılmalı.
 - **Boy oranı (4,4:1):** Bruno ve Zip'in bir arada olduğu her planda D0 ölçek sayfası referans verilir. Model Zip'i büyütmeye meyillidir; büyütürse prompt'a *"Zip is tiny, less than a quarter of Bruno's height: the tips of his ears reach only Bruno's knee"* tekrar eklenir. Keyframe onayında ilk kontrol edilen şey oran olur.
 - **Referanslar:** Karakter sayfasındaki logo kırpılır. Yazılı referans görsel kullanılmaz.
@@ -244,7 +244,7 @@ Her bölüm **3 × 30 sn** part'tan oluşur. Her part tek bir HappyWan üretimid
 | En-boy oranı | **16:9** (yalnızca dikey özel klipler 9:16) | Ana kopya yatay |
 | İlk kare | Part'ın keyframe'i (KF01, KF06, KF11) | Kompozisyon, ışık ve oran bu kareden gelir |
 | Bitiş karesi | Yalnızca Part 3'te, araç destekliyorsa: KF02 | Bölümler arası döngü karesini garantiler |
-| Ses | Açık: yalnızca ambiyans ve efekt | Karakter sesleri ve müzik CapCut'ta |
+| Ses | **Açık:** müzik, efekt ve kelimesiz karakter sesleri | Müzik ve efektler aksiyona senkron üretilir (§8.4) |
 | Negatif prompt | §2'deki NEGATIVE | Alan yoksa prompt'un sonundaki CONSTRAINTS satırı yeterli |
 
 ### 8.2 Referans görsellerin sırası
@@ -267,28 +267,68 @@ Prompt'lar görselleri numarayla çağırır (*Bruno (Image 1)*). Sıra her böl
 ```
 OVERALL: stil + 16:9 dikey güvenli kompozisyon + "Five shots with hard cuts."
 CAST: her karakter tek cümle + (Image N) + Zip'in ölçek cümlesi
-SHOT 1 [00-06s] plan, kamera, tek aksiyon. Sound: o çekimin efektleri.
+SHOT 1 [00-06s] plan, kamera, tek aksiyon. Music: … Sound: … Voice: …
 HARD CUT.
 SHOT 2 [06-12s] ...
 ... SHOT 5 [24-30s]
-SOUND: ambience and sound effects only, synced to the action. No music, no voices, no speech.
-CONSTRAINTS: hard cuts only; characters identical to references; Zip < 1/4 of Bruno; mouths closed; no text, logos, watermark; no extra characters.
+AUDIO: §8.4'teki kilit
+CONSTRAINTS: hard cuts only; characters identical to references; Zip < 1/4 of Bruno; no words, no speech; no text, logos, watermark; no extra characters.
 ```
 
 **Kurallar:**
 - Kilitlerin uzun hâli (§3) görsel prompt'ları içindir. Video prompt'larında karakterler **tek cümleyle** tanımlanır, çünkü tasarım görsellerden ve ilk kareden gelir. Uzun kilit 30 saniyelik prompt'u şişirir ve çekim talimatlarını sulandırır.
-- Prompt hedefi **3.500 karakterin altı.**
+- Prompt hedefi **3.800 karakterin altı** (ses satırlarıyla birlikte).
 - Her çekimde **tek aksiyon** ve tek kamera. Hareketli kamera bölüm başına bir kez.
 - Her çekimde karakter adı tekrar yazılır ("he" yerine "Bruno"): model kimin ne yaptığını karıştırmaz.
-- Çekimin sesi o çekimin satırında yazılır; model efekti aksiyona senkronlar.
+- Çekimin müziği, efekti ve karakter sesi o çekimin satırında yazılır; model hepsini aksiyona senkronlar.
 - Zip'in ölçek cümlesi her part'ın CAST satırında **mutlaka** bulunur.
 
-### 8.4 Ses
+### 8.4 Müzik ve ses: modelde üretilir
 
-HappyWan sesi görüntüyle birlikte üretir. Kullanım:
-- **Klipte kalan:** dalga, rüzgâr, şlap, tık, gıcırtı gibi ambiyans ve efektler.
-- **CapCut'ta eklenen:** karakter sesleri (homurtu, mırıltı, cıvıltı) ve müzik. Karakter seslerinin seri boyunca aynı kalması için modelin üretmesine bırakılmaz.
-- Model konuşma, şarkı ya da müzik üretirse o part'ın sesi kapatılır, efektler bölüm paketindeki M listesinden eklenir.
+Seri, diyalogsuz çizgi film komedisinin ses diliyle anlatılır: her aksiyonu takip eden canlı bir orkestra müziği, abartılı efektler ve kelimesiz karakter sesleri. Bunların hepsi **HappyWan'da, görüntüyle birlikte** üretilir; böylece müzik vuruşları ve efektler aksiyona kendiliğinden oturur.
+
+**Prompt'taki ses katmanları:**
+- **Çekim satırında:** `Music:` (o 6 saniyenin müzik hâli), `Sound:` (efektler), `Voice:` (kelimesiz karakter sesi).
+- **Part'ın sonunda AUDIO satırı:** bütün part'lar için aynı kalan müzik ve ses kilidi.
+
+**AUDIO kilidi (EN, her part'ın sonuna, kelimesi kelimesine aynı):**
+```
+AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
+```
+
+**Müzik dili** (`Music:` satırlarında kullanılacak ifadeler):
+
+| An | Müzik |
+|---|---|
+| Ritüel, huzur | *gentle island theme on ukulele and marimba* |
+| Sinsi plan, parmak ucu | *cheeky tiptoe pizzicato and bassoon* |
+| Fikir, merak | *curious plucky pizzicato and steel drum, rising* |
+| Zafer | *full triumphant island theme with brass* |
+| Tırmanan kaos | *frantic fast strings, snare and xylophone, accelerating* |
+| Gerilim | *rising tense string tremolo ending on a brass stab* |
+| Gag öncesi | *music stops dead* (sessizlik gag'i büyütür) |
+| Ağır çekim kahramanlık | *silence, then a single swelling heroic string chord* |
+| Başarısızlık | *a sad trombone slide* |
+| Sevgi, paylaşma | *the gentlest island theme on ukulele* |
+| Gizem, spiral | *mysterious soft harp and celesta* |
+
+**Karakter sesleri (kelimesiz):**
+
+| Karakter | Ses |
+|---|---|
+| Bruno | Derin, yumuşak homurtu; kapalı ağızla mırıltı; burundan inatçı "hıh"; iki notalı onay "hmm-MM". Asla kükremez. |
+| Zip | Hızlı, tiz cıvıltı ve kıkırdama; heyecanlı üç notalı ıslık; gergin iki kısa ciyak. |
+| Krank | Kuru kıskaç "klik"leri ve minik bir homurdanma. |
+| Martılar | Gak alaycı bir "honk", Tombul ağzı dolu boğuk ses, Minnoş ince bir "cik". |
+
+**İmza sesler CapCut'ta sabit dosyadan eklenir.** Model aynı melodiyi her seferinde aynı üretemez. Serinin tanınmasını sağlayan üç ses bir kez hazırlanır (ses kütüphanesinden ya da bir kez üretilip saklanarak) ve her bölümde aynı dosya kullanılır:
+1. **Spiral çanı:** yankılı, cam gibi tek nota. Modelin ürettiği "glassy chime"ın üstüne konur ya da onun yerine geçer.
+2. **Bruno'nun ninnisi:** dört notalı mırıltı motifi.
+3. **Zip'in fikir ıslığı:** üç notalı yükselen "ta-da-DA".
+
+**Part birleşimleri:** Her part'ın müziği ayrı üretildiği için part sınırında müzik değişir. Bu, sürekli aksiyonu takip eden çizgi film müziğinde doğal duyulur. Yine de CapCut'ta part sınırlarında 4–8 karelik ses geçişi (crossfade) yapılır. Sınırda müzik sert bir şekilde kopuyorsa o part'ın son çekimine *"music ends on a short brass stab"* eklenip yeniden üretilir.
+
+**Kontrol:** Model kelime, anlaşılır konuşma ya da sözlü şarkı üretirse o part yeniden üretilir. Sadece bir çekimde varsa o sahne 6 sn olarak yeniden üretilir (§8.5).
 
 ### 8.5 Yedek plan: tek sahneyi yeniden üretmek
 
@@ -309,5 +349,5 @@ Aynı part'ta üç ya da daha fazla sahne bozuksa part'ı yeniden üretmek daha 
 | Turkuaz parıltı | Yalnızca spiral parçada |
 | Yazı | Karede harf, logo, filigran yok; tebeşir çizimleri yalnızca resim |
 | Dikey güvenli sütun | Yüzler ve aksiyon karenin orta üçte birinde |
-| Ses | Konuşma ve müzik yok |
+| Ses | Müzik aksiyonu takip ediyor; gag öncesi sessizlikler var; kelime ve anlaşılır konuşma yok |
 

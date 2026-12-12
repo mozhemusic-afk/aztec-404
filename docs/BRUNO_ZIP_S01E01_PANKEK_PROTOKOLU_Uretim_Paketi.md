@@ -183,9 +183,9 @@ STYLE LOCK, NEGATIVE ve karakter kilitleri (BRUNO, ZIP, KRANK, GULLS, MINIK, GEM
 
 ---
 
-## I · Video prompt'ları (HappyWan · 3 × 30 saniye)
+## I · Video prompt'ları (HappyWan · 3 × 30 saniye · müzik ve sesle)
 
-Her part tek bir HappyWan üretimi: **30 sn, 1080p, 16:9**, beş çekim, aralarında sert kesme. Ayarlar, görsel sırası ve yedek plan için Sanat Yönetimi §8. Aşağıdaki prompt'lar kilitler açılmış hâlde, **olduğu gibi yapıştırılır**.
+Her part tek bir HappyWan üretimi: **30 sn, 1080p, 16:9, ses açık**. Beş çekim, aralarında sert kesme. Müzik, efekt ve karakter sesleri modelde üretilir; CapCut'ta yalnızca imza sesler eklenir (bkz. L, M ve Sanat Yönetimi §8.4). Prompt'lar kilitleri açılmış hâlde, **olduğu gibi yapıştırılır**.
 
 | Part | İlk kare | Görseller (sırayla) | Bitiş karesi (araç destekliyorsa) |
 |---|---|---|---|
@@ -195,65 +195,65 @@ Her part tek bir HappyWan üretimi: **30 sn, 1080p, 16:9**, beş çekim, aralar�
 
 - Negatif prompt alanı varsa Sanat Yönetimi §2'deki NEGATIVE oraya yapıştırılır.
 - Sahne 8 ve 12'de aksiyon yatay ilerler; dikey sürümde pencere CapCut'ta kaydırılır, prompt değişmez.
-- Bir çekim bozuk çıkarsa bütün part yeniden üretilmez: yalnızca o sahne, kendi keyframe'iyle 6 sn olarak yeniden üretilir (§8.5).
+- Bir çekim bozuk çıkarsa yalnızca o sahne, kendi keyframe'iyle 6 sn olarak yeniden üretilir (Sanat Yönetimi §8.5). Müzik o 6 saniyede değişeceği için CapCut'ta 4–6 karelik ses geçişi yapılır.
 
 ### PART 1 · 00:00–00:30
 ```
-OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. A tiny tropical island where the tide washes up old technology; palette of lagoon turquoise, warm sand, sunshine yellow and coral orange; warm sun key light, turquoise fill. Silent physical comedy. 16:9 widescreen, the characters and key action kept in the central third of the frame, faces in the middle band. Five shots with hard cuts.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla with a silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes, heavy expressive brow; today he wears a tiny white apron. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange-framed aviator goggles pushed up on his forehead; less than a quarter of Bruno's height (scale as Image 3). Krank (Image 5): a grumpy coral-orange hermit crab living in a chrome toaster. Place: the shipwreck house of Image 4.
-SHOT 1 [00-06s] Close, slow motion, static, warm morning light on Bruno's veranda: a soft golden pancake splats flat onto Bruno's face and wobbles like jelly; banana slices slide off one by one; Bruno does not move. Sound: wet splat, slices dropping.
+OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. A tiny tropical island where the tide washes up old technology; lagoon turquoise, warm sand, sunshine yellow, coral orange; warm sun key light. Silent slapstick comedy. 16:9, characters and key action in the central third of the frame. Five shots with hard cuts.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes, heavy expressive brow, wearing a tiny white apron. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height (scale as Image 3). Krank (Image 5): a grumpy coral-orange hermit crab in a chrome toaster. Place: the shipwreck house of Image 4.
+SHOT 1 [00-06s] Close, slow motion, static, Bruno's veranda: a soft golden pancake splats flat onto Bruno's face and wobbles like jelly; banana slices slide off one by one; Bruno does not move. Music: one long held ukulele note stretched in slow motion. Sound: a big wet splat, slices plopping.
 HARD CUT.
-SHOT 2 [06-12s] Dawn, static low wide shot from the wet sand, the end of the roller-conveyor pier in the exact center: a weathered wooden crate drifts in and bumps the pier; a turquoise spiral on its side glows once; the rollers carry it toward the orange workshop; Krank peeks out of his toaster in the lower center foreground. Sound: soft waves, a wooden knock, rollers clicking.
+SHOT 2 [06-12s] Dawn, static low wide shot from the wet sand, the end of the roller pier in the exact center: a wooden crate drifts in and bumps the pier; a turquoise spiral on its side glows once; the rollers carry it to the orange workshop; Krank peeks out of his toaster in the lower center foreground. Music: mysterious soft harp and celesta. Sound: waves, wooden knock, one glassy chime as the spiral glows, rollers clicking.
 HARD CUT.
-SHOT 3 [12-18s] Bruno's veranda, medium static, eye level, symmetrical: Bruno sits at a small table, eyes closed in bliss, placing banana slices on a pancake with tiny tweezers in a perfectly straight row; the tiny bonsai on the railing behind him. Sound: tiny tweezer clicks, birds.
+SHOT 3 [12-18s] Bruno's veranda, medium static, symmetrical: Bruno, eyes closed in bliss, places banana slices on a pancake with tiny tweezers in a perfectly straight row. Music: gentle island theme on ukulele and marimba. Sound: tiny tweezer clicks. Voice: Bruno hums softly with his mouth closed.
 HARD CUT.
-SHOT 4 [18-24s] Close static on Bruno and the pancake: the turquoise corrugated roof rattles three times; rust dust drifts down onto the pancake; Bruno freezes; one eyebrow rises slowly and holds. Sound: three metal rattles, then silence.
+SHOT 4 [18-24s] Close static on Bruno and the pancake: the turquoise metal roof rattles three times; rust dust drifts onto the pancake; Bruno freezes; one eyebrow rises slowly and holds. Music: stops dead on the first rattle. Sound: three metal rattles, a dust hiss, then total silence.
 HARD CUT.
-SHOT 5 [24-30s] Inside Zip's cluttered orange workshop, low camera at raccoon eye level: Zip pries the crate open and lifts out an old dented green tennis-ball launcher; he touches its brass gear and the embossed spiral glows soft turquoise; his goggles snap down over his eyes; he scribbles a simple chalk drawing on the chalkboard behind him. Sound: crowbar creak, goggle click, chalk scratching.
-SOUND: ambience and sound effects only, synced to the action. No music, no voices, no speech.
-CONSTRAINTS: hard cuts only, no transitions; keep every character identical to the reference images in every shot; Zip always less than a quarter of Bruno's height; mouths closed, no talking; only the brass spiral glows turquoise; chalk drawings are pictures only; no on-screen text, no subtitles, no logos, no watermark; no extra characters.
+SHOT 5 [24-30s] Inside Zip's cluttered orange workshop, low camera at raccoon eye level: Zip pries the crate open, lifts out an old dented green tennis-ball launcher, touches its brass gear and the spiral glows turquoise; his goggles snap down; he scribbles a chalk drawing behind him. Music: curious plucky pizzicato and steel drum, rising. Sound: crowbar creak, glassy chime, goggle click, chalk scratching. Voice: Zip's excited three-note whistle.
+AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
+CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; only the brass spiral glows turquoise; chalk drawings are pictures only; no on-screen text, subtitles, logos or watermark; no extra characters.
 ```
 
 ### PART 2 · 00:30–01:00
 ```
-OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. A tiny tropical island; palette of lagoon turquoise, warm sand, sunshine yellow and coral orange; bright warm morning light, turquoise fill. Silent physical comedy. 16:9 widescreen, the characters and key action kept in the central third of the frame, faces in the middle band. Five shots with hard cuts. Pancakes are soft and bouncy; they splat and wobble like jelly.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla with a silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes, heavy expressive brow, wearing a tiny white apron. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange-framed aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, his ear tips reach only Bruno's knee (scale as Image 3). The pancake launcher (Image 5): an old dented green tennis-ball launcher with a frying pan bolted on top, a small stop switch, a brass spiral gear, its cable running to a rusty bicycle generator. Place: Bruno's veranda (Image 4).
-SHOT 1 [00-06s] Medium static: Zip hangs upside down from the edge of the turquoise roof at the top of the frame, showing a small chalkboard with a chalk drawing of a bicycle; Bruno sits below at his table, crosses his arms and turns his head away. Sound: roof creak, a short huff.
+OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. Tiny tropical island; lagoon turquoise, warm sand, sunshine yellow, coral orange; bright morning light. Silent slapstick comedy. 16:9, characters and key action in the central third of the frame. Five shots with hard cuts. Pancakes are soft and bouncy; they splat and wobble like jelly.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes, heavy expressive brow, wearing a tiny white apron. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). The pancake launcher (Image 5): a dented green tennis-ball launcher with a frying pan bolted on top, a small stop switch and a brass spiral gear, its cable running to a rusty bicycle generator. Place: Bruno's veranda (Image 4).
+SHOT 1 [00-06s] Medium static: Zip hangs upside down from the roof edge at the top of the frame, showing a chalk drawing of a bicycle; Bruno, below at his table, crosses his arms and turns his head away. Music: cheeky tiptoe pizzicato and bassoon. Sound: roof creak. Voice: Bruno's short stubborn nose huff.
 HARD CUT.
-SHOT 2 [06-12s] Same framing, slow push in on Bruno: Zip flips the chalkboard to a drawing of a giant tower of pancakes; Bruno's amber eyes slowly grow huge and sparkle. Sound: board flip, a tiny sparkle.
+SHOT 2 [06-12s] Same framing, slow push in on Bruno: Zip flips the board to a drawing of a giant pancake tower; Bruno's eyes grow huge and sparkle. Music: a dreamy harp glissando and soft choir "aah" with no words. Sound: board flip, twinkle. Voice: Bruno's low two-note "hmm-MM" of approval.
 HARD CUT.
-SHOT 3 [12-18s] Wide static: Bruno pedals the bicycle generator; the launcher on the table flips one perfect golden pancake onto his plate; Zip stands on the table beside the plate, his head at Bruno's chest level; Bruno's single fingertip and Zip's whole tiny paw high-five; the force sends Zip into a somersault; he lands and bows. Sound: dynamo hum, pancake flip, soft pat.
+SHOT 3 [12-18s] Wide static: Bruno pedals the bicycle generator; the launcher flips one perfect golden pancake onto his plate; Zip, standing on the table, high-fives Bruno's single fingertip with his whole paw, somersaults and bows. Music: full triumphant island theme with brass. Sound: chain rattle, dynamo hum, flip, soft pat. Voice: Zip's happy chirp.
 HARD CUT.
-SHOT 4 [18-24s] Same wide static shot, faster: pancakes fire across the veranda and splat onto the wooden hull, the giant brass porthole right above Bruno and the underside of the roof, wobbling; Bruno pedals in panic, legs a blur. Sound: splat splat splat, rising motor.
+SHOT 4 [18-24s] Same wide shot, faster: pancakes fire across the veranda and splat on the hull, the giant porthole above Bruno and the roof, wobbling; Bruno pedals in panic, legs a blur. Music: frantic fast strings, snare and xylophone, accelerating. Sound: splat splat splat, rising motor. Voice: Bruno's panicked puffs.
 HARD CUT.
-SHOT 5 [24-30s] Close on the machine, then medium: Zip presses the small stop switch and it snaps off in his paw; the brass spiral gear glows brighter turquoise; Bruno lifts both feet off the pedals but the machine speeds up anyway, shaking, firing faster. Sound: a snap, a screaming motor.
-SOUND: ambience and sound effects only, synced to the action. No music, no voices, no speech.
-CONSTRAINTS: hard cuts only, no transitions; keep every character identical to the reference images in every shot; Zip always less than a quarter of Bruno's height; mouths closed, no talking; only the brass spiral glows turquoise; chalk drawings are pictures only; no on-screen text, no subtitles, no logos, no watermark; no extra characters.
+SHOT 5 [24-30s] Close on the machine, then medium: Zip presses the stop switch and it snaps off in his paw; the spiral gear blazes turquoise; Bruno lifts both feet off the pedals but the machine speeds up anyway. Music: a rising tense string tremolo ending on a brass stab. Sound: a snap, glassy chime, screaming motor. Voice: Zip's nervous two short squeaks.
+AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
+CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; only the brass spiral glows turquoise; chalk drawings are pictures only; no on-screen text, subtitles, logos or watermark; no extra characters.
 ```
 
 ### PART 3 · 01:00–01:30
 ```
-OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. A tiny tropical island; palette of lagoon turquoise, warm sand, sunshine yellow and coral orange; warm sun key light, turquoise fill. Silent physical comedy. 16:9 widescreen, the characters and key action kept in the central third of the frame, faces in the middle band. Five shots with hard cuts. Pancakes are soft and bouncy; they splat and wobble like jelly.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla with a silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes, heavy expressive brow, wearing a tiny white apron. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange-framed aviator goggles pushed up on his forehead; less than a quarter of Bruno's height (scale as Image 3). Krank and the three seagulls (Image 5): Krank, a grumpy coral-orange hermit crab in a chrome toaster; Gak tall and smug, Tombul round and chubby, Minnoş small, fluffy and shy. Minik: Bruno's tiny bonsai in a coral-orange pot. Place: the shipwreck house of Image 4.
-SHOT 1 [00-06s] Exterior high shot, the camera slowly circling the ship house, the yellow propeller turning: pancakes shoot off the veranda like frisbees over the turquoise lagoon; Gak and Tombul catch them mid-air; Minnoş carries one back, drops it on Bruno's plate and flies off shyly. Sound: gull squawks, wind, whooshes.
+OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. Tiny tropical island; lagoon turquoise, warm sand, sunshine yellow, coral orange; warm sun key light. Silent slapstick comedy. 16:9, characters and key action in the central third of the frame. Five shots with hard cuts. Pancakes are soft and bouncy; they splat and wobble like jelly.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes, wearing a tiny white apron. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height (scale as Image 3). From Image 5: Krank, a grumpy coral-orange hermit crab in a chrome toaster; three seagulls: Gak tall and smug, Tombul round and chubby, Minnoş small, fluffy and shy. Minik: Bruno's tiny bonsai in a coral-orange pot. Place: the shipwreck house of Image 4.
+SHOT 1 [00-06s] Exterior high shot, the camera slowly circling the ship house: pancakes shoot off the veranda like frisbees over the turquoise lagoon; Gak and Tombul catch them mid-air; Minnoş carries one back, drops it on Bruno's plate and flies off shyly. Music: the island theme at full chaotic speed. Sound: wind, whooshes. Voice: gull squawks, Gak's smug honk, Minnoş's tiny peep.
 HARD CUT.
-SHOT 2 [06-12s] Slow motion, medium shot on the veranda, soft light with floating dust: a pancake spins toward the bonsai on the railing shelf; Bruno dives horizontally through the air and raises a frying pan with great tenderness; the pancake bounces off; the bonsai is safe. Sound: everything muffled, a single heartbeat, a soft boing.
+SHOT 2 [06-12s] Slow motion, medium, soft light with floating dust: a pancake spins toward the bonsai on the railing; Bruno dives horizontally and raises a frying pan with great tenderness; the pancake bounces off; the bonsai is safe. Music: cuts to silence, then a single swelling heroic string chord. Sound: one slow heartbeat, a soft boing.
 HARD CUT.
-SHOT 3 [12-18s] Medium static: Zip yanks the power cable out of Krank's toaster; the machine keeps running; Zip pries the glowing brass gear out and the machine dies at once with a puff of smoke; Krank climbs out, glares, and marches off down the stairs carrying his toaster, in the lower part of the frame. Sound: plug pop, motor winding down, puff, angry claw clicks.
+SHOT 3 [12-18s] Medium static: Zip yanks the power cable out of Krank's toaster; the machine keeps running; Zip pries the glowing gear out and the machine dies with a puff of smoke; Krank climbs out, glares and marches off down the stairs with his toaster. Music: a sneaky pizzicato that collapses into a sad trombone slide. Sound: plug pop, motor winding down, puff. Voice: Krank's angry claw clicks and tiny grumble.
 HARD CUT.
-SHOT 4 [18-24s] Wide static, calm warm light, pancakes stuck everywhere: Bruno places a single banana slice on one pancake with his tweezers and holds it out; tiny Zip stands on the table and takes it with both arms, the pancake almost as big as he is, and grins. Sound: quiet island ambience, a soft tweezer click.
+SHOT 4 [18-24s] Wide static, calm warm light, pancakes stuck everywhere: Bruno places a single banana slice on one pancake with his tweezers and holds it out; tiny Zip on the table takes it with both arms, the pancake almost as big as he is, and grins. Music: the gentlest island theme on ukulele. Sound: soft tweezer click. Voice: Bruno and Zip hum together, deep and high, mouths closed.
 HARD CUT.
-SHOT 5 [24-30s] [24-27s] Close on a shelf above Zip's workbench: Zip's paw drops the brass gear into an empty glass jar with a cork stopper; it glows once. HARD CUT. [27-30s] Dawn, static low wide shot from the wet sand, the end of the roller-conveyor pier in the exact center, same composition as the dawn shot in Part 1: a new wooden crate drifts in and bumps the pier; its spiral glows once. Sound: a glass clink, then soft waves and a wooden knock.
-SOUND: ambience and sound effects only, synced to the action. No music, no voices, no speech.
-CONSTRAINTS: hard cuts only, no transitions; keep every character identical to the reference images in every shot; Zip always less than a quarter of Bruno's height; mouths closed, no talking; only the brass spiral glows turquoise; no on-screen text, no subtitles, no logos, no watermark; no extra characters.
+SHOT 5 [24-30s] [24-27s] Close on a shelf above Zip's workbench: Zip's paw drops the brass gear into an empty glass jar with a cork stopper; it glows once. HARD CUT. [27-30s] Dawn, static low wide shot from the wet sand, the end of the roller pier in the exact center, same composition as the dawn shot of Part 1: a new wooden crate drifts in and bumps the pier; its spiral glows once. Music: a soft mysterious harp ending on a held note. Sound: glass clink, glassy chime, waves, wooden knock, glassy chime.
+AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
+CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; only the brass spiral glows turquoise; no on-screen text, subtitles, logos or watermark; no extra characters.
 ```
 
 ### EK · Sahne 11 dikey sürüm (yalnızca Reels/Shorts/TikTok, 6 sn)
-HappyWan: **6 sn, 1080p, 9:16**, ilk kare **KF11-V**, görseller Part 3 ile aynı. Bu klip dikey kurguda Sahne 11'in yerine geçer.
+HappyWan: **6 sn, 1080p, 9:16, ses açık**, ilk kare **KF11-V**, görseller Part 3 ile aynı. Dikey kurguda Sahne 11'in yerine geçer.
 ```
-Premium stylized 3D animated series, soft rounded forms, tactile fur, bright rim light. Vertical 9:16. Silent physical comedy, pancakes soft and bouncy. The three seagulls of Image 5: Gak tall and smug, Tombul round and chubby, Minnoş small, fluffy and shy. The shipwreck house of Image 4.
-SHOT 1 [00-06s] Vertical shot from low over the turquoise lagoon looking up at the ship house, the yellow propeller turning, the camera slowly rising: pancakes shoot up out of the veranda like frisbees into the sky; Gak catches one in his beak, Tombul catches three in a stack; Minnoş glides down and gently drops one back onto the veranda, then flies off shyly. Sound: gull squawks, wind, whooshes.
-SOUND: ambience and sound effects only. No music, no voices. CONSTRAINTS: keep characters identical to the references; no on-screen text, no logos, no watermark.
+Premium stylized 3D animated series, soft rounded forms, tactile fur, bright rim light. Vertical 9:16. Silent slapstick comedy, pancakes soft and bouncy. The three seagulls of Image 5: Gak tall and smug, Tombul round and chubby, Minnoş small, fluffy and shy. The shipwreck house of Image 4.
+SHOT 1 [00-06s] Vertical shot from low over the turquoise lagoon looking up at the ship house, the yellow propeller turning, the camera slowly rising: pancakes shoot up out of the veranda like frisbees into the sky; Gak catches one in his beak, Tombul catches three in a stack; Minnoş glides down, drops one back onto the veranda and flies off shyly. Music: lively orchestral cartoon island theme at full chaotic speed. Sound: wind, whooshes. Voice: gull squawks, a smug honk, a tiny peep.
+CONSTRAINTS: no words, no speech; keep characters identical to the references; no on-screen text, logos or watermark.
 ```
 
 ---
@@ -369,14 +369,14 @@ Close shot of a shelf above Zip's workbench in the orange workshop. [ZIP]'s paw 
 
 ## L · Karakter sesleri
 
-Diyalog yok. Karakter sesleri bölümler boyunca aynı kalan imzalar: izleyici karakterleri sesle tanımalı. Kayıt ya da ses üretimi kelimesiz yapılır.
+Diyalog yok. Karakter sesleri HappyWan'da kelimesiz olarak üretilir; aşağıdaki tablo I bölümündeki `Voice:` satırlarının kaynağıdır. **Kalın** satırlar imza seslerdir: CapCut'ta seri boyunca aynı kalan sabit dosyayla eklenir ya da modelin ürettiğinin üstüne konur (Sanat Yönetimi §8.4).
 
 **Ses tipleri:** BRUNO derin, yumuşak, kapalı ağızla; asla kükremez (Bölüm 6'daki tek istisna dışında). ZIP tiz, hızlı, cıvıltılı; düşünürken pençelerini "tık-tık" vurur. KRANK kuru ve kısa kıskaç "klik"leri. MARTILAR: Gak alaycı tek bir çığlık, Tombul ağzı dolu boğuk ses, Minnoş ince bir "cik".
 
 | Zaman | Karakter | Ses | Yorum |
 |---|---|---|---|
-| 00:13 | BRUNO | Dört notalı ninni mırıltısı | Serinin ana motifi; huzurlu, yavaş |
-| 00:25 | ZIP | Üç notalı yükselen ıslık "ta-da-DA" | Fikir anı; gözlük "klik"inden hemen sonra |
+| **00:13** | **BRUNO** | **Dört notalı ninni mırıltısı (imza)** | Serinin ana motifi; huzurlu, yavaş |
+| **00:25** | **ZIP** | **Üç notalı yükselen ıslık "ta-da-DA" (imza)** | Fikir anı; gözlük "klik"inden hemen sonra |
 | 00:32 | BRUNO | Kısa, burundan inatçı bir "hıh" | Kollarını kavuştururken |
 | 00:39 | BRUNO | İki notalı "Hmm-MM" (aşağı-yukarı) | İkna oldu; serinin onay sesi |
 | 00:45 | ZIP | Mutlu cıvıltı | Takla sonrası eğilirken |
@@ -390,28 +390,30 @@ Diyalog yok. Karakter sesleri bölümler boyunca aynı kalan imzalar: izleyici k
 
 ## M · Müzik ve ses efekti planı
 
+**Üretim:** Bu tablo I bölümündeki `Music:` ve `Sound:` satırlarının kaynağıdır; müzik ve efektler HappyWan'da görüntüyle birlikte üretilir. Çizgi film komedisi müziği gibi her aksiyonu takip eder: vuruşlarda bakır ve timpani, gag öncesi ani sessizlik. CapCut'ta yalnızca **spiral çanı** sabit dosyadan eklenir.
+
 **Ses tasarımının omurgası:** Bruno'nun dünyası akustik ve yumuşak: ukulele, marimba, ahşap. Zip'in dünyası metalik ve tıkırtılı: vidalar, çanlar, yaylar. Spiral parıltısının kendine ait bir sesi var: **yankılı, cam gibi tek bir çan notası.** Bu ses sezon boyunca yalnızca spiral için kullanılır.
 
 | Zaman | Müzik | Ses efekti |
 |---|---|---|
 | 00:00–00:06 | Tek ukulele notası, ağır çekimde uzatılmış | Islak "şlap", kayan muz dilimleri |
-| 00:06–00:12 | Yok | Dalga, kasa "tok", makara tıkırtısı, **spiral çanı** |
+| 00:06–00:12 | Gizemli, yumuşak arp ve celesta | Dalga, kasa "tok", makara tıkırtısı, **spiral çanı** |
 | 00:12–00:18 | Ada teması, sakin (ukulele + marimba, ~100 BPM) | Cımbız "tık"ları |
 | 00:18–00:24 | Kesilir | "Tak-tak-tak", sac çatı tıkırtısı, toz "fıss", sessizlik |
 | 00:24–00:30 | Metalik, meraklı bir motif (çelik davul) | Levye, **spiral çanı**, gözlük "klik", tebeşir |
-| 00:30–00:42 | Ada teması, oyuncu | Çatı gıcırtısı, tahta "fırr", parıltı |
+| 00:30–00:42 | Sinsi pizzicato ve fagot → rüya gibi arp glissandosu | Çatı gıcırtısı, tahta "fırr", parıltı |
 | 00:42–00:48 | Ada teması, tam (zafer) | Bisiklet zinciri, dinamo vızıltısı, "flip", çak "pat" |
 | 00:48–00:54 | Tempo yükselir (~120 BPM) | "Şlap şlap şlap" |
 | 00:54–01:00 | Tempo daha da yükselir, akor gerilir | Anahtar "çıt", **spiral çanı**, motor çığlığı |
 | 01:00–01:06 | Tam kaos: hızlı ada teması | Martı çığlıkları, rüzgâr, pankek "vuuş"ları |
 | 01:06–01:12 | **Kesilir** | Tek kalp atışı, tava "boing" (yumuşak) |
-| 01:12–01:18 | Yok | Fiş "pop", sönen motor, duman "puf", "klik-klik" |
+| 01:12–01:18 | Sinsi pizzicato, hüzünlü trombon kaymasıyla çöker | Fiş "pop", sönen motor, duman "puf", "klik-klik" |
 | 01:18–01:24 | Ada teması, en yumuşak hâli | Ninni (karakter sesi) |
-| 01:24–01:30 | Yok | Cam "çın" + **spiral çanı** → dalga, kasa "tok", **spiral çanı** |
+| 01:24–01:30 | Gizemli arp, uzatılmış son nota | Cam "çın" + **spiral çanı** → dalga, kasa "tok", **spiral çanı** |
 
 **Bağlantı kuralı:** 01:30'daki son ses (spiral çanı) Bölüm 2'nin 00:06'sındaki ilk spiral çanıyla aynı nota. Birleşik bölümde çanlar bölüm ayracı gibi çalışır.
 
-**Mix kuralı:** Karakter sesleri en üstte. Müzik, karakter sesleri sırasında yaklaşık −12 dB aşağı çekilir (tahmin; kulakla kontrol edilmeli). Spiral çanı müziğin üstünde, net duyulmalı.
+**Mix kuralı (CapCut):** Modelin sesi olduğu gibi kalır. İmza sesler (spiral çanı, ninni, ıslık) üstüne eklenir; o anlarda klip sesi birkaç dB kısılır (kulakla ayarlanır). Part sınırlarında 4–8 karelik ses geçişi yapılır.
 
 ---
 
@@ -427,7 +429,7 @@ Diyalog yok. Karakter sesleri bölümler boyunca aynı kalan imzalar: izleyici k
 4. **Sahne 10'daki turbo:** Anahtarın koptuğu karede 2 karelik bir zoom-in punch (%105) ve hafif kamera sarsıntısı ekle.
 5. **Sahne 12'deki ağır çekim:** Araç yeterince ağır çekim üretmediyse klibi %50'ye yavaşlat (optical flow açık).
 6. **Sahne 1 (kanca):** Ağır çekim yetersizse aynı yöntem. Kanca 6 saniyeyi doldurmuyorsa son kareyi dondur ve muz dilimlerinin kaymasını keyframe'li pozisyon animasyonuyla uzat.
-7. HappyWan'ın ürettiği ambiyans ve efekt sesi klipte kalır. Karakter seslerini L bölümündeki zamanlara göre, müziği ve eksik kalan efektleri M bölümüne göre ekle. Model istenmeyen bir ses (konuşma, müzik) üretmişse o part'ın sesi kapatılır ve efektler M'den eklenir.
+7. HappyWan'ın ürettiği müzik, efekt ve karakter sesleri klipte kalır. Üstüne imza sesleri ekle: spiral çanı (00:07, 00:26, 00:57, 01:25, 01:29), Bruno'nun ninnisi (00:13), Zip'in ıslığı (00:25). Part sınırlarında (00:30, 01:00) 4–8 karelik ses geçişi yap. Model kelime ya da anlaşılır konuşma üretmişse o sahneyi 6 sn olarak yeniden üret.
 8. Altyazı ekleme, logo veya filigran ekleme.
 9. **Birleşik bölüm için ayrı export:** Sahne 1'i (00:00–00:06) çıkarılmış bir kopya kaydet: 01:24.
 10. Export: 1920×1080, 24 fps, MP4, yüksek bit hızı.
