@@ -4,7 +4,7 @@
 **Durum:** Geliştirme. "Bruno & Zip" bir çalışma adı (bkz. §10).
 **Görsel referanslar (onaylı):** Bruno & Zip karakter sayfası (ön + yan), Gemi-Ev ortam konsepti. Bu belgedeki tasarım tarifleri bu görsellere göre güncellendi; çelişki varsa görseller geçerli.
 **İlgili belgeler:** `docs/BRUNO_ZIP_Sanat_Yonetimi.md` (Style Lock, karakter kilitleri), `docs/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md` (Sezon 1: 10 × 90 sn), `docs/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md` (Bölüm 1 üretim paketi).
-**Format:** 3D, diyalogsuz fiziksel komedi. 7 dakikalık bölümler + 20–40 saniyelik dikey Shorts.
+**Format:** 3D, diyalogsuz fiziksel komedi. Ana kopya 16:9; her plan dikey 9:16 kırpmaya uygun kompoze edilir (Reels, Shorts, TikTok). 7 dakikalık bölümler + 20–40 saniyelik dikey kesitler.
 **Hedef kitle:** 4–9 yaş ve aile izlemesi. Global yayın: konuşma yok, ekranda yazı yok.
 **Slogan:** Big Trouble. Tiny Genius.
 
@@ -150,7 +150,7 @@ Her bölüm aynı üç parçalı motoru kullanır:
 4. **Göz seviyesi kuralı:** Zip sahnelerinde kamera 40 cm'de, Bruno dev görünür. Bruno sahnelerinde göğüs hizasında.
 5. **Ekran yönü:** Kaos (Zip, martılar, gelgit) sağdan girer, düzen (Bruno) soldadır.
 6. **Tepki duraklaması:** Darbeden sonra karakter kameraya 12–18 kare donup bakar. Bu, serinin "take" anıdır.
-7. **9:16 güvenli alan:** Shorts'ta aksiyon dikey çerçevenin orta %60'ında. Üst %15 ve alt %20 arayüze ait.
+7. **Dikey güvenli sütun:** Ana kopya 16:9, ama aksiyon karenin **orta üçte birinde** kalır; dikey kırpma oradan alınır. Yüzler ve eller karenin orta %60'ında (üst %15 ve alt %20 dikey arayüze ait). Bruno ve Zip yan yana değil üst üste kompoze edilir. Ayrıntı: Sanat Yönetimi §7.
 
 ### Işık
 - Tek motive edilmiş güneş anahtar ışığı (sıcak, `5200K` hissi), turkuaz gökyüzü dolgusu.
@@ -227,7 +227,7 @@ Sezon 1 mini serisinin ilk bölümü: 90 saniye. Senaryo `docs/BRUNO_ZIP_S01_Min
 | Senaryo, shot list, prompt'lar | Claude | `docs/` altındaki üretim paketleri |
 | Karakter ve ortam sayfaları, keyframe'ler | ChatGPT (görsel) | Kilitli referans görseller, KF görselleri |
 | Video | Seedance, HappyWan vb. | 5–15 sn'lik part'lar (başlangıç karesi = keyframe) |
-| Kurgu, ses, müzik | CapCut | 9:16, 1080×1920, 24 fps |
+| Kurgu, ses, müzik | CapCut | Ana kopya 16:9 (1920×1080), dikey sürüm 9:16 (1080×1920), 24 fps |
 
 **Tutarlılığın üç kuralı:**
 1. Kilit metinleri (`[BRUNO]`, `[ZIP]`, `[GEMI-EV]`) kelimesi kelimesine aynı kalır.

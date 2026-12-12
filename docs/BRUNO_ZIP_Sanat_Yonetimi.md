@@ -1,7 +1,7 @@
 # BRUNO & ZIP · Sanat Yönetimi Paketi
 
 **Kaynaklar:** Bruno & Zip karakter sayfası (ön + yan görünüm), Gemi-Ev ortam konsepti (16:9), Seri Kitabı v1.
-**Format:** 9:16, 1080×1920, 24 fps.
+**Format:** Ana kopya **16:9** (1920×1080 veya üstü), 24 fps. Her plan **dikey 9:16 kırpmaya uygun** kompoze edilir: Reels, Shorts ve TikTok sürümleri ana kopyadan kırpılır (bkz. §7).
 **Bu belgenin amacı:** Bütün bölümlerin ortak kullandığı STYLE LOCK, NEGATIVE ve karakter kilitlerini tek bir yerde tutmak. Bölüm üretim paketleri bu kilitlere `[STYLE LOCK]`, `[BRUNO]` gibi etiketlerle atıf yapar. Bir kilit değişirse yalnızca burada güncellenir.
 
 ---
@@ -17,7 +17,7 @@
 2. **Bruno ifade sayfası** (D2) ve **Zip ifade sayfası** (D3)
 3. **KRANK + MARTI ÇETESİ sayfası** (D4)
 4. **Gemi-Ev iç mekânları:** Bruno'nun güvertesi ve Zip'in atölyesi (D5)
-5. **Gemi-Ev dikey (9:16) açılış planı** (D6). Mevcut konsept yatay; Shorts için dikey kompozisyon gerekir.
+5. **Gemi-Ev dikey (9:16) açılış planı** (D6). Ana kopya 16:9 olsa da gemi-ev geniş bir yapı ve dikey kırpmaya sığmıyor. Dış geniş planların dikey sürümü ayrıca üretilir (bkz. §7, kod **9**); bu sayfa onların referansı.
 6. **Prop sayfası** (D7)
 
 Ardından her bölümün KF01–KF15 keyframe'leri sırayla üretilir. Her keyframe'de bir önceki keyframe ve ilgili sayfalar referans olarak verilir.
@@ -39,6 +39,12 @@ Ardından her bölümün KF01–KF15 keyframe'leri sırayla üretilir. Her keyfr
 ```
 Premium stylized 3D animated series look, soft rounded sculpted forms with clear readable silhouettes, tactile stylized fur with soft clumped strands and bright rim light, slightly exaggerated cartoon proportions, appealing friendly faces with large expressive eyes. World: a tiny tropical island where the tide washes up old technology. Palette: lagoon turquoise, deep teal, warm beach sand, sunshine yellow, coral orange accents; shadows lean turquoise. One warm motivated sun key light with turquoise sky fill, gentle global illumination. Clean staging for silent physical comedy.
 ```
+
+**FRAME LOCK (EN), STYLE LOCK'tan hemen sonra eklenir; video ve keyframe prompt'larının hepsinde):**
+```
+Widescreen 16:9 frame composed for a vertical center crop: the characters and the key action stay inside the central third of the frame width, characters grouped close together, faces and hands in the middle band of the frame height. Nothing important near the left or right edges, or the top and bottom edges. The environment simply continues to the sides.
+```
+Araçta en-boy oranı ayrıca **16:9** seçilir; yalnızca prompt'a yazmak yetmez.
 
 **NEGATIVE (her prompt'un sonuna eklenir):**
 ```
@@ -147,3 +153,71 @@ Vertical 9:16 establishing shot of [GEMI-EV], matching the attached environment 
 - **Boy oranı:** Bruno ve Zip'in bir arada olduğu her planda karakter sayfası referans verilir. Model Zip'i büyütürse prompt'a *"Zip is small, the tips of his ears reach only the bottom of Bruno's belly"* tekrar eklenir.
 - **Referanslar:** Karakter sayfasındaki logo kırpılır. Yazılı referans görsel kullanılmaz.
 - **Krank ve martılar:** Küçük karakterler arka planda kaybolur. Sahneye önemleri varsa ön plana yazılır.
+
+---
+
+## 7 · Format: 16:9 ana kopya + dikey kırpma
+
+**Neden bu yapı:** YouTube'da 90 saniyelik bölümler ve 14 dakikalık birleşik bölüm yatay (16:9) yayınlanır; uzun video izlenme süresi ve gelir burada. Reels, Shorts ve TikTok'a aynı videonun dikey kırpması gider. Tek üretim, iki format.
+
+### 7.1 Dikey güvenli sütun
+
+16:9 karede 9:16'lık bir pencere, genişliğin yalnızca **%31,6'sı** (1080 piksel yükseklikte 608 piksel). Yani dikeyde görünen alan kabaca **karenin orta üçte biri**.
+
+```
+┌──────────────┬──────────────┬──────────────┐
+│              │  üst %15:    │              │
+│              │  arayüz      │              │
+│   ortam      ├──────────────┤    ortam     │
+│   devam      │   AKSİYON    │    devam     │
+│   eder       │   yüzler,    │    eder      │
+│              │   eller,     │              │
+│              │   gag        │              │
+│              ├──────────────┤              │
+│              │  alt %20:    │              │
+│              │  arayüz      │              │
+└──────────────┴──────────────┴──────────────┘
+      sol 1/3     orta 1/3       sağ 1/3
+```
+
+**Kurallar:**
+1. **Karakterler yakın durur.** Bruno ve Zip yan yana değil, **üst üste** kompoze edilir: Zip masada, omuzda, çatıdan sarkarken, Bruno altında. Boy farkı dikey kadroyu doğal olarak doldurur; bu, serinin imza kompozisyonu olur.
+2. **Yüzler orta bantta.** Dikey arayüz üst %15'i (profil, başlık) ve alt %20'yi (açıklama, müzik) kapatır; sağ kenarda beğen ve yorum ikonları durur. Gözler ve eller karenin orta %60'ında olmalı.
+3. **Sebep ve sonuç aynı sütunda.** Fiziksel gag'in iki ucu (örn. pedal ve uçan pankek) yan yana değil, üst üste veya önde-arkada dizilir.
+4. **Yanlar bonus.** Sol ve sağ üçte birlik alanda yalnızca ortam, ikincil gag veya arka plan karakteri (martılar, Krank) olur. Yatay izleyici bunu görür, dikey izleyici bir şey kaybetmez.
+5. **Ekrandan çıkış ve giriş** yanlardan değil, derinlikten veya yukarıdan aşağıdan yapılır; yanlardan giriş dikeyde "birden belirme" gibi görünür.
+
+### 7.2 Kırpma kodları
+
+Her bölümün shot list'inde her sahneye bir kod verilir:
+
+| Kod | Anlamı | CapCut'ta |
+|---|---|---|
+| **O** | Orta kırpma; aksiyon karenin ortasında | Konum sabit, ortada |
+| **K** | Kaydırılmış kırpma; aksiyon sol veya sağ üçte birde (kod yanında **K-sol** / **K-sağ**) | Konum sabit, sola veya sağa kaydırılmış |
+| **T** | Takip; aksiyon yatay ilerliyor (dalış, koşu) | Konuma keyframe: pencere aksiyonu izler |
+| **9** | Kırpmaya sığmaz; dikey sürüm **ayrıca 9:16 üretilir** | Dikey projede 16:9 klip yerine bu klip kullanılır |
+
+Hedef: bölüm başına **en fazla 1–2 sahne** kod 9 olsun. Bunlar genelde dış geniş planlar (gemi-ev, lagün, martılar).
+
+### 7.3 Çözünürlük
+
+Dikey kırpma, 16:9 karenin küçük bir parçasını 1080×1920'ye büyütür (1080p kaynakta **1,78×** büyütme). Bu yüzden:
+- Video aracında **en yüksek çözünürlük** seçilir (2K varsa 2K; yoksa 1080p).
+- 1080p kaynakta dikey export'tan önce yapay zekâ ile büyütme (CapCut "Kaliteyi artır" ya da benzeri) uygulanır.
+- 720p kaynak dikey kırpma için **kullanılmaz**.
+
+### 7.4 Yayın matrisi
+
+| Çıktı | Oran | Süre | Nereye | Not |
+|---|---|---|---|---|
+| Bölüm (yatay) | 16:9, 1920×1080 | 90 sn | YouTube (normal video) | Kanca dahil |
+| Bölüm (dikey) | 9:16, 1080×1920 | 90 sn | Instagram Reels, YouTube Shorts, TikTok | Ana kopyadan kırpma + kod 9 klipleri |
+| Birleşik bölüm | 16:9, 1920×1080 | 14:00 | YouTube | Kancalar çıkarılmış |
+| Kısa kesitler | 9:16 | 15–30 sn | Reels, Shorts, TikTok | En iyi gag'ler, Krank sahneleri |
+
+**Reels notları:**
+- Reels profil ızgarasında kapak **3:4 orta kırpma** olarak görünür; kapak görselinde yüzler ortada tutulur.
+- Instagram'da 90 saniyelik Reels sorunsuz; ilk 3 saniye (kanca) burada en önemli kısım.
+- **YouTube'da Shorts sayılması için video dikey olmalı;** 16:9 yüklenen 90 saniyelik bölüm normal video olur. Bu yüzden iki ayrı yükleme yapılır ve #Shorts etiketi yalnızca dikey sürüme konur.
+

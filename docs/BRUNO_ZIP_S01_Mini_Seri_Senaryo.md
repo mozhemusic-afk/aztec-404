@@ -1,8 +1,8 @@
 # BRUNO & ZIP · Sezon 1 Mini Seri "SPİRAL" · 10 × 90 Saniye Senaryo
 
 **Kaynaklar:** Seri Kitabı v1, Sanat Yönetimi Paketi (Style Lock, karakter kilitleri), karakter sayfası ve Gemi-Ev ortam konsepti.
-**Format:** 10 bölüm × 90 sn, 9:16, 1080×1920, 24 fps. Her bölüm **15 sahne × 6 saniye**, **3 part × 30 saniye**.
-**Kullanım:** Her bölüm tek başına bir Short. 10 bölüm uç uca eklenince **14 dakikalık tek bir tam bölüm**.
+**Format:** 10 bölüm × 90 sn, ana kopya 16:9 (1920×1080), dikey 9:16 kırpmaya uygun kompozisyon (Sanat Yönetimi §7), 24 fps. Her bölüm **15 sahne × 6 saniye**, **3 part × 30 saniye**.
+**Kullanım:** Her bölüm tek başına bir video: YouTube'a yatay, Reels, Shorts ve TikTok'a dikey kırpma. 10 bölüm uç uca eklenince **14 dakikalık tek bir tam bölüm**.
 **Dil:** Diyalog yok. Karakterler yalnızca homurtu, mırıltı, cıvıltı ve ses efektleriyle anlatır. Ekranda yazı yok. Her sahnede en fazla 3 karakter var; martı çetesi tek bir grup sayılır.
 
 ---
@@ -959,7 +959,7 @@ Her keyframe üretiminde kontrol edilir. Video modelleri arka plandaki ayrıntı
 1. Her bölümün 1. sahnesini (kanca, 00:00–00:06) kes. Bölüm 1'in kancası istenirse birleşik bölümün soğuk açılışı olarak kalabilir (+6 sn).
 2. Bölümleri sırayla diz. Bölüm N'in son karesi (kasa iskeleye çarpar) ile Bölüm N+1'in 2. sahnesi (kasa atölyede açılır) arasında düz kesme; geçiş efekti yok.
 3. Her bölüm sonundaki gelgit çanı, birleşik bölümün doğal "bölüm ayracı" olur.
-4. Toplam süre: **14:00** (Bölüm 1 kancasıyla 14:06).
+4. Toplam süre: **14:00** (Bölüm 1 kancasıyla 14:06). Birleşik bölüm yalnızca **16:9** yayınlanır; dikey kırpma ve kod 9 klipleri burada kullanılmaz.
 5. YouTube bölümleri (chapters) her gelgit çanında başlar. Bölüm adları açıklamada yazılır, görüntüde yazı olmaz.
 
 ---

@@ -1,7 +1,7 @@
 # BRUNO & ZIP — S01 EP01 PANKEK PROTOKOLÜ · Üretim Paketi
 
 **Kaynaklar:** Sezon 1 Mini Seri Senaryosu, Sanat Yönetimi Paketi (STYLE LOCK, NEGATIVE, karakter kilitleri), karakter sayfası (Bruno ve Zip), Gemi-Ev ortam konsepti.
-**Format:** 9:16, 1080×1920, 24 fps, 90 saniye (15 sahne × 6 saniye).
+**Format:** Ana kopya 16:9 (1920×1080 veya üstü), 24 fps, 90 saniye (15 sahne × 6 saniye). Dikey 9:16 sürüm (Reels, Shorts, TikTok) ana kopyadan kırpılır; yalnızca Sahne 11 dikey olarak ayrıca üretilir (bkz. G, I, N ve Sanat Yönetimi §7).
 
 ---
 
@@ -136,23 +136,28 @@ Zip drops the brass gear into an empty glass jar. Clink. It glows.
 
 ## G · Shot list
 
-| # | Zaman | Plan ve kamera | Aksiyon | Karakter sesi | Ses |
-|---|---|---|---|---|---|
-| 1 | 00:00–00:06 | Yakın, ağır çekim; sabit | Pankek Bruno'nun yüzüne yapışır, muz dilimleri kayar | — | Islak "şlap", tek ukulele notası |
-| 2 | 00:06–00:12 | Geniş, sabit, kum seviyesi; KF01 kompozisyonu | Kasa iskeleye çarpar, spiral bir kez parlar, makaralar taşır; Krank bakar | — | Dalga, gelgit çanı, makara tıkırtısı |
-| 3 | 00:12–00:18 | Orta, sabit, göz hizası | Bruno cımbızla muz dilimlerini dizer | BRUNO: ninni mırıltısı | Cımbız "tık"ları |
-| 4 | 00:18–00:24 | Yakın, sabit | Çatı titrer, pankeğe pas tozu düşer, tek kaş kalkar ve donar | — | "Tak-tak-tak", sac tıkırtısı, sessizlik |
-| 5 | 00:24–00:30 | Alçak kamera, Zip göz hizası | Kasa açılır, spiral dişli parlar, gözlük iner, tebeşir çizimi | ZIP: üç notalı ıslık | Levye gıcırtısı, gözlük "klik", tebeşir |
-| 6 | 00:30–00:36 | Orta, sabit; Zip çatı kenarından baş aşağı sarkar | Bisiklet çizimi; Bruno kollarını kavuşturup başını çevirir | BRUNO: kısa, inatçı homurtu | Çatı gıcırtısı |
-| 7 | 00:36–00:42 | Orta → Bruno'nun gözlerine yavaş itme | Tahta döner: pankek kulesi; Bruno'nun gözleri kocaman olur | BRUNO: "Hmm-MM" | Tahta "fırr", parıltı sesi |
-| 8 | 00:42–00:48 | Geniş, sabit | Pedal, ilk kusursuz pankek, çak, Zip takla atıp eğilir | ZIP: mutlu cıvıltı | Dinamo vızıltısı, "flip", çak "pat" |
-| 9 | 00:48–00:54 | Geniş, sabit | Pankekler hızlanır, gövdeye, lomboza, çatıya yapışır | BRUNO: panik nefesleri | "Şlap şlap şlap", yükselen motor |
-| 10 | 00:54–01:00 | Yakın → orta | Anahtar kopar, dişli parlar, Bruno pedalı bırakır ama makine hızlanır | ZIP: "ıh-ıh" | Anahtar "çıt", motor çığlığı |
-| 11 | 01:00–01:06 | Dış, yüksek açı, yavaş dönen kamera (bölümün tek hareketli kamerası) | Lagün üstünde frizbi gibi pankekler, martılar kapar, Minnoş birini geri getirir | MARTILAR | Martı çığlıkları, rüzgâr |
-| 12 | 01:06–01:12 | Orta, ağır çekim | Pankek Minik'e uçar, Bruno havada tavayla kurtarır | — | Müzik kesilir, tek kalp atışı |
-| 13 | 01:12–01:18 | Orta, sabit | Fiş çekilir ama makine çalışır; dişli sökülünce ölür; Krank alınmış, gider | KRANK: kızgın "klik-klik" | Fiş "pop", sönen motor, duman "puf" |
-| 14 | 01:18–01:24 | Geniş, sabit | Her yer pankek; Bruno tek muz dilimli pankeği Zip'e uzatır | BRUNO + ZIP: ninni, iki kişilik | Yumuşak ada teması |
-| 15 | 01:24–01:30 | Yakın raf (3 sn) → geniş, sabit, kum seviyesi (3 sn) | Dişli kavanoza düşer ve parlar → ertesi şafak, yeni kasa iskeleye çarpar | — | Cam "çın", gelgit çanı |
+| # | Zaman | Plan ve kamera | Aksiyon | Karakter sesi | Ses | Dikey |
+|---|---|---|---|---|---|---|
+| 1 | 00:00–00:06 | Yakın, ağır çekim; sabit | Pankek Bruno'nun yüzüne yapışır, muz dilimleri kayar | — | Islak "şlap", tek ukulele notası | O |
+| 2 | 00:06–00:12 | Geniş, sabit, kum seviyesi; KF01 kompozisyonu | Kasa iskeleye çarpar, spiral bir kez parlar, makaralar taşır; Krank bakar | — | Dalga, gelgit çanı, makara tıkırtısı | O |
+| 3 | 00:12–00:18 | Orta, sabit, göz hizası | Bruno cımbızla muz dilimlerini dizer | BRUNO: ninni mırıltısı | Cımbız "tık"ları | O |
+| 4 | 00:18–00:24 | Yakın, sabit | Çatı titrer, pankeğe pas tozu düşer, tek kaş kalkar ve donar | — | "Tak-tak-tak", sac tıkırtısı, sessizlik | O |
+| 5 | 00:24–00:30 | Alçak kamera, Zip göz hizası | Kasa açılır, spiral dişli parlar, gözlük iner, tebeşir çizimi | ZIP: üç notalı ıslık | Levye gıcırtısı, gözlük "klik", tebeşir | O |
+| 6 | 00:30–00:36 | Orta, sabit; Zip çatı kenarından baş aşağı sarkar | Bisiklet çizimi; Bruno kollarını kavuşturup başını çevirir | BRUNO: kısa, inatçı homurtu | Çatı gıcırtısı | O |
+| 7 | 00:36–00:42 | Orta → Bruno'nun gözlerine yavaş itme | Tahta döner: pankek kulesi; Bruno'nun gözleri kocaman olur | BRUNO: "Hmm-MM" | Tahta "fırr", parıltı sesi | O |
+| 8 | 00:42–00:48 | Geniş, sabit | Pedal, ilk kusursuz pankek, çak, Zip takla atıp eğilir | ZIP: mutlu cıvıltı | Dinamo vızıltısı, "flip", çak "pat" | T |
+| 9 | 00:48–00:54 | Geniş, sabit | Pankekler hızlanır, gövdeye, lomboza, çatıya yapışır | BRUNO: panik nefesleri | "Şlap şlap şlap", yükselen motor | O |
+| 10 | 00:54–01:00 | Yakın → orta | Anahtar kopar, dişli parlar, Bruno pedalı bırakır ama makine hızlanır | ZIP: "ıh-ıh" | Anahtar "çıt", motor çığlığı | O |
+| 11 | 01:00–01:06 | Dış, yüksek açı, yavaş dönen kamera (bölümün tek hareketli kamerası) | Lagün üstünde frizbi gibi pankekler, martılar kapar, Minnoş birini geri getirir | MARTILAR | Martı çığlıkları, rüzgâr | **9** |
+| 12 | 01:06–01:12 | Orta, ağır çekim | Pankek Minik'e uçar, Bruno havada tavayla kurtarır | — | Müzik kesilir, tek kalp atışı | T |
+| 13 | 01:12–01:18 | Orta, sabit | Fiş çekilir ama makine çalışır; dişli sökülünce ölür; Krank alınmış, gider | KRANK: kızgın "klik-klik" | Fiş "pop", sönen motor, duman "puf" | O |
+| 14 | 01:18–01:24 | Geniş, sabit | Her yer pankek; Bruno tek muz dilimli pankeği Zip'e uzatır | BRUNO + ZIP: ninni, iki kişilik | Yumuşak ada teması | O |
+| 15 | 01:24–01:30 | Yakın raf (3 sn) → geniş, sabit, kum seviyesi (3 sn) | Dişli kavanoza düşer ve parlar → ertesi şafak, yeni kasa iskeleye çarpar | — | Cam "çın", gelgit çanı | O |
+
+**Dikey kodlar** (Sanat Yönetimi §7.2): **O** orta kırpma · **T** pencere aksiyonu takip eder · **9** dikey sürüm ayrıca üretilir.
+- **Sahne 8 (T):** Kırpma penceresi makinenin pankeği çevirdiği yerden başlar, çakta Bruno ile Zip'in ellerine kayar.
+- **Sahne 11 (9):** Gemi-ev, lagün ve üç martı orta üçte bire sığmaz. Dikey sürüm I bölümündeki ek prompt'la ayrıca üretilir.
+- **Sahne 12 (T):** Pencere, Bruno'nun yatay dalışını tavadan Minik'e doğru izler.
 
 ---
 
@@ -184,11 +189,13 @@ STYLE LOCK, NEGATIVE ve karakter kilitleri (BRUNO, ZIP, KRANK, GULLS, MINIK, GEM
 - Part 1'in başlangıç karesi KF01, Part 2'nin KF06, Part 3'ün KF11.
 - Her part'a referans olarak eklenir: logosu kırpılmış karakter sayfası (Bruno ve Zip ayrı ayrı), Gemi-Ev ortam konsepti. Part 3'te KRANK ve martılar için Sanat Yönetimi D4 sayfası.
 - Diyalog yok; karakter sesleri ayrı hazırlanıp CapCut'ta senkronlanır (bkz. L). Araç ses üretiyorsa yalnızca ambiyans ve efekt istenir.
+- Araçta en-boy oranı **16:9** ve mümkün olan en yüksek çözünürlük seçilir. `[FRAME LOCK]` metni Sanat Yönetimi §2'de.
+- Sahne 8 ve 12'de aksiyon yatay ilerler; dikey sürümde pencere CapCut'ta kaydırılır, prompt değişmez.
 - Araç 30 saniyelik klip üretmiyorsa her part 15'er saniyelik iki parçaya bölünür: [0-15s] ve [15-30s]. İkinci parçanın başlangıç karesi, birinci parçanın son karesidir.
 
 ### PART 1 · 00:00–00:30
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps. Silent physical comedy: no talking, mouths closed except for humming.
+STYLE: [STYLE LOCK]. [FRAME LOCK]. Widescreen 16:9, 24fps. Silent physical comedy: no talking, mouths closed except for humming.
 CHARACTERS: [BRUNO] wearing a tiny white apron, [ZIP] with goggles pushed up on his forehead, [KRANK] in his chrome toaster. THE SPIRAL PART, THE PANCAKE LAUNCHER as defined.
 OPENING FRAME: KF01. Bruno's veranda, a pancake mid-air spinning toward his face.
 [0-6s] Slow motion, close, static: the pancake splats flat onto Bruno's face; banana slices slide off one by one; he does not move.
@@ -201,7 +208,7 @@ CLOSING FRAME: Zip with goggles down, chalk in hand, the launcher beside him, th
 
 ### PART 2 · 00:30–01:00
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps. Silent physical comedy: no talking, mouths closed except for humming. Pancakes are soft and bouncy, they splat and wobble like jelly.
+STYLE: [STYLE LOCK]. [FRAME LOCK]. Widescreen 16:9, 24fps. Silent physical comedy: no talking, mouths closed except for humming. Pancakes are soft and bouncy, they splat and wobble like jelly.
 CHARACTERS: [BRUNO] wearing a tiny white apron, [ZIP] with goggles pushed up on his forehead. THE SPIRAL PART, THE PANCAKE LAUNCHER as defined. Zip is small: the tips of his ears reach only the bottom of Bruno's belly.
 OPENING FRAME: KF06. Bruno's veranda, Zip hanging upside down from the roof edge holding a small chalkboard.
 [0-6s] Medium static: Zip hangs upside down from the edge of the turquoise roof showing a chalk drawing of a bicycle; Bruno crosses his arms and turns his head away.
@@ -214,7 +221,7 @@ CLOSING FRAME: The launcher shaking at full speed, spiral gear blazing, Bruno wi
 
 ### PART 3 · 01:00–01:30
 ```
-STYLE: [STYLE LOCK]. Vertical 9:16, 24fps. Silent physical comedy: no talking, mouths closed except for humming. Pancakes are soft and bouncy, they splat and wobble like jelly.
+STYLE: [STYLE LOCK]. [FRAME LOCK]. Widescreen 16:9, 24fps. Silent physical comedy: no talking, mouths closed except for humming. Pancakes are soft and bouncy, they splat and wobble like jelly.
 CHARACTERS: [BRUNO] wearing a tiny white apron, [ZIP] with goggles pushed up on his forehead, [KRANK] in his chrome toaster, [GULLS], [MINIK]. THE SPIRAL PART, THE JAR, THE PANCAKE LAUNCHER as defined.
 OPENING FRAME: KF11. High view of the ship house, pancakes flying over the lagoon, gulls swooping.
 [0-6s] Exterior high shot, the camera slowly circling the ship house, the yellow propeller turning: pancakes shoot off the veranda like frisbees over the turquoise lagoon; three seagulls catch them mid-air; the smallest, fluffy one carries a pancake back to the veranda, drops it on Bruno's plate and flies off shyly.
@@ -225,41 +232,51 @@ OPENING FRAME: KF11. High view of the ship house, pancakes flying over the lagoo
 CLOSING FRAME: Identical composition to the dawn shot at 6s: the crate at the end of the pier, the ship house above, pale gold dawn.
 ```
 
+### EK · Sahne 11 dikey sürüm (yalnızca Reels/Shorts/TikTok için, 6 sn)
+Başlangıç karesi: **KF11-V**. Araçta en-boy oranı **9:16**. Bu klip dikey kurguda Sahne 11'in yerine geçer; yatay kopyada kullanılmaz.
+```
+STYLE: [STYLE LOCK]. Vertical 9:16, 24fps. Silent physical comedy, no talking.
+CHARACTERS: [GULLS], [BRUNO] small in the distance on the veranda. THE PANCAKE LAUNCHER as defined. Pancakes are soft and bouncy, they splat and wobble like jelly.
+OPENING FRAME: KF11-V. The ship house in the lower half, sky and lagoon above, pancakes flying upward.
+[0-6s] Vertical shot from low over the lagoon looking up at [GEMI-EV], the yellow propeller turning, the camera slowly rising: pancakes shoot up out of the veranda like frisbees into the turquoise sky; GAK catches one in his beak, TOMBUL catches three in a stack; MINNOŞ, the smallest fluffy gull, glides down and gently drops one back onto Bruno's plate, then flies off shyly.
+CLOSING FRAME: The sky full of gulls and pancakes, the ship house at the bottom of the frame.
+```
+
 ---
 
 ## J · Storyboard prompt'ları (yazısız)
 
-Her board, üst üste dizilmiş beş yatay kareden oluşan dikey bir 9:16 sayfa.
+Her board, üst üste dizilmiş beş 16:9 kareden oluşan dikey bir sayfa. Kareler dikey güvenli sütun kuralına göre çizilir: aksiyon her karenin ortasında.
 
 **Storyboard 1 · Part 1**
 ```
-Professional animation storyboard sheet, vertical 9:16 page, five horizontal cinematic frames stacked top to bottom, thin clean dark separators. Premium stylized 3D animation look, tropical island, lagoon turquoise, warm sand, sunshine yellow, coral orange. Frame 1: close slow-motion, a pancake splatting onto the face of a big gentle gorilla with a yellow headband, banana slices sliding off. Frame 2: dawn at the waterline, a wooden crate with a glowing turquoise spiral bumping a roller-conveyor pier, a shipwreck house with a curved turquoise roof above, a tiny hermit crab in a chrome toaster in the foreground. Frame 3: the gorilla in a tiny apron on a cosy veranda placing banana slices on a pancake with tweezers, eyes closed. Frame 4: close, rust dust falling from the roof onto the pancake, the gorilla frozen with one eyebrow raised. Frame 5: low angle inside a cluttered orange workshop, a small raccoon with orange goggles pulled down, holding an old tennis-ball launcher, a brass gear glowing turquoise. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
+Professional animation storyboard sheet, vertical page, five 16:9 widescreen frames stacked top to bottom, the action of each frame kept in its central third, thin clean dark separators. Premium stylized 3D animation look, tropical island, lagoon turquoise, warm sand, sunshine yellow, coral orange. Frame 1: close slow-motion, a pancake splatting onto the face of a big gentle gorilla with a yellow headband, banana slices sliding off. Frame 2: dawn at the waterline, a wooden crate with a glowing turquoise spiral bumping a roller-conveyor pier, a shipwreck house with a curved turquoise roof above, a tiny hermit crab in a chrome toaster in the foreground. Frame 3: the gorilla in a tiny apron on a cosy veranda placing banana slices on a pancake with tweezers, eyes closed. Frame 4: close, rust dust falling from the roof onto the pancake, the gorilla frozen with one eyebrow raised. Frame 5: low angle inside a cluttered orange workshop, a small raccoon with orange goggles pulled down, holding an old tennis-ball launcher, a brass gear glowing turquoise. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
 ```
 
 **Storyboard 2 · Part 2**
 ```
-Professional animation storyboard sheet, vertical 9:16 page, five horizontal cinematic frames stacked top to bottom, thin clean dark separators. Premium stylized 3D animation look, tropical island, lagoon turquoise, warm sand, sunshine yellow, coral orange. Frame 1: a small raccoon with orange goggles hanging upside down from a turquoise roof edge holding a chalk drawing of a bicycle, a big gorilla with a yellow headband below with crossed arms. Frame 2: the gorilla's eyes huge and sparkling, the raccoon showing a chalk drawing of a tower of pancakes. Frame 3: wide, the gorilla pedalling a rusty bicycle generator, a tennis-ball launcher with a frying pan flipping a pancake onto a plate, giant hand and tiny paw high-fiving. Frame 4: pancakes splatting onto the wooden hull and a round porthole, the gorilla pedalling in panic. Frame 5: the machine shaking at full speed with a blazing turquoise gear, the gorilla's feet off the pedals, the raccoon holding a broken switch. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
+Professional animation storyboard sheet, vertical page, five 16:9 widescreen frames stacked top to bottom, the action of each frame kept in its central third, thin clean dark separators. Premium stylized 3D animation look, tropical island, lagoon turquoise, warm sand, sunshine yellow, coral orange. Frame 1: a small raccoon with orange goggles hanging upside down from a turquoise roof edge holding a chalk drawing of a bicycle, a big gorilla with a yellow headband below with crossed arms. Frame 2: the gorilla's eyes huge and sparkling, the raccoon showing a chalk drawing of a tower of pancakes. Frame 3: wide, the gorilla pedalling a rusty bicycle generator, a tennis-ball launcher with a frying pan flipping a pancake onto a plate, giant hand and tiny paw high-fiving. Frame 4: pancakes splatting onto the wooden hull and a round porthole, the gorilla pedalling in panic. Frame 5: the machine shaking at full speed with a blazing turquoise gear, the gorilla's feet off the pedals, the raccoon holding a broken switch. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
 ```
 
 **Storyboard 3 · Part 3**
 ```
-Professional animation storyboard sheet, vertical 9:16 page, five horizontal cinematic frames stacked top to bottom, thin clean dark separators. Premium stylized 3D animation look, tropical island, lagoon turquoise, warm sand, sunshine yellow, coral orange. Frame 1: high view of a shipwreck house with an orange workshop and a yellow propeller, pancakes flying like frisbees over a turquoise lagoon, three cartoon seagulls catching them. Frame 2: slow motion, a big gorilla diving horizontally with a frying pan to shield a tiny bonsai from a flying pancake. Frame 3: a small raccoon pulling a glowing brass gear out of a smoking machine, a grumpy hermit crab marching away with a chrome toaster. Frame 4: pancakes everywhere, the gorilla offering the raccoon one pancake with a single banana slice. Frame 5: dawn at the waterline, a new wooden crate bumping against a roller-conveyor pier. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
+Professional animation storyboard sheet, vertical page, five 16:9 widescreen frames stacked top to bottom, the action of each frame kept in its central third, thin clean dark separators. Premium stylized 3D animation look, tropical island, lagoon turquoise, warm sand, sunshine yellow, coral orange. Frame 1: high view of a shipwreck house with an orange workshop and a yellow propeller, pancakes flying like frisbees over a turquoise lagoon, three cartoon seagulls catching them. Frame 2: slow motion, a big gorilla diving horizontally with a frying pan to shield a tiny bonsai from a flying pancake. Frame 3: a small raccoon pulling a glowing brass gear out of a smoking machine, a grumpy hermit crab marching away with a chrome toaster. Frame 4: pancakes everywhere, the gorilla offering the raccoon one pancake with a single banana slice. Frame 5: dawn at the waterline, a new wooden crate bumping against a roller-conveyor pier. Consistent characters and costumes. No text, no titles, no numbers, no timecodes, no speech bubbles, no subtitles, no logos, no watermark.
 ```
 
 ---
 
 ## K · Keyframe prompt'ları (KF01–KF15)
 
-**Kullanım:** `[STYLE LOCK]` + ilgili karakter kilitleri + gerekiyorsa THE SPIRAL PART / THE JAR / THE PANCAKE LAUNCHER tanımı + aşağıdaki satır + `[NEGATIVE]`. Her karede bir önceki kare ve ilgili sayfalar referans olarak verilir. Bütün kareler 9:16.
+**Kullanım:** `[STYLE LOCK]` + ilgili karakter kilitleri + gerekiyorsa THE SPIRAL PART / THE JAR / THE PANCAKE LAUNCHER tanımı + aşağıdaki satır + `[NEGATIVE]`. Her karede bir önceki kare ve ilgili sayfalar referans olarak verilir. Bütün kareler **16:9** ve `[STYLE LOCK]`'tan hemen sonra `[FRAME LOCK]` eklenir. Tek istisna KF11-V (9:16).
 
 **KF01 · Kanca · Felaketin tam anı**
 ```
 Close shot, slow-motion feel, warm morning light on Bruno's veranda of [GEMI-EV]. A golden pancake spinning through the air, a split second before hitting [BRUNO]'s face; banana slices peeling off it in mid-air; Bruno, wearing a tiny white apron, eyes squeezed shut, cheeks braced, tweezers still raised in his huge fingers. Shallow focus on the pancake and his face.
 ```
 
-**KF02 · Gelgit · Döngü noktası** (referans: Sanat Yönetimi D6)
+**KF02 · Gelgit · Döngü noktası** (referans: Gemi-Ev ortam konsepti)
 ```
-Static wide shot from a low angle on the wet sand at the waterline, 24mm feel, dawn, the same composition as the vertical establishing shot of [GEMI-EV]. A weathered wooden crate drifts in clear turquoise water and bumps against the end of the roller-conveyor pier; a turquoise spiral symbol on its side glows softly. In the lower right foreground on the sand, [KRANK] peeks out of his chrome toaster, staring at the crate. The ship house and the orange workshop with its yellow propeller above, pale gold dawn light, turquoise sky.
+Static wide shot from a low angle on the wet sand at the waterline, 24mm feel, dawn, matching the environment concept of [GEMI-EV], the end of the roller-conveyor pier in the exact center of the frame. A weathered wooden crate drifts in clear turquoise water and bumps against the end of the pier; a turquoise spiral symbol on its side glows softly. In the lower center foreground on the sand, just below the crate, [KRANK] peeks out of his chrome toaster, staring at the crate. The ship house and the orange workshop with its yellow propeller above, pale gold dawn light, turquoise sky.
 ```
 
 **KF03 · Ritüel · Simetri**
@@ -289,7 +306,7 @@ Medium close shot on Bruno's veranda. [ZIP], upside down at the top of the frame
 
 **KF08 · İlk pankek · Çak**
 ```
-Wide static shot on Bruno's veranda. [BRUNO] sits on a rusty bicycle generator, pedalling; its cable runs to THE PANCAKE LAUNCHER, which has just flipped one perfect golden pancake onto his plate. [ZIP] stands on the table; Bruno's giant hand and Zip's tiny paw meet in a high-five; Zip is just starting to fly backward from the force.
+Wide static shot on Bruno's veranda. [BRUNO] sits on a rusty bicycle generator, pedalling; its cable runs to THE PANCAKE LAUNCHER, which has just flipped one perfect golden pancake onto his plate. [ZIP] stands on the table right beside the plate, close to Bruno; Bruno's giant hand and Zip's tiny paw meet in a high-five above the plate; Zip is just starting to fly backward from the force.
 ```
 
 **KF09 · Tırmanma · Şlap**
@@ -305,6 +322,11 @@ Medium shot on the veranda. THE PANCAKE LAUNCHER shakes at full speed, its brass
 **KF11 · Martı ziyafeti · Tek hareketli kamera**
 ```
 Exterior high shot looking down at [GEMI-EV] and the turquoise lagoon in bright morning light, the yellow propeller turning. Pancakes shoot off the veranda like frisbees over the water. [GULLS] swoop through the frame catching them mid-air: GAK with a pancake in his beak, TOMBUL with three stacked in his mouth, MINNOŞ carrying one carefully back toward the veranda.
+```
+
+**KF11-V · Martı ziyafeti · Dikey sürüm** (yalnızca 9:16; referans: Sanat Yönetimi D6)
+```
+Vertical 9:16 shot from low over the turquoise lagoon looking up at [GEMI-EV] in bright morning light; the ship house and the yellow propeller fill the lower third, the sky fills the rest. Pancakes fly upward out of the veranda like frisbees. [GULLS] in the upper half: GAK with a pancake in his beak, TOMBUL with three stacked in his mouth, MINNOŞ gliding down carefully with one pancake toward the veranda.
 ```
 
 **KF12 · Kurtarış · Ağır çekim**
@@ -381,7 +403,9 @@ Diyalog yok. Karakter sesleri bölümler boyunca aynı kalan imzalar: izleyici k
 
 ## N · CapCut kurgu planı
 
-Proje 1080×1920, 24 fps olarak açılır ve toplam süre tam 01:30:00.
+İki proje açılır: **A · Ana kopya** 1920×1080, 24 fps; **B · Dikey sürüm** 1080×1920, 24 fps. İkisinin de süresi tam 01:30:00. Önce A bitirilir, B ondan türetilir.
+
+**A · Ana kopya (16:9)**
 
 1. Üç part'ı V1'e sırayla diz. Her sahne tam 6 saniyede kesilir.
 2. **Bağlantı kontrolü:** Sahne 15'in son karesini Sahne 2'nin ilk karesiyle yan yana koy. Kasa ve iskele konumu, ufuk çizgisi ve ışık aynı olmalı. Uyuşmuyorsa son 3 saniyeyi KF02'den yeniden üret. Fade kullanma, kesme sert olmalı.
@@ -392,7 +416,16 @@ Proje 1080×1920, 24 fps olarak açılır ve toplam süre tam 01:30:00.
 7. Karakter seslerini L bölümündeki zamanlara, efektleri M bölümüne göre yerleştir.
 8. Altyazı ekleme, logo veya filigran ekleme.
 9. **Birleşik bölüm için ayrı export:** Sahne 1'i (00:00–00:06) çıkarılmış bir kopya kaydet: 01:24.
-10. Export: 1080×1920, 24 fps, MP4, yüksek bit hızı.
+10. Export: 1920×1080, 24 fps, MP4, yüksek bit hızı.
+
+**B · Dikey sürüm (9:16)**
+1. A projesini kopyala ve kanvası 9:16'ya çevir. Klipler kanvası dolduracak şekilde büyütülür (yükseklik = 1920, yaklaşık %178).
+2. G bölümündeki **Dikey** kodlarına göre her klibin konumunu ayarla: **O** ortada sabit; **T** (Sahne 8 ve 12) konuma başlangıç ve bitiş keyframe'i koyup pencereyi aksiyonla kaydır.
+3. **Sahne 11'i** dikey olarak üretilen klip (KF11-V) ile değiştir.
+4. Her sahnede yüzlerin üst %15 ve alt %20'ye girmediğini, sağ kenardaki ikonların altında önemli bir şey olmadığını kontrol et. CapCut'ın otomatik yeniden çerçeveleme (Auto reframe) özelliği hızlı bir başlangıç verir ama her sahne gözle kontrol edilir.
+5. Kaynak 1080p ise export'tan önce kaliteyi artırma (upscale) uygula.
+6. Ses ve müzik A ile aynı; dokunulmaz.
+7. Export: 1080×1920, 24 fps, MP4. Birleşik bölüm için dikey kopya kaydedilmez.
 
 ---
 
@@ -412,10 +445,17 @@ Bruno & Zip is an original silent animated comedy by MOZHE STUDIO: a gentle gian
 
 Episode 1 of 10 — collect the spiral parts with them.
 
-#BrunoAndZip #Shorts #Animation
+#BrunoAndZip #Animation #SilentComedy
 ```
+**Dikey sürüm:** YouTube Shorts'ta aynı açıklamanın son satırı `#BrunoAndZip #Shorts #Animation` olur. Instagram Reels ve TikTok'ta yalnızca ilk iki paragraf ve aşağıdaki dikey etiketler kullanılır.
 
 **Q. Hashtag'ler ve etiketler**
+
+Yatay (YouTube video):
+```
+#BrunoAndZip #MozheStudio #AnimatedShort #Animation #3DAnimation #Cartoon #FunnyAnimation #FamilyFriendly #SilentComedy #NoDialogue #Pancakes #Gorilla #Raccoon #Inventor #TropicalIsland #AnimatedSeries #Season1
+```
+Dikey (Shorts, Reels, TikTok):
 ```
 #BrunoAndZip #MozheStudio #Shorts #AnimatedShort #Animation #3DAnimation #Cartoon #FunnyAnimation #FamilyFriendly #SilentComedy #NoDialogue #Pancakes #Gorilla #Raccoon #Inventor #TropicalIsland #ComedyShorts #AnimatedSeries #Season1
 ```
@@ -431,11 +471,16 @@ bruno and zip, mozhe studio, pancake protocol, silent comedy animation, gorilla 
 
 ## R · Thumbnail
 
-Bu bölüm için henüz bir thumbnail yok. Prompt ve kontrol listesi:
+Bu bölüm için henüz bir thumbnail yok. İki görsel gerekir: yatay YouTube thumbnail'ı ve dikey kapak (Shorts, Reels, TikTok).
 
-**Thumbnail prompt'u (EN):**
+**Yatay thumbnail prompt'u (EN), YouTube videosu için:**
 ```
-Vertical 9:16 YouTube Shorts thumbnail, [STYLE LOCK]. Large and close in the lower half: [BRUNO] in a tiny white apron, eyes huge and horrified, mouth open, a soft pancake splatted flat across half of his face, banana slices sliding off. Upper right, smaller: [ZIP] with goggles pulled down, grinning guiltily, both paws on a big red button of an old tennis-ball launcher with a frying pan on top, a brass gear glowing turquoise. Pancakes flying through the air between them. Bright turquoise lagoon and sky behind, strong sunlight. Clean empty space at the top fifth for a title. [NEGATIVE]
+Widescreen 16:9 YouTube thumbnail, [STYLE LOCK]. Left half, large and close: [BRUNO] in a tiny white apron, eyes huge and horrified, mouth open, a soft pancake splatted flat across half of his face, banana slices sliding off. Right half, smaller and slightly further back: [ZIP] with goggles pulled down, grinning guiltily, both paws on a big red button of an old tennis-ball launcher with a frying pan on top, a brass gear glowing turquoise. Pancakes flying through the air between them. Bright turquoise lagoon and sky behind, strong sunlight. Clean empty space in the upper left corner for a short title. [NEGATIVE]
+```
+
+**Dikey kapak prompt'u (EN), Shorts, Reels ve TikTok için:**
+```
+Vertical 9:16 YouTube Shorts thumbnail, [STYLE LOCK]. Large and close in the lower half: [BRUNO] in a tiny white apron, eyes huge and horrified, mouth open, a soft pancake splatted flat across half of his face, banana slices sliding off. Upper right, smaller: [ZIP] with goggles pulled down, grinning guiltily, both paws on a big red button of an old tennis-ball launcher with a frying pan on top, a brass gear glowing turquoise. Pancakes flying through the air between them. Bright turquoise lagoon and sky behind, strong sunlight. Clean empty space at the top fifth for a title. Both faces inside the central 3:4 area so the Reels grid crop keeps them. [NEGATIVE]
 ```
 
 | Kontrol | Kural |
@@ -461,7 +506,7 @@ Vertical 9:16 YouTube Shorts thumbnail, [STYLE LOCK]. Large and close in the low
 
 | Kontrol | Durum | Not |
 |---|---|---|
-| İlk 3 saniyede dikkat çekiyor mu? | Evet | Ağır çekimde yüze yapışan pankek |
+| İlk 3 saniyede dikkat çekiyor mu? | Evet | Ağır çekimde yüze yapışan pankek; yakın plan olduğu için dikeyde de tam okunur |
 | Hikâye 90 saniyeye sığıyor mu? | Evet | 15 × 6 sn |
 | Diyalog olmadan okunuyor mu? | Evet | Her sahnede tek aksiyon; sebep ve sonuç aynı kadrede |
 | Tek başına Short olarak tamam mı? | Evet | Problem (bozulan ritüel) ve çözüm (paylaşılan pankek) bölüm içinde |
@@ -472,5 +517,7 @@ Vertical 9:16 YouTube Shorts thumbnail, [STYLE LOCK]. Large and close in the low
 | Gözlük tutarlılığı | Test edilmeli | Gözlük yalnızca Sahne 5'te iner; diğer sahnelerde alında. |
 | Boy oranı | Test edilmeli | Sahne 8'deki çak, oranın en çok göründüğü kare. |
 | Bağlantı karesi | Test edilmeli | KF02'nin iki kez kullanılması (Sahne 2 ve 15) video modelinin tutarlılığına bağlı. |
+| Dikey kırpma | Test edilmeli | Her sahne dikey projede tek tek kontrol edilir. Özellikle Sahne 8 (çak) ve 12 (dalış) T kodlu; pencere kayarken aksiyon kaçmamalı. |
+| Dikey çözünürlük | Test edilmeli | 1080p kaynaktan kırpılan dikey kopya yumuşak görünürse kaynak 2K üretilir ya da büyütme (upscale) uygulanır. |
 | Prompt'lar yazısız mı? | Evet | Tebeşir çizimleri yalnızca resim; hepsinde "no text" negatifi var |
 | Rakip yapımlara benzerlik | Kontrol edildi | Prompt'larda hiçbir yapım adı geçmiyor |
