@@ -33,7 +33,7 @@ Her bölüm aynı üç parçalı motoru kullanır:
 | Alan | Tasarım |
 |---|---|
 | Tür | Gümüş sırtlı dağ gorili |
-| Boy | 210 cm ayakta. Karakter sayfasında Zip'in yaklaşık 2,2 katı (bkz. §10, karar bekliyor) |
+| Boy | 210 cm ayakta. **Zip'in 4,4 katı (karar verildi).** Zip'in kulak uçları Bruno'nun dizine gelir; Zip, Bruno'nun açık avucunda ayakta durabilir. |
 | Şekil dili | **Büyük, yuvarlatılmış armut.** Yuvarlak göbek, geniş omuzlar, küçük kafa, yere uzanan kalın kollar. Siluet tek başına okunmalı. |
 | Kürk | Koyu kahve-siyah, **omuzları ve üst kolları saran gümüş-gri yele** (pelerin gibi), başın tepesinde küçük bir perçem |
 | Yüz / eller | Sıcak kahve deri (yüz, göğüs, eller, ayaklar), yumuşak ve kalın parmaklar |
@@ -54,7 +54,7 @@ Her bölüm aynı üç parçalı motoru kullanır:
 | Alan | Tasarım |
 |---|---|
 | Tür | Rakun |
-| Boy | 48 cm ayakta (seri kitabı) · karakter sayfasında kulak uçları Bruno'nun göbeğinin altına geliyor |
+| Boy | 48 cm ayakta. Bruno'nun 1/4,4'ü: kulak uçları Bruno'nun dizine gelir. (Karakter sayfasındaki 2,2:1 oran geçersiz; ölçek referansı Sanat Yönetimi D0.) |
 | Şekil dili | **Üçgen ve sivri.** Kulaklar ve burun. Pozlar hızlı, yaylı ve kendinden emin: sık sık eller belde. |
 | Kürk | Yumuşak gri, krem-beyaz göğüs ve karın, siyah maske |
 | Kuyruk | Kalın, siyah-gri halkalı. İkincil hareketin ana taşıyıcısı. |
@@ -245,7 +245,7 @@ Sezon 1 mini serisinin ilk bölümü: 90 saniye. Senaryo `docs/BRUNO_ZIP_S01_Min
 | Orman ve kulübe mekânı (Grizzy, Maşa) | Tropik ada + hurdadan **gemi-ev** ve turuncu atölye. Kaos ortak duvardan ve çatıdan gelir. |
 | Rocket Raccoon çağrışımı | Pilot gözlüğü kaldı (onaylı tasarım). Ayrışma başka yerden geliyor: silah ve uzay yok, kıyafet yok, sevimli ve çocuksu oranlar, icat dili rakun davranışlarına dayanıyor (biriktirme, yıkama, birleştirme). |
 | Renk dünyası | Turkuaz + kum + mercan. Rakiplerin yeşil-kahve paletinden ayrışır. |
-| Boy oranı | **Karar bekliyor.** Kitap 4,4:1 (210/48 cm), karakter sayfası yaklaşık 2,2:1. Büyük zıtlık fiziksel komedide daha güçlü ama sayfanın yeniden üretilmesi gerekir. |
+| Boy oranı | **Karar verildi: 4,4:1** (210/48 cm). Karakter sayfası tasarım referansı olarak kalır ama ölçeği kullanılmaz; ölçek Sanat Yönetimi D0 sayfasıyla kilitlenir. Büyük zıtlık hem fiziksel komediyi güçlendiriyor hem de ikiliyi mevcut ayı-çocuk ikililerinden görsel olarak ayırıyor. |
 | Ad: "Bruno" | Encanto şarkısı nedeniyle aramada rekabet yüksek. **Yayın öncesi marka tescili ve YouTube arama testi zorunlu.** Yedek öneriler: Bodo & Zip, Bruno & Zippo, Tonka & Zip. |
 
 ---

@@ -18,7 +18,7 @@
 **Format kararı: kanca + bağlantı.** Sahne 1, bölümün en komik anından 6 saniyelik bir ileri atlama (pankek Bruno'nun yüzüne yapışır). Sahne 15'in son 3 saniyesi ertesi sabah gelen yeni kasa. Tek Short olarak: kanca dikkat çeker, son kare merak bırakır. Birleşik bölümde: Sahne 1 kesilir, son kare Bölüm 2'ye bağlanır.
 
 **Üretim öncesi üç açık konu:**
-1. **Boy oranı.** Karakter sayfası yaklaşık 2,2:1, seri kitabı 4,4:1. Bu paket sayfadaki oranı kullanıyor. Karar değişirse Sahne 8 (çak) ve Sahne 13 (Zip'in Bruno'nun avucundaki hâli) yeniden kompoze edilmeli.
+1. **Boy oranı: 4,4:1 (karar verildi).** Bruno ve Zip'in birlikte göründüğü her keyframe'e Sanat Yönetimi D0 ölçek sayfası referans olarak eklenir; eski karakter sayfasının iki karakterli hâli eklenmez. Oranın en çok göründüğü kareler: KF06 (Zip çatıdan sarkıyor), KF08 (çak) ve KF14 (pankek uzatma).
 2. **Eksik referanslar.** Sanat Yönetimi 4. bölümdeki D5 (veranda ve atölye iç mekânları), D6 (dikey açılış) ve D7 (prop'lar) keyframe'lerden önce üretilmeli. Bu bölümde özellikle tenis topu makinesi ve kavanoz tutarlılığı önemli.
 3. **Minnoş'un tanıtımı.** Martı çetesi bu bölümde ilk kez görünüyor. Sahne 11'de Minnoş'un "utangaç" karakteri tek bir hareketle okunmalı; okunmazsa Sahne 11 ikiye bölünür (bkz. T).
 
@@ -209,7 +209,7 @@ CLOSING FRAME: Zip with goggles down, chalk in hand, the launcher beside him, th
 ### PART 2 · 00:30–01:00
 ```
 STYLE: [STYLE LOCK]. [FRAME LOCK]. Widescreen 16:9, 24fps. Silent physical comedy: no talking, mouths closed except for humming. Pancakes are soft and bouncy, they splat and wobble like jelly.
-CHARACTERS: [BRUNO] wearing a tiny white apron, [ZIP] with goggles pushed up on his forehead. THE SPIRAL PART, THE PANCAKE LAUNCHER as defined. Zip is small: the tips of his ears reach only the bottom of Bruno's belly.
+CHARACTERS: [BRUNO] wearing a tiny white apron, [ZIP] with goggles pushed up on his forehead. THE SPIRAL PART, THE PANCAKE LAUNCHER as defined. Zip is tiny, less than a quarter of Bruno's height: the tips of his ears reach only Bruno's knee.
 OPENING FRAME: KF06. Bruno's veranda, Zip hanging upside down from the roof edge holding a small chalkboard.
 [0-6s] Medium static: Zip hangs upside down from the edge of the turquoise roof showing a chalk drawing of a bicycle; Bruno crosses his arms and turns his head away.
 [6-12s] Same shot, slow push in on Bruno: Zip flips the board to a drawing of a giant tower of pancakes; Bruno's amber eyes slowly grow huge and sparkle.
@@ -306,7 +306,7 @@ Medium close shot on Bruno's veranda. [ZIP], upside down at the top of the frame
 
 **KF08 · İlk pankek · Çak**
 ```
-Wide static shot on Bruno's veranda. [BRUNO] sits on a rusty bicycle generator, pedalling; its cable runs to THE PANCAKE LAUNCHER, which has just flipped one perfect golden pancake onto his plate. [ZIP] stands on the table right beside the plate, close to Bruno; Bruno's giant hand and Zip's tiny paw meet in a high-five above the plate; Zip is just starting to fly backward from the force.
+Wide static shot on Bruno's veranda. [BRUNO] sits on a rusty bicycle generator, pedalling; its cable runs to THE PANCAKE LAUNCHER, which has just flipped one perfect golden pancake onto his plate. [ZIP], tiny, less than a quarter of Bruno's height, stands on the table right beside the plate, his head at the level of Bruno's chest; Bruno's single giant fingertip and Zip's whole tiny paw meet in a high-five above the plate; Zip is just starting to fly backward from the force.
 ```
 
 **KF09 · Tırmanma · Şlap**
@@ -341,7 +341,7 @@ Medium static shot on the pancake-covered veranda. [ZIP] holds the glowing brass
 
 **KF14 · Paylaşma · Tek muz dilimi**
 ```
-Wide static shot, warm calm light, Bruno's veranda covered in pancakes stuck everywhere. [BRUNO] sits among them, holding out one pancake with a single perfectly placed banana slice on it, tweezers in his other hand. [ZIP], sticky with batter, reaches up for it with a huge grin.
+Wide static shot, warm calm light, Bruno's veranda covered in pancakes stuck everywhere. [BRUNO] sits among them, holding out one pancake with a single perfectly placed banana slice on it, tweezers in his other hand. [ZIP], tiny and sticky with batter, stands on the table and reaches up with both arms for it with a huge grin; the pancake is almost as big as Zip.
 ```
 
 **KF15 · Kavanoz · Bağlantı**
@@ -489,7 +489,7 @@ Vertical 9:16 YouTube Shorts thumbnail, [STYLE LOCK]. Large and close in the low
 | İfade | Bruno'nun dehşeti net okunmalı; gözler büyük. |
 | Spiral | Turkuaz parıltı görünür ama küçük: sezonun gizemini ima eder. |
 | Yazı | Görselin içinde üretilmez. Başlık Canva'da sonradan eklenir. |
-| Boy oranı | Karakter sayfasıyla uyumlu. |
+| Boy oranı | 4,4:1, D0 ölçek sayfasıyla uyumlu. |
 
 ---
 
@@ -515,7 +515,7 @@ Vertical 9:16 YouTube Shorts thumbnail, [STYLE LOCK]. Large and close in the low
 | Sahne 11 yoğunluğu | **Risk** | Martıların pankek yakalaması ve Minnoş'un geri getirmesi 6 saniyeye sıkışık. Model ikisini birden üretemezse Minnoş anı Sahne 14'ün başına taşınır. |
 | Sahne 13 yoğunluğu | **Risk** | Fiş + dişli + Krank'ın gidişi üç aksiyon. Krank'ın gidişi gerekirse Sahne 14'ün arka planına kayar. |
 | Gözlük tutarlılığı | Test edilmeli | Gözlük yalnızca Sahne 5'te iner; diğer sahnelerde alında. |
-| Boy oranı | Test edilmeli | Sahne 8'deki çak, oranın en çok göründüğü kare. |
+| Boy oranı (4,4:1) | Test edilmeli | Sahne 8'deki çak oranın en çok göründüğü kare: Bruno'nun tek parmağı Zip'in bütün patisi kadar olmalı. Video modelleri oranı 2:1'e doğru kaydırmaya meyilli; her part'ta kontrol edilir. |
 | Bağlantı karesi | Test edilmeli | KF02'nin iki kez kullanılması (Sahne 2 ve 15) video modelinin tutarlılığına bağlı. |
 | Dikey kırpma | Test edilmeli | Her sahne dikey projede tek tek kontrol edilir. Özellikle Sahne 8 (çak) ve 12 (dalış) T kodlu; pencere kayarken aksiyon kaçmamalı. |
 | Dikey çözünürlük | Test edilmeli | 1080p kaynaktan kırpılan dikey kopya yumuşak görünürse kaynak 2K üretilir ya da büyütme (upscale) uygulanır. |

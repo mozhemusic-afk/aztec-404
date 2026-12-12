@@ -9,10 +9,11 @@
 ## 1 · Üretim sırası
 
 **Elimizde olanlar (onaylı referans):**
-- **Karakter sayfası:** Bruno ve Zip, ön ve yan görünüm. Tasarımı kilitliyor.
+- **Karakter sayfası:** Bruno ve Zip, ön ve yan görünüm. Tasarımı kilitliyor, **ölçeği kilitlemiyor**: sayfadaki oran yaklaşık 2,2:1, seri kararı **4,4:1**.
 - **Ortam konsepti:** Gemi-Ev, yatay 16:9. Dünyayı kilitliyor.
 
 **Video üretiminden önce eksikler.** Hepsi mevcut referanslar eklenerek, aynı ChatGPT sohbetinde üretilir:
+0. **Ölçek sayfası** (D0). **İlk üretilecek sayfa.** Bruno ve Zip 4,4:1 oranında. Bundan sonraki bütün sayfa ve keyframe'lerde, ikisinin birlikte göründüğü her karede ölçek referansı bu sayfa olur.
 1. **Bruno ve Zip, 3/4 ve arka görünüm** (D1). Sayfada arka görünüm yok; Zip'in kuyruğu ve Bruno'nun omuz kürkü arkadan tanımlanmalı.
 2. **Bruno ifade sayfası** (D2) ve **Zip ifade sayfası** (D3)
 3. **KRANK + MARTI ÇETESİ sayfası** (D4)
@@ -24,7 +25,7 @@ Ardından her bölümün KF01–KF15 keyframe'leri sırayla üretilir. Her keyfr
 
 **Referans görselleri hazırlama:**
 - Karakter sayfasındaki **"BRUNO & ZIP" logosunu kırparak çıkar**. Referans görseldeki yazı video modellerine sızıp kareye harf olarak geri dönebilir.
-- Karakter sayfasını ikiye böl: yalnızca Bruno, yalnızca Zip. Tek karakterlik referans, karakterlerin birbirine karışma riskini azaltır.
+- Karakter sayfasını ikiye böl: yalnızca Bruno, yalnızca Zip. Tek karakterlik referans, karakterlerin birbirine karışma riskini azaltır. **Ayrıca eski sayfanın iki karakterli hâli artık hiçbir prompt'a eklenmez;** model oradaki 2,2:1 oranı kopyalar. İki karakterli ölçek referansı yalnızca D0.
 
 **Genel ChatGPT kuralları:**
 - Sheet'i ilk denemede beğenince **aynı sohbette** devam et: "Keep the exact same character design" diyerek varyasyon iste. Yeni sohbet karakteri değiştirir.
@@ -64,7 +65,7 @@ BRUNO: a big gentle gorilla, very tall and heavy, huge round pot belly, long thi
 
 **[ZIP]**
 ```
-ZIP: a small cheeky raccoon inventor standing upright on two legs, the tips of his ears reaching the bottom of Bruno's belly; slim body, pointed ears, pointed snout with a black nose; soft grey fur, cream-white chest and belly, black bandit mask around the eyes, big bright turquoise eyes; thick fluffy tail with black and grey rings; orange-framed aviator goggles with clear round lenses worn pushed up on his forehead on an orange strap. Quick, springy, confident poses, often hands on hips.
+ZIP: a tiny cheeky raccoon inventor standing upright on two legs, less than a quarter of Bruno's height: the tips of his ears reach only Bruno's knee, and he can stand in Bruno's open palm; slim body, pointed ears, pointed snout with a black nose; soft grey fur, cream-white chest and belly, black bandit mask around the eyes, big bright turquoise eyes; thick fluffy tail with black and grey rings; orange-framed aviator goggles with clear round lenses worn pushed up on his forehead on an orange strap. Quick, springy, confident poses, often hands on hips.
 ```
 
 **[KRANK]**
@@ -96,9 +97,15 @@ Her prompt şöyle kurulur: `[STYLE LOCK]` + aşağıdaki prompt + `[NEGATIVE]`.
 Use the attached reference image as the exact, final character design. Keep every detail identical: proportions, fur colours, face, accessories.
 ```
 
-**D1 · Bruno ve Zip: 3/4 ve arka görünüm** (referans: karakter sayfası)
+**D0 · Ölçek sayfası (4,4:1)** (referans: karakter sayfası, Bruno ve Zip ayrı ayrı kırpılmış)
 ```
-3D animation character model sheet, 16:9, clean warm off-white background, matching the attached sheet's lighting and scale. [BRUNO] and [ZIP] at the same relative scale as the reference, each shown in two more views aligned on one ground line: three-quarter front view and back view. Bruno's back view shows the silver-grey mantle on his shoulders and the dark fur of his back; Zip's back view shows his full ringed tail and the goggle strap.
+3D animation character scale lineup sheet, 16:9, clean warm off-white background, soft studio lighting, keep the exact character designs of the attached references but NOT their relative scale. Three groups on one ground line. Left: [BRUNO] and [ZIP] standing side by side in front view; Bruno is 4.4 times taller than Zip; the tips of Zip's ears reach exactly Bruno's knee. Center: Bruno sitting on the ground holding his open palm up at chest height, Zip standing in his palm with hands on hips, Zip's whole body about as tall as Bruno's head. Right: Zip sitting on Bruno's shoulder, holding the edge of the silver-grey mantle, Zip's head well below the top of Bruno's head. Neutral friendly expressions. [NEGATIVE]
+```
+> Kontrol: Sol grupta Zip'in kulak ucu Bruno'nun dizini geçiyorsa ya da altında kalıyorsa sayfa onaylanmaz. Model oranı küçültmeye meyillidir; tutmazsa *"Zip is tiny, like a cat next to a man"* eklenir.
+
+**D1 · Bruno ve Zip: 3/4 ve arka görünüm** (referans: D0 ölçek sayfası ve karakter sayfası)
+```
+3D animation character model sheet, 16:9, clean warm off-white background, matching the attached sheets' lighting. [BRUNO] and [ZIP] at the exact relative scale of the attached scale lineup sheet (Bruno 4.4 times taller than Zip), each shown in two more views aligned on one ground line: three-quarter front view and back view. Bruno's back view shows the silver-grey mantle on his shoulders and the dark fur of his back; Zip's back view shows his full ringed tail and the goggle strap.
 ```
 
 **D2 · Bruno ifade sayfası** (referans: Bruno)
@@ -150,7 +157,7 @@ Vertical 9:16 establishing shot of [GEMI-EV], matching the attached environment 
 
 - **Ses:** Diyalog yok. Prompt'larda konuşma tarif edilmez. Araç ses üretiyorsa yalnızca ambiyans ve efekt istenir; karakter sesleri (homurtu, mırıltı, cıvıltı) CapCut'ta eklenir. Model karakterleri konuşturursa prompt'a *"no talking, mouths closed except for humming"* eklenir.
 - **Gözlük:** Zip'in gözlüğü alnında durur, yalnızca fikir anlarında iner. Modeller gözlüğü ya hep gözde tutuyor ya da kaybediyor; her part prompt'unda konumu yazılmalı.
-- **Boy oranı:** Bruno ve Zip'in bir arada olduğu her planda karakter sayfası referans verilir. Model Zip'i büyütürse prompt'a *"Zip is small, the tips of his ears reach only the bottom of Bruno's belly"* tekrar eklenir.
+- **Boy oranı (4,4:1):** Bruno ve Zip'in bir arada olduğu her planda D0 ölçek sayfası referans verilir. Model Zip'i büyütmeye meyillidir; büyütürse prompt'a *"Zip is tiny, less than a quarter of Bruno's height: the tips of his ears reach only Bruno's knee"* tekrar eklenir. Keyframe onayında ilk kontrol edilen şey oran olur.
 - **Referanslar:** Karakter sayfasındaki logo kırpılır. Yazılı referans görsel kullanılmaz.
 - **Krank ve martılar:** Küçük karakterler arka planda kaybolur. Sahneye önemleri varsa ön plana yazılır.
 
@@ -181,7 +188,7 @@ Vertical 9:16 establishing shot of [GEMI-EV], matching the attached environment 
 ```
 
 **Kurallar:**
-1. **Karakterler yakın durur.** Bruno ve Zip yan yana değil, **üst üste** kompoze edilir: Zip masada, omuzda, çatıdan sarkarken, Bruno altında. Boy farkı dikey kadroyu doğal olarak doldurur; bu, serinin imza kompozisyonu olur.
+1. **Karakterler yakın durur.** Bruno ve Zip yan yana değil, **üst üste** kompoze edilir: Zip masada, omuzda, avuçta, çatıdan sarkarken, Bruno altında. 4,4:1 oranda ikisi yerde yan yana dururken yüzleri arasında çok mesafe olur; Zip'i yükseltmek yüzleri aynı kadraja toplar ve dikey kırpmayı doğal olarak doldurur. Bu, serinin imza kompozisyonu olur. Boy farkının kendisi gag olduğunda (Bruno'nun Zip'in arkasına saklanması gibi) ikisi yerde, tam boy gösterilir.
 2. **Yüzler orta bantta.** Dikey arayüz üst %15'i (profil, başlık) ve alt %20'yi (açıklama, müzik) kapatır; sağ kenarda beğen ve yorum ikonları durur. Gözler ve eller karenin orta %60'ında olmalı.
 3. **Sebep ve sonuç aynı sütunda.** Fiziksel gag'in iki ucu (örn. pedal ve uçan pankek) yan yana değil, üst üste veya önde-arkada dizilir.
 4. **Yanlar bonus.** Sol ve sağ üçte birlik alanda yalnızca ortam, ikincil gag veya arka plan karakteri (martılar, Krank) olur. Yatay izleyici bunu görür, dikey izleyici bir şey kaybetmez.
