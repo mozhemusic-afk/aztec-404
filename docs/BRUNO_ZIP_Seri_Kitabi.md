@@ -3,7 +3,7 @@
 **Stüdyo:** MOZHE STUDIO
 **Durum:** Geliştirme. "Bruno & Zip" bir çalışma adı (bkz. §10).
 **Görsel referanslar (onaylı):** Bruno & Zip karakter sayfası (ön + yan), Gemi-Ev ortam konsepti. Bu belgedeki tasarım tarifleri bu görsellere göre güncellendi; çelişki varsa görseller geçerli.
-**Üretim paketi:** `docs/BRUNO_ZIP_S01_Pilot_Uretim_Paketi.md` (prompt kilitleri, karakter sayfası prompt'ları, pilot Short).
+**İlgili belgeler:** `docs/BRUNO_ZIP_Sanat_Yonetimi.md` (Style Lock, karakter kilitleri), `docs/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md` (Sezon 1: 10 × 90 sn), `docs/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md` (Bölüm 1 üretim paketi).
 **Format:** 3D, diyalogsuz fiziksel komedi. 7 dakikalık bölümler + 20–40 saniyelik dikey Shorts.
 **Hedef kitle:** 4–9 yaş ve aile izlemesi. Global yayın: konuşma yok, ekranda yazı yok.
 **Slogan:** Big Trouble. Tiny Genius.
@@ -184,7 +184,7 @@ Bu değerler 3D animatörler için yazıldı. AI video araçlarında doğrudan k
 | Kuyruk takibi | *"his fluffy tail keeps swinging after he stops"* |
 | Lezzetli fizik | *"pancakes are soft and bouncy, they splat and wobble like jelly"* |
 
-**Altın kural:** *Fizik komedinin hizmetçisidir.* Araç zamanlamayı tutturamazsa CapCut'ta düzeltilir: freeze-frame, hız değişimi, zoom punch (bkz. pilot paketi K bölümü).
+**Altın kural:** *Fizik komedinin hizmetçisidir.* Araç zamanlamayı tutturamazsa CapCut'ta düzeltilir: freeze-frame, hız değişimi, zoom punch (bkz. bölüm üretim paketlerinin N bölümü).
 
 ---
 
@@ -216,7 +216,7 @@ Bu değerler 3D animatörler için yazıldı. AI video araçlarında doğrudan k
 
 **Logline:** Zip, Bruno'nun kutsal pankek törenini kıyıya vuran bir tenis topu makinesiyle "otomatikleştirir". Gemi-ev pankek yağmuruna, ada da bir martı ziyafetine dönüşür.
 
-60 saniyelik Short versiyonunun senaryosu, shot list'i, keyframe ve video prompt'ları: `docs/BRUNO_ZIP_S01_Pilot_Uretim_Paketi.md`. 7 dakikalık versiyon, Short'un performansına göre aynı iskeletten genişletilecek.
+Sezon 1 mini serisinin ilk bölümü: 90 saniye. Senaryo `docs/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md`, üretim paketi `docs/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md`.
 
 ---
 
@@ -250,43 +250,37 @@ Bu değerler 3D animatörler için yazıldı. AI video araçlarında doğrudan k
 
 ---
 
-## 11 · İlk sezon listesi
+## 11 · Sezon 1: "SPİRAL" mini serisi
 
-| # | Bölüm | Konu | Logline |
-|---|---|---|---|
-| 1 | Pankek Protokolü | Yemek | Pilot (bkz. §8). |
-| 2 | Beyin Dondurması | Dondurma, kar | Zip dondurma makinesini vantilatörle birleştirir. Tropik ada kar fırtınasına teslim olur. |
-| 3 | Sessiz Mod | Uyku, gürültü | Bruno uyumak ister. Zip'in "sessizlik makinesi" sesleri emer ama bir yerden geri püskürtür. |
-| 4 | Minik Misafir | Böcek | Kasadan çıkan uğur böceği Minik'e yerleşir. Bruno korkusuyla sevgisi arasında kalır. |
-| 5 | Robo Düzen | Arızalı cihaz | Kıyıya vuran temizlik robotu her şeyi düzenler, Bruno'yu bile. Bruno ilk kez dağınıklığı özler. |
-| 6 | Mıknatıs Günü | Fizik | Zip mıknatısı kaskla birleştirir ve adadaki her metale yapışır. |
-| 7 | Lagün Kahramanı | Su | Zip denizaltı yapar ama suya girmeye cesaret edemez. Bruno onu kurtarır. |
-| 8 | Duraklat | Kumanda | Bulunan kumanda her şeyi durdurur ve geri sarar. İkisi birbirinin zamanını kontrol etmeye çalışır. |
-| 9 | Gece Hayaleti | Korku-komedi | Verandadaki fenerler gece kendiliğinden yanıp söner. Suçlu Krank'ın yeni kabuğu: bir el feneri. |
-| 10 | Kayıp Kafa Bandı | Duygusal | Martılar Bruno'nun bandını çalar. Zip ilk kez yalnızca Bruno için bir şey icat eder. |
+10 × 90 saniyelik, tek başına Short olarak da birleşince 14 dakikalık tek bir bölüm olarak da çalışan mini seri. Senaryolar: `docs/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md`.
 
-### İlk Shorts paketi
-| Short | Süre | Fikir |
+| # | Bölüm | Konu |
 |---|---|---|
-| Krank'ın Kabuğu #1 | 20 sn | Krank tost makinesini kabuk yapar. Tost fırlar, Krank da. Döngü. |
-| Pedal | 25 sn | Bruno pedalı bırakınca Zip karanlıkta kalır. Işık-karanlık ritmi. |
-| Mükemmel Dilim | 15 sn | Bruno mükemmel muz dilimini koyar, Minnoş çalar, utanıp geri getirir. |
-| Kırmızı Tuş | 35 sn | Zip kırmızı tuşa basmamak için kendiyle savaşır. |
-| Gelgit Kutusu | 30 sn | Kutudan ne çıkacak? Son kare açık bırakılır (seri merakı). |
-| Tık-Tık | 20 sn | Zip'in lambası fikir arar. Sonunda fikri Bruno bulur. |
+| 1 | Pankek Protokolü | Yemek |
+| 2 | Buz Gibi Ada | Dondurma, kar |
+| 3 | Sessizlik Makinesi | Uyku, gürültü |
+| 4 | Minik Misafir | Böcek, sihirli nesne |
+| 5 | Tertip Robotu | Arızalı cihaz |
+| 6 | Mıknatıs Günü | Fizik |
+| 7 | Lagün Kahramanı | Su |
+| 8 | Duraklat | TV, kumanda |
+| 9 | Gece Hayaleti | Hayalet, korku |
+| 10 | Spiral | Final |
+
+Yan Shorts fikirleri (sezon arasında, düşük maliyetli): Krank'ın Kabuğu, Pedal, Mükemmel Dilim, Kırmızı Tuş.
 
 ---
 
 ## 12 · Üretim yol haritası
 
-1. **Hafta 1–2:** Karakter turnaround'ları, ifade sayfaları, siluet testi (siyah siluetten tanınma).
-2. **Hafta 3–4:** Rig ve ağırlık testleri: yürüme döngüleri, squash & stretch değerleri.
-3. **Hafta 5–6:** 3 pilot Short (Krank'ın Kabuğu, Pedal, Mükemmel Dilim).
-4. **Hafta 7–8:** Ölçüm: ortalama izlenme yüzdesi, döngü oranı, hangi karaktere tepki geldiği.
-5. **Hafta 9–14:** "Pankek Protokolü" animatik → layout → animasyon → render.
+1. **Referanslar:** Sanat Yönetimi Paketi 4. bölümdeki eksik sayfalar (3/4 ve arka görünüm, ifade sayfaları, Krank ve martılar, iç mekânlar, dikey açılış, prop'lar).
+2. **Bölüm 1:** Üretim paketi → KF01–KF15 → 3 × 30 sn video → CapCut → yayın.
+3. **Ölçüm:** Ortalama izlenme yüzdesi, döngü oranı, hangi karaktere ve hangi gag türüne tepki geldiği.
+4. **Bölüm 2–10:** Her bölüm için aynı yapıda üretim paketi. Ölçüm sonuçları sonraki bölümlerin vurgusunu ayarlar.
+5. **Birleşik bölüm:** 10 bölüm tamamlanınca 14 dakikalık versiyon (Senaryo belgesi, E bölümü).
 
 ---
 
 ## 13 · STYLE LOCK ve karakter kilitleri
 
-Güncel STYLE LOCK, NEGATIVE ve karakter kilitleri üretim paketinde tutuluyor: `docs/BRUNO_ZIP_S01_Pilot_Uretim_Paketi.md`, B ve C bölümleri. Tek kaynak orası. Kilitler değişirse yalnızca orada güncellenir.
+Güncel STYLE LOCK, NEGATIVE ve karakter kilitleri Sanat Yönetimi Paketi'nde tutuluyor: `docs/BRUNO_ZIP_Sanat_Yonetimi.md`, 2. ve 3. bölümler. Tek kaynak orası. Kilitler değişirse yalnızca orada güncellenir.
