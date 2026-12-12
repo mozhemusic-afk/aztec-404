@@ -284,3 +284,31 @@ Yan Shorts fikirleri (sezon arasında, düşük maliyetli): Krank'ın Kabuğu, P
 ## 13 · STYLE LOCK ve karakter kilitleri
 
 Güncel STYLE LOCK, NEGATIVE ve karakter kilitleri Sanat Yönetimi Paketi'nde tutuluyor: `docs/BRUNO_ZIP_Sanat_Yonetimi.md`, 2. ve 3. bölümler. Tek kaynak orası. Kilitler değişirse yalnızca orada güncellenir.
+
+---
+
+## 14 · Referans analizi: ne alıyoruz, neden ayrışıyoruz
+
+Referanslar: **Grizzy and the Lemmings**, **Maşa ile Koca Ayı**, **Phineas ve Ferb**, **Dexter's Laboratory**. Bu yapımlardan **anlatım tekniği ve yapı** alınır. Karakter tasarımı, isim, mekân, replik ve görsel stil alınmaz. **Prompt'larda bu yapımların adı asla geçmez:** hem telif riski var hem de modeli o tasarımlara çeker.
+
+| Referans | Alınan teknik | Bizdeki karşılığı | Kaçınılan |
+|---|---|---|---|
+| Grizzy and the Lemmings | Diyalogsuz fiziksel komedi; birkaç saniyede bir gag; sıradan bir nesnenin bölümü taşıması; güçlü ses tasarımı | Her bölüm bir gelgit nesnesi etrafında kurulu; 6 saniyelik sahnelerin çoğu bir gag | Ayı ve lemming tasarımları, kalabalık bir kaos sürüsü, orman bekçisi kulübesi |
+| Maşa ile Koca Ayı | Büyük-sakin ve küçük-hareketli zıtlığı; büyüğün sabrı ve şefkati; duygusal sıcaklık | Bruno'nun ritüelleri ve sabrı, bölüm sonlarındaki paylaşma anları | **Ebeveyn-çocuk ilişkisi.** Zip bir çocuk değil, Bruno'nun eşiti ve arkadaşı. Bruno ona bakıcılık yapmaz; ikisi de birbirini kurtarır. |
+| Phineas ve Ferb | Her gün yeni bir icat formülü; "büyük inşa" montajı; A-hikâyesini çözen bir B-hikâyesi; her bölümde varyasyonla tekrar eden sabit gag'ler | Gelgit + "A + B = ?" piktogramı + montaj; Krank'ın kabuk arayışı (bkz. aşağıda); sabit gag listesi | Bölüm sonunda her şeyin iz bırakmadan sıfırlanması. Bizde **birikim** var: kavanoz dolar, ezik tava duvarda kalır, uğur böceği Minik'te yaşar. |
+| Dexter's Laboratory | Küçük dahi mucit; geri tepen icatlar; "bu tuş ne işe yarar?" merakı | Zip'in icatları her zaman geri teper; spiral parçası sökülünce nesne sıradanlaşır | Gizli laboratuvar ve mucidin düzenini bozan ziyaretçi. **Bizde roller ters:** küçük dahi kaosun kaynağı, büyük olan düzenin. |
+
+### Bu analizden çıkan üç kural
+
+1. **Eşit arkadaşlık kuralı:** Kurtarma iki yönlü olmalı. Bruno'nun Zip'i kurtardığı her bölümün karşısında Zip'in Bruno'yu kurtardığı bir bölüm olmalı. Bruno, Zip'i azarlamaz, cezalandırmaz, uyutmaz.
+2. **B-hikâyesi kuralı:** Krank'ın her bölümdeki kabuk arayışı ana hikâyeye bir noktada çarpar ve çoğu zaman çözümü ya da son gag'i tetikler (Bölüm 1: fiş Krank'ın tost makinesinde; Bölüm 6: teneke kabuk mıknatısa uçar; Bölüm 9: "hayalet" Krank çıkar).
+3. **Sabit gag kuralı:** Her bölümde aşağıdaki sabit gag'lerden en az üçü, her seferinde küçük bir varyasyonla yer alır.
+
+| Sabit gag | İlk görünüş | Varyasyon fikri |
+|---|---|---|
+| Gözlük "klik" + tebeşir piktogramı | Bölüm 1 | Bir bölümde tebeşir biter, Zip pankek hamuruyla çizer |
+| Bruno'nun tek kaş "take"i | Bölüm 1 | Bir bölümde iki kaşı birden kalkar: gerçek bir felaket işareti |
+| Krank'ın yeni kabuğu | Bölüm 1 | Her bölüm farklı bir hurda |
+| Tombul bir yere düşer | Bölüm 2 | Kar yığını, lagün, pankek yığını |
+| Dev Bruno minik Zip'in arkasına saklanır | Bölüm 4 | Bölüm 9'da tekrar; Bölüm 10'da ilk kez Zip, Bruno'nun arkasına saklanmaz, önüne geçer |
+| Minnoş'un utangaç iyiliği | Bölüm 1 | Bölüm 8'de kumandayı kurtarır |
