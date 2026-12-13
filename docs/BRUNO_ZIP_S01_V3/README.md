@@ -6,4 +6,28 @@
 | `01_Senaryo_E01-E05_V3.md` | E01–E05, part part ve sahne sahne (9 part × 3 sahne) |
 | `02_Senaryo_E06-E10_V3.md` | E06–E10 (E10: 10 part) |
 
-V2 (`../BRUNO_ZIP_S01_V2/`) ve V1 belgeleri değiştirilmedi. Sonraki adım: V3 üretim paketleri (HappyWan prompt'ları).
+## Üretim paketleri (V3, E04–E10)
+
+E01–E03 V2 olarak yayımlandı; V3 E04'ten başlar.
+
+| Bölüm | Paket | Süre | Part |
+|---|---|---|---|
+| E04 Minik Misafir | `PAKETLER/S01E04_MINIK_MISAFIR_Uretim_Paketi_V3.md` | 4:35 | 9 |
+| E05 Tertip Robotu | `PAKETLER/S01E05_TERTIP_ROBOTU_Uretim_Paketi_V3.md` | 4:35 | 9 |
+| E06 Mıknatıs Günü | `PAKETLER/S01E06_MIKNATIS_GUNU_Uretim_Paketi_V3.md` | 4:35 | 9 |
+| E07 Lagün Kahramanı | `PAKETLER/S01E07_LAGUN_KAHRAMANI_Uretim_Paketi_V3.md` | 4:35 | 9 |
+| E08 Duraklat | `PAKETLER/S01E08_DURAKLAT_Uretim_Paketi_V3.md` | 4:35 | 9 |
+| E09 Gece Hayaleti | `PAKETLER/S01E09_GECE_HAYALETI_Uretim_Paketi_V3.md` | 4:35 | 9 |
+| E10 Spiral | `PAKETLER/S01E10_SPIRAL_Uretim_Paketi_V3.md` | 5:05 | 10 |
+
+Her paket şu bölümlerden oluşur:
+- Özet.
+- Yeni unsurlar ve referanslar.
+- Sahne listesi.
+- Keyframe'ler.
+- HappyWan prompt'ları: part başına 3 sahne, zamanlı vuruşlar, STORY satırı, yalnız ASCII, filtre güvenli kelimeler.
+- CapCut efektleri.
+- YouTube paketi.
+- Süreklilik kontrol listesi.
+
+V2 (`../BRUNO_ZIP_S01_V2/`) ve V1 belgeleri değiştirilmedi.
