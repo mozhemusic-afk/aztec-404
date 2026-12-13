@@ -175,20 +175,31 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ```
 
 ### PART 2 · 00:30–01:00
+**Onaylı keyframe'lerle güncel sürüm.** Görsel sırası bu part için farklıdır: karakter sayfaları yerine onaylı keyframe'ler referans verilir.
+
+| Görsel | İçerik | Çekim |
+|---|---|---|
+| Image 1 (ilk kare) | KF06 · Bruno hamakta, kar tanecikleri | 1 |
+| Image 2 | KF07 · Tipi, ortada kule | 2 |
+| Image 3 | KF08 · Donmuş şelale | 3 |
+| Image 4 | KF09 · Martılar buzda | 4 |
+| Image 5 | KF10 · Zip kulede asılı | 5 (ikinci yarı) |
+| Image 6 | Bruno buz kalıbında, mutlu yüzle donmuş (KF01'den türetilebilir) | 5 (ilk yarı) |
+
 ```
-OVERALL: Premium stylized 3D animated series, soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes. A tiny tropical island turning into a snowy wonderland. Silent slapstick comedy. 16:9, characters and key action in the central third of the frame. Five shots with hard cuts. Snow is soft and fluffy, ice is clear white-blue; only the brass spiral glows turquoise.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, huge round belly, yellow headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height (scale as Image 3). Three seagulls (Image 5): Gak tall and smug, Tombul round and chubby, Minnoş small, fluffy and shy. The ice-cream maker (Image 6), bolted on the yellow propeller. Minik: Bruno's tiny bonsai. Place: the shipwreck house of Image 4.
-SHOT 1 [00-06s] Medium static, Bruno's veranda: a cool breeze with tiny sparkling snowflakes drifts in; Bruno closes his eyes in bliss in his hammock; beside him Minik's leaves perk up. Music: relieved island theme with sleigh bells. Sound: soft breeze, tinkling. Voice: Bruno's long relieved "aaah".
+OVERALL: Premium stylized 3D animated comedy: soft rounded forms, tactile fur with rim light, big expressive eyes, crisp snow and ice. A tropical island hit by a cartoon blizzard. 16:9, locked-off cinematic framing, key action in the central third. Five shots joined by hard cuts; each shot matches its reference image. Snow is soft and fluffy, ice is clear white-blue; only the brass spiral glows turquoise.
+CAST: Bruno (Image 1): a big gentle brown gorilla, silver-grey fur mantle on his shoulders, huge round belly, yellow headband with fluttering ties. Zip (Image 5): a tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead. The gulls (Image 4): Gak tall and smug with half-closed eyes; Minnoş small, fluffy and shy; Tombul round and chubby. Minik: the bonsai in an orange pot on the railing.
+SHOT 1 [00-06s] Image 1, opening frame. Locked-off, symmetrical. 0-2s: tiny snowflakes drift in on a cool breeze; Bruno, eyes closed, arms spread in the yellow hammock, smiles wider; his headband ties flutter. 2-4s: a snowflake lands on his nose; he wiggles it and lets out a long blissful sigh, belly rising and sinking. 4-6s: Minik's leaves perk up; the flakes thicken, a hint of what's coming. Music: relieved island theme on ukulele with soft sleigh bells. Sound: light breeze, hammock creak. Voice: Bruno's long relieved "aaah".
 HARD CUT.
-SHOT 2 [06-12s] Wide low angle, the windmill tower in the center: the spiral glows, the propeller spins faster and faster, a cartoon blizzard sweeps the island; palm trees on both sides vanish under snow. Music: a big stormy orchestral swell with a wordless choir. Sound: glassy chime, howling wind.
+SHOT 2 [06-12s] Image 2. Low angle from deep snow, the windmill tower dead center: the turquoise spiral at the propeller hub flares; the yellow propeller accelerates into a blur and blasts spiralling snow across the sky; palms bend, icicles grow on the turquoise roof. Music: a big stormy orchestral swell with a wordless choir. Sound: a glassy chime, wind rising to a howl.
 HARD CUT.
-SHOT 3 [12-18s] Medium static on the waterfall over black rocks: the water freezes mid-fall into a glassy ice curtain; droplets hang frozen in the air. Music: one deep timpani hit and a glassy freezing glissando, then silence. Sound: rushing water turning to a long creak, then silence.
+SHOT 3 [12-18s] Image 3. Static medium shot of the waterfall between snowy black rocks, red hibiscus in the left foreground. 0-2s: water still pours. 2-4s: frost races down from the top and the water freezes mid-fall into a glassy curtain. 4-6s: four last droplets stop in mid-air and hang perfectly still. Music: one deep timpani hit, a glassy freezing glissando, then total silence. Sound: rushing water, a long crackle, silence, one tiny "tink".
 HARD CUT.
-SHOT 4 [18-24s] Wide over the frozen lagoon: the three gulls skid across the ice like clumsy skaters, wings flapping; Tombul face-plants into a snowbank and only his tail sticks out. Music: a comic oom-pah ice-skating waltz ending on a soft poof. Sound: skidding, snow poof. Voice: gull squawks, Tombul's muffled honk.
+SHOT 4 [18-24s] Image 4. Wide static over the frozen lagoon: Gak belly-slides into frame, smug grin never changing; Minnoş does a perfect little pirouette on one foot, wings open, delighted; Tombul spins past out of control and plunges headfirst into the snowbank on the right; only his tail feathers stick out and wiggle. Music: comic oom-pah ice-skating waltz ending on a soft "poof". Sound: skidding, snow poof. Voice: Gak's smug honk, Minnoş's peep, Tombul's muffled honk.
 HARD CUT.
-SHOT 5 [24-30s] [24-27s] Bruno's veranda: Bruno freezes solid in his hammock in a block of ice. HARD CUT. [27-30s] Low angle up the icy tower: Zip slips and dangles from a crossbar by one paw; the glowing spiral crank is just out of his reach. Music: a tense string tremolo. Sound: ice crunch, wind. Voice: Zip's worried short squeaks.
+SHOT 5 [24-30s] [24-27s] Bruno's veranda in the blizzard: in an instant Bruno and the hammock freeze solid inside a clear ice block, his blissful smile locked in place (Image 6). HARD CUT. [27-30s] Image 5. Low dutch angle up the icy rusted lattice tower: Zip dangles from a frozen crossbar by one paw, legs kicking, eyes wide; he stretches his other paw toward the glowing spiral crank on top of the wooden ice-cream bucket, just out of reach; his fingers slip one by one. Music: a tense string tremolo held on an unresolved note. Sound: ice crunch, creaking metal, howling wind. Voice: Zip's panicked short squeaks.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
-CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; no on-screen text, subtitles, logos or watermark; no extra characters.
+CONSTRAINTS: hard cuts only; keep characters, fur colours and sets identical to the reference images; no words, no speech, no singing lyrics; no on-screen text, subtitles, logos or watermark; no extra characters.
 ```
 
 ### PART 3 · 01:00–01:30
