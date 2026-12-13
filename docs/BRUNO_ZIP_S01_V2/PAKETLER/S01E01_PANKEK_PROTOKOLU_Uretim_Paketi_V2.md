@@ -166,14 +166,14 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 3 · 01:04–01:34
 ```
 OVERALL: Premium stylized 3D animated comedy series: soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes, warm tropical light with turquoise shadows. Silent slapstick, no dialogue. 16:9, key action in the central third. Pancake batter and pancakes everywhere. 6 shots joined by hard cuts. Turquoise light only from the brass spiral parts. In wide exteriors a faint dormant volcano on the far horizon, no smoke.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, a tiny white apron, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). The gulls (Image 5): Gak tall and smug with half-closed eyes; Tombul round and chubby, always chewing; Minnoş the smallest, fluffy and shy. Minik: Bruno's tiny bonsai in a coral-orange pot, three round leaf puffs. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The pancake launcher (Image 6): an old green tennis-ball launcher with a brass spiral gear on its side, fed by a bicycle generator.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, a tiny white apron, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). Three seagulls (Image 5): the tall gull, tall and smug with half-closed eyes; the chubby gull, round and always chewing; the little gull, the smallest, fluffy and shy. Minik: Bruno's tiny bonsai in a coral-orange pot, three round leaf puffs. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The pancake launcher (Image 6): an old green tennis-ball launcher with a brass spiral gear on its side, fed by a bicycle generator.
 SHOT 1 [00-05s] Wide. Faster. Pancakes fly across the veranda and splat onto the hull, the porthole, the pan wall. Bruno pedals in panic. Music: fast galloping chase with brass stabs.
 HARD CUT.
 SHOT 2 [05-09s] Close. Zip slams the stop switch. It snaps off in his paw. The spiral gear glows brighter. Zip stares at the broken switch. Music: a sudden stop, then a timpani rumble.
 HARD CUT.
 SHOT 3 [09-14s] Two-shot. Bruno lifts his feet off the pedals. The machine speeds up anyway, shaking and roaring at turbo speed. Bruno and Zip look at each other. Music: the chase theme accelerates into a frantic turbo version.
 HARD CUT.
-SHOT 4 [14-20s] High wide. Pancakes shoot off the veranda like frisbees over the lagoon. The gull gang swoops in: Gak hoards a stack, Tombul swallows one whole, Minnoş flies one back, drops it on Bruno's plate and flees, shy. Music: a swooping comic waltz with honking brass.
+SHOT 4 [14-20s] High wide. Pancakes shoot off the veranda like frisbees over the lagoon. The three seagulls swoops in: The tall gull hoards a stack, the chubby gull gulps one down whole, the little gull flies one back, drops it on Bruno's plate and flees, shy. Music: a swooping comic waltz with honking brass.
 HARD CUT.
 SHOT 5 [20-24s] Low. A pancake spins straight toward Minik on the railing shelf. Music: a single high suspended string note, then music stops abruptly.
 HARD CUT.
@@ -224,8 +224,8 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 **3.4 · ayrı 9:16 yedek klip (6 sn, HappyWan, 9:16, ses açık):**
 ```
 OVERALL: Premium stylized 3D animated comedy, vertical 9:16, low angle from the lagoon looking up at the ship-hull house in bright morning light. One continuous shot, no cuts.
-CAST: Bruno (Image 1), Zip (Image 2), the gulls (Image 5): Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Place (Image 4). First frame: V1 KF11-V.
-SHOT 1 [00-06s] Pancakes shoot upward off the veranda like frisbees. In the upper half Gak catches a stack, Tombul swallows one whole; in the center Minnoş glides down carefully with one pancake, drops it on Bruno's plate at the bottom of the frame and flees, shy. Music: a swooping comic waltz with honking brass. Sound: whooshes, gull honks, a soft plop. Voice: Bruno's surprised grunt.
+CAST: Bruno (Image 1), Zip (Image 2), the gulls (Image 5): The tall gull tall and smug, the chubby gull round and chewing, the little gull small and shy. Place (Image 4). First frame: V1 KF11-V.
+SHOT 1 [00-06s] Pancakes shoot upward off the veranda like frisbees. In the upper half the tall gull catches a stack, the chubby gull gulps one down whole; in the center the little gull glides down carefully with one pancake, drops it on Bruno's plate at the bottom of the frame and flees, shy. Music: a swooping comic waltz with honking brass. Sound: whooshes, gull honks, a soft plop. Voice: Bruno's surprised grunt.
 CONSTRAINTS: keep every character identical to the references; no text, no speech; no extra characters.
 ```
 

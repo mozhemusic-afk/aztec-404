@@ -22,7 +22,7 @@
 
 ## B · Yeni unsurlar ve referans sayfaları
 
-**Bölüm objesi · R3 Gramofon borusu + yastık kılıfı torba:** Pirinç gramofon borusu; ağız kenarında turkuaz spiral halka. Ses, borunun içine turkuaz halkalar olarak çekilir. 2.1'de Bruno dar ucuna çizgili bir yastık kılıfını düzgün bir fiyonkla bağlar: ses torbası. Torba 2.6'da balon gibi şişer, 3.2'de patlar.
+**Bölüm objesi · R3 Gramofon borusu + yastık kılıfı torba:** Pirinç gramofon borusu; ağız kenarında turkuaz spiral halka. Ses, borunun içine turkuaz halkalar olarak akar. 2.1'de Bruno dar ucuna çizgili bir yastık kılıfını düzgün bir fiyonkla bağlar: ses torbası. Torba 2.6'da balon gibi şişer, 3.2'de patlar.
 
 **Çoraplı çekiç:** Zip'in çekicinin başına geçirilmiş mavi-beyaz çizgili çorap. Sonraki bölümlerde Zip'in sessiz çekici olarak kalır.
 
@@ -30,12 +30,12 @@
 
 **Prompt tanımı (EN):**
 ```
-THE SOUND HORN: a brass gramophone horn with a turquoise glowing spiral ring around its wide rim; sounds are sucked into it as small turquoise rings. THE SOUND BAG: a striped pillowcase tied neatly with a bow over the horn's narrow end; it can bulge up like a balloon. THE SOCK HAMMER: Zip's small hammer with a blue-and-white striped sock pulled over its head.
+THE SOUND HORN: a brass gramophone horn with a turquoise glowing spiral ring around its wide rim; sounds flow into it as small turquoise rings. THE SOUND BAG: a striped pillowcase fastened neatly with a bow over the horn's narrow end; it can puff up like a balloon. THE SOCK HAMMER: Zip's small hammer with a blue-and-white striped sock pulled over its head.
 ```
 
 **R3 · Prop sayfası (ChatGPT görsel)** · referans: D7 prop sayfası
 ```
-3D animation prop design sheet, 16:9, clean warm off-white background, matching the attached sheets' style and lighting. Evenly spaced: THE SOUND HORN alone, with small turquoise rings flowing into its mouth; THE SOUND HORN with THE SOUND BAG tied on, flat; the same bag bulging up like a huge balloon; the burst bag in tatters; the brass spiral ring alone; THE SOCK HAMMER; [KRANK] in a white porcelain teacup. [NEGATIVE]
+3D animation prop design sheet, 16:9, clean warm off-white background, matching the attached sheets' style and lighting. Evenly spaced: THE SOUND HORN alone, with small turquoise rings flowing into its mouth; THE SOUND HORN with THE SOUND BAG fastened on, flat; the same bag puffed up like a huge balloon; the popped bag hanging loose; the brass spiral ring alone; THE SOCK HAMMER; [KRANK] in a white porcelain teacup. [NEGATIVE]
 ```
 
 ---
@@ -51,10 +51,10 @@ Aksiyon metni V2.0 senaryosundan aynen alınmıştır (EN). Dikey: **O** orta ·
 | 1.2 | 00:11–00:15 | 4s | CU BRUNO | A gull squawks — his eyelid twitches. A wave crashes — twitch. | soft harp interrupted by a loud gull squawk and a crashing wave | O |
 | 1.3 | 00:15–00:19 | 4s | INT. WORKSHOP, MEDIUM | ZIP hammers happily on a project. BANG. BANG. BANG. | bouncy hammering rhythm on xylophone and woodblock | O |
 | 1.4 | 00:19–00:23 | 4s | CU BRUNO | Both eyes snap open. He sits up with a long, tired sigh. | a tired bassoon sigh | O |
-| 1.5 | 00:23–00:29 | 6s | LOW, ZIP EYE LEVEL | On the bench, today's open crate: a brass gramophone horn with a spiral ring. Zip chirps into it; the chirp is sucked in as turquoise rings and vanishes. He shrugs, puts it aside, and goes back to hammering. | a curious celesta that is sucked away into silence | O |
+| 1.5 | 00:23–00:29 | 6s | LOW, ZIP EYE LEVEL | On the bench, today's open crate: a brass gramophone horn with a spiral ring. Zip chirps into it; the chirp is sucked in as turquoise rings and vanishes. He shrugs, puts it aside, and goes back to hammering. | a curious celesta that fades into silence | O |
 | 1.6 | 00:29–00:35 | 6s | MEDIUM, DOORWAY | Bruno squeezes into the doorway, far too big for it. He sees the horn swallow a hammer bang. One eyebrow rises. For once, the idea is his. | a slow sly pizzicato, an idea dawning | O |
 | **P2** | 00:35–01:05 | 30s | |  | | |
-| 2.1 | 00:35–00:41 | 6s | MEDIUM | Bruno, neat as ever, ties a pillowcase over the horn's narrow end with a tidy bow: a sound bag. He aims it at the GULL GANG on the railing. Their squawks are sucked away; beaks open and close without a sound. | a sneaky low clarinet that fades out as the squawks are swallowed | O |
+| 2.1 | 00:35–00:41 | 6s | MEDIUM | Bruno, neat as ever, ties a pillowcase over the horn's narrow end with a tidy bow: a sound bag. He aims it at the GULL GANG on the railing. Their squawks are sucked away; beaks open and close without a sound. | a sneaky low clarinet that fades out | O |
 | 2.2 | 00:41–00:46 | 5s | WIDE | He sweeps the horn across the island: a wave crashes in silence. The wind dies. KRANK rattles past in his teacup shell — the rattle is swallowed too. Total silence. | total silence: no music, no sound effects at all | T |
 | 2.3 | 00:46–00:51 | 5s | TWO-SHOT | Zip runs out, hammer in hand. He bangs: no sound. He chirps: no sound. He stares at his own mouth. Bruno, sleepy and smiling, lies back down. | total silence: no music, no sound effects at all | O |
 | 2.4 | 00:51–00:56 | 5s | MEDIUM, ZIP ALONE | Zip on the stairs tries his whistle: silent. Taps a pan: silent. He sits down and hugs his knees. Alone in the quiet. | total silence: no music, no sound effects at all | O |
@@ -76,7 +76,7 @@ Aksiyon metni V2.0 senaryosundan aynen alınmıştır (EN). Dikey: **O** orta ·
 
 **KF-HOOK · Sessiz ada (2.2'den · sessiz)**
 ```
-Wide shot of the island from the veranda of [GEMI-EV]: [BRUNO], sleepy, sweeps THE SOUND HORN with THE SOUND BAG across the lagoon like a vacuum; a big wave crashes on the beach with spray frozen in air, small turquoise rings flowing from the wave into the horn; palm trees perfectly still. A faint dormant volcano on the far horizon, no smoke.
+Wide shot of the island from the veranda of [GEMI-EV]: [BRUNO], sleepy, sweeps THE SOUND HORN with THE SOUND BAG across the lagoon like a vacuum; a big wave breaks on the beach, small turquoise rings flowing from the wave into the horn; palm trees perfectly still. A faint dormant volcano on the far horizon, no smoke.
 ```
 
 **KF-P1 · Hamak · ninni**
@@ -86,12 +86,12 @@ Medium shot on Bruno's veranda of [GEMI-EV], soft late-morning light. [BRUNO] se
 
 **KF-P2 · Ses torbası · martılar susar**
 ```
-Medium shot on the veranda: [BRUNO] holds THE SOUND HORN with THE SOUND BAG tied neatly to its end, aimed at [GULLS] on the railing; their beaks are wide open but small turquoise rings stream out of their beaks into the horn. Bruno's face sly and pleased.
+Medium shot on the veranda: [BRUNO] holds THE SOUND HORN with THE SOUND BAG fastened neatly to its end, aimed at [GULLS] on the railing; their beaks open with small turquoise rings floating from them into the horn. Bruno's face sly and pleased.
 ```
 
 **KF-P3 · Kılıf şişmiş · patlamadan önce**
 ```
-Close shot on the veranda deck: THE SOUND BAG bulging like a giant balloon, churning inside, lifting THE SOUND HORN off the deck; [KRANK] in his teacup in the foreground, frozen mid-step; [BRUNO] asleep in the hammock behind.
+Close shot on the veranda deck: THE SOUND BAG puffed up like a giant balloon, lifting THE SOUND HORN off the deck; [KRANK] in his teacup in the foreground, frozen mid-step; [BRUNO] asleep in the hammock behind.
 ```
 
 **KF-LULL · İkili ninni (3.5)**
@@ -119,18 +119,18 @@ Medium shot inside the workshop: [ZIP] taps softly with THE SOCK HAMMER; on the 
 ### PART 1 · 00:05–00:35
 ```
 OVERALL: Premium stylized 3D animated comedy series: soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes, warm tropical light with turquoise shadows. Silent slapstick, no dialogue. 16:9, key action in the central third. 6 shots joined by hard cuts. Turquoise light only from the brass spiral parts. In wide exteriors a faint dormant volcano on the far horizon, no smoke.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). The gulls (Image 5): Gak tall and smug with half-closed eyes; Tombul round and chubby, always chewing; Minnoş the smallest, fluffy and shy. Minik: Bruno's tiny bonsai in a coral-orange pot, three round leaf puffs and one new bright leaf. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The sound horn (Image 6): a brass gramophone horn with a turquoise spiral ring around its rim; later a striped pillowcase is tied over its narrow end as a bag.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). Three seagulls (Image 5): the tall gull, tall and smug with half-closed eyes; the chubby gull, round and always chewing; the little gull, the smallest, fluffy and shy. Minik: Bruno's tiny bonsai in a coral-orange pot, three round leaf puffs and one new bright leaf. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The sound horn (Image 6): a brass gramophone horn with a turquoise spiral ring around its rim; later a striped pillowcase is fastened over its narrow end as a bag.
 SHOT 1 [00-06s] Medium. Bruno settles into his hammock. Minik, with her new leaf, on the shelf. Eyes close. Music: the score drops to a very soft sustained pad, no melody, leaving room.
 HARD CUT.
 SHOT 2 [06-10s] Close-up Bruno. A gull squawks, his eyelid twitches. A wave crashes, twitch. Music: soft harp interrupted by a loud gull squawk and a crashing wave.
 HARD CUT.
-SHOT 3 [10-14s] Interior workshop, medium. Zip hammers happily on a project: loud bangs, again and again. Music: bouncy hammering rhythm on xylophone and woodblock.
+SHOT 3 [10-14s] Interior workshop, medium. Inside the workshop, Zip happily knocks on a gadget with his little hammer, again and again. Music: bouncy hammering rhythm on xylophone and woodblock.
 HARD CUT.
 SHOT 4 [14-18s] Close-up Bruno. Both eyes snap open. He sits up with a long, tired sigh. Music: a tired bassoon sigh.
 HARD CUT.
-SHOT 5 [18-24s] Low, Zip eye level. On the bench, today's open crate: a brass gramophone horn with a spiral ring. Zip chirps into it; the chirp is sucked in as turquoise rings and vanishes. He shrugs, puts it aside, and goes back to hammering. Music: a curious celesta that is sucked away into silence.
+SHOT 5 [18-24s] Low, Zip eye level. On the bench, today's open crate: a brass gramophone horn with a spiral ring. Zip chirps into it; the chirp flows into the horn as small turquoise rings and disappears. He shrugs, puts it aside and goes back to hammering. Music: a curious celesta that fades into silence.
 HARD CUT.
-SHOT 6 [24-30s] Medium, doorway. Bruno squeezes into the doorway, far too big for it. He sees the horn swallow a hammer bang. One eyebrow rises. For once, the idea is his. Music: a slow sly pizzicato, an idea dawning.
+SHOT 6 [24-30s] Medium, doorway. Bruno peeks in through the workshop doorway, far too big for it. He sees the horn catch the sound of a hammer knock as turquoise rings. One eyebrow rises. For once, the idea is his. Music: a slow sly pizzicato, an idea dawning.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
 CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; chalk drawings are pictures only; no on-screen text, numbers, subtitles, logos or watermark; no extra characters.
 ```
@@ -138,18 +138,18 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 2 · 00:35–01:05
 ```
 OVERALL: Premium stylized 3D animated comedy series: soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes, warm tropical light with turquoise shadows. Silent slapstick, no dialogue. 16:9, key action in the central third. 6 shots joined by hard cuts. Turquoise light only from the brass spiral parts. In wide exteriors a faint dormant volcano on the far horizon, no smoke.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). Krank (Image 5): a grumpy little coral-orange hermit crab with one oversized claw and stalk eyes, living in a white porcelain teacup instead of a shell. The gulls (Image 5): Gak tall and smug with half-closed eyes; Tombul round and chubby, always chewing; Minnoş the smallest, fluffy and shy. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The sound horn (Image 6): a brass gramophone horn with a turquoise spiral ring around its rim; later a striped pillowcase is tied over its narrow end as a bag.
-SHOT 1 [00-06s] Medium. Bruno, neat as ever, ties a pillowcase over the horn's narrow end with a tidy bow: a sound bag. He aims it at the gull gang on the railing. Their squawks are sucked away; beaks open and close without a sound. Music: a sneaky low clarinet that fades out as the squawks are swallowed.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). Krank (Image 5): a grumpy little coral-orange hermit crab with one oversized claw and stalk eyes, living in a white porcelain teacup instead of a shell. Three seagulls (Image 5): the tall gull, tall and smug with half-closed eyes; the chubby gull, round and always chewing; the little gull, the smallest, fluffy and shy. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The sound horn (Image 6): a brass gramophone horn with a turquoise spiral ring around its rim; later a striped pillowcase is fastened over its narrow end as a bag.
+SHOT 1 [00-06s] Medium. Bruno, neat as ever, fastens a striped pillowcase over the horn's narrow end with a tidy bow: a sound bag. He points it at the three seagulls on the railing. Their squawks flow into the horn as turquoise rings; their beaks open and close without a sound. Music: a sneaky low clarinet that fades out.
 HARD CUT.
-SHOT 2 [06-11s] Wide. He sweeps the horn across the island: a wave crashes without any sound. The wind dies. Krank rattles past in his teacup shell; the rattle is swallowed too. Total silence. Music: total silence: no music, no sound effects at all.
+SHOT 2 [06-11s] Wide. He sweeps the horn across the island: a wave breaks without any sound. The wind stops. Krank walks past in his teacup; not a sound. Everything is quiet. Music: total silence: no music, no sound effects at all.
 HARD CUT.
-SHOT 3 [11-16s] Two-shot. Zip runs out, hammer in hand. He bangs: no sound. He chirps: no sound. He stares at his own mouth. Bruno, sleepy and smiling, lies back down. Music: total silence: no music, no sound effects at all.
+SHOT 3 [11-16s] Two-shot. Zip runs out with his hammer and knocks on the railing: no sound. He chirps: no sound. He stares at his own paws, puzzled. Bruno, sleepy and smiling, settles back into the hammock. Music: total silence: no music, no sound effects at all.
 HARD CUT.
-SHOT 4 [16-21s] Medium, Zip alone. Zip on the stairs tries his whistle: silent. Taps a pan: silent. He sits down and hugs his knees. Alone in the quiet. Music: total silence: no music, no sound effects at all.
+SHOT 4 [16-21s] Medium, Zip alone. Zip sits on the stairs and tries his whistle: silent. Taps a pan: silent. He hugs his knees. Alone in the quiet. Music: total silence: no music, no sound effects at all.
 HARD CUT.
-SHOT 5 [21-25s] Insert, jar. Insert: the two brass parts in the glass jar glow softly. Faint turquoise rings from the horn reach toward the jar and fade. Music: total silence: no music, no sound effects at all.
+SHOT 5 [21-25s] Insert, jar. Close-up: the two brass parts in the glass jar glow softly. Faint turquoise rings from the horn drift toward the jar and fade. Music: total silence: no music, no sound effects at all.
 HARD CUT.
-SHOT 6 [25-30s] Medium. Bruno snores silently; the snores are sucked into the bag. The pillowcase bulges like a balloon, sounds churning inside, and lifts the horn off the deck. Music: total silence: no music, no sound effects at all.
+SHOT 6 [25-30s] Medium. Bruno sleeps peacefully; his snores flow into the horn as turquoise rings. The pillowcase slowly puffs up like a big balloon and lifts the horn off the deck. Music: total silence: no music, no sound effects at all.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. This whole part is silent: no score, no sound effects, no voices; only the first shot has a faint clarinet that fades away.
 CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; chalk drawings are pictures only; no on-screen text, numbers, subtitles, logos or watermark; no extra characters.
 ```
@@ -157,69 +157,21 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 3 · 01:05–01:35
 ```
 OVERALL: Premium stylized 3D animated comedy series: soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes, warm tropical light with turquoise shadows. Silent slapstick, no dialogue. 16:9, key action in the central third. 6 shots joined by hard cuts. Turquoise light only from the brass spiral parts. In wide exteriors a faint dormant volcano on the far horizon, no smoke.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). Krank (Image 5): a grumpy little coral-orange hermit crab with one oversized claw and stalk eyes, living in a white porcelain teacup instead of a shell. The gulls (Image 5): Gak tall and smug with half-closed eyes; Tombul round and chubby, always chewing; Minnoş the smallest, fluffy and shy. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The sound horn (Image 6): a brass gramophone horn with a turquoise spiral ring around its rim; later a striped pillowcase is tied over its narrow end as a bag.
-SHOT 1 [00-04s] Close. Krank's teacup gives one tiny clink. It's swallowed. The bag trembles. Music: total silence, one tiny tension.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). Krank (Image 5): a grumpy little coral-orange hermit crab with one oversized claw and stalk eyes, living in a white porcelain teacup instead of a shell. Three seagulls (Image 5): the tall gull, tall and smug with half-closed eyes; the chubby gull, round and always chewing; the little gull, the smallest, fluffy and shy. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The sound horn (Image 6): a brass gramophone horn with a turquoise spiral ring around its rim; later a striped pillowcase is fastened over its narrow end as a bag.
+SHOT 1 [00-04s] Close. Krank's teacup gives one tiny clink; it flows into the horn. The puffed-up pillowcase wobbles. Music: total silence, one tiny tension.
 HARD CUT.
-SHOT 2 [04-09s] Wide. The bag bursts. Every sound comes out at once, a visible shockwave. The gulls tumble backward; Tombul lands in the lagoon; palm trees bend flat. The spiral ring pings off the horn into the sand. Music: a huge orchestral blast, every instrument at once, then a timpani roll.
+SHOT 2 [04-09s] Wide. The pillowcase pops open: every collected sound comes out at once as a big cartoon gust of wind. The seagulls tumble backward; the round one splashes into the lagoon; palm trees bend. The brass spiral ring pops off the horn into the sand. Music: a huge orchestral blast, every instrument at once, then a timpani roll.
 HARD CUT.
-SHOT 3 [09-13s] Medium. Bruno is launched out of the hammock and lands on the stairs, every hair of his fur standing straight out. Music: a comic boing and a trombone slide.
+SHOT 3 [09-13s] Medium. Bruno bounces out of the hammock and lands softly on the stairs, all his fur standing straight out like a puffball. Music: a comic boing and a trombone slide.
 HARD CUT.
-SHOT 4 [13-18s] Medium close-up Bruno. He tries to lie back down. Eyes wide open. Twitching. He can't sleep now. Music: a nervous twitching pizzicato.
+SHOT 4 [13-18s] Medium close-up Bruno. He settles down again. Eyes wide open. Twitching. He cannot fall asleep now. Music: a nervous twitching pizzicato.
 HARD CUT.
-SHOT 5 [18-24s] Two-shot, soft light. Soft light. Zip sits down beside Bruno and, for the first time, hums softly with his eyes closed, high and wobbly. Bruno's fur slowly settles. He leans his head back and joins in, low. Music: the score drops to a very soft sustained pad, no melody, leaving room.
+SHOT 5 [18-24s] Two-shot, soft light. Soft golden light. Zip sits down beside Bruno and, for the first time, hums softly with his eyes closed, high and wobbly. Bruno's fur slowly settles and he relaxes, calm. Music: the score drops to a very soft sustained pad, no melody, leaving room.
 HARD CUT.
-SHOT 6 [24-30s] Medium, porthole in background. Zip pulls a striped sock over his hammer head and taps: tok, tok. Through the porthole, Bruno sleeps peacefully to the soft rhythm. Krank delivers the spiral ring in his teacup. Zip drops it into the jar. Clink. Three parts slide to the center. Music: a soft woodblock rhythm, tok tok, under a warm harp.
+SHOT 6 [24-30s] Medium, porthole in background. Zip pulls a striped sock over his hammer and taps gently: tok, tok. Through the round window, Bruno sleeps peacefully. Krank brings the brass spiral ring in his teacup. Zip drops it into the glass jar. Three parts slide to the center. Music: a soft woodblock rhythm, tok tok, under a warm harp.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
 CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; chalk drawings are pictures only; no on-screen text, numbers, subtitles, logos or watermark; no extra characters.
 ```
-
-### KISA SÜRÜM · HappyWan hata verirse bunları kullan
-
-Aynı çekimler, sadeleştirilmiş metin. Değişiklikler:
-- Her prompt yaklaşık 1.500–1.700 karakter.
-- Yalnız İngilizce ASCII karakter kullanıldı ("Minnoş" yerine "Minnos").
-- Part 2'deki çelişkili ses talimatı kaldırıldı ("lively score" ile "total silence" bir aradaydı).
-- Güvenlik filtresine takılabilecek kelimeler yumuşatıldı: "sucked", "bursts", "shockwave", "launched" yerine daha yumuşak ifadeler.
-
-Görseller aynı: Image 1 Bruno · Image 2 Zip · Image 3 ölçek · Image 4 Gemi-Ev · Image 5 Krank ve martılar · Image 6 R3 boru.
-
-**PART 1 · kısa**
-```
-Stylized 3D animated family comedy, soft rounded shapes, fluffy fur, big expressive eyes, warm tropical light. No dialogue. 16:9. Six shots with hard cuts.
-CAST: Bruno (Image 1), a big gentle dark gorilla with a yellow headband. Zip (Image 2), a tiny grey raccoon inventor with orange goggles on his forehead, only knee-high to Bruno (Image 3). Place: the ship-hull house with an orange workshop (Image 4). Prop: a brass gramophone horn with a turquoise spiral ring (Image 6).
-SHOT 1 [00-06s] Medium. Bruno settles into his yellow hammock on the veranda; a little bonsai in an orange pot sits on the shelf. His eyes close. Music: very soft calm pad.
-SHOT 2 [06-10s] Close-up on Bruno. A gull squawks; his eyelid twitches. A wave crashes; twitch. Sound: gull squawk, wave crash.
-SHOT 3 [10-14s] Inside the workshop. Zip hammers happily on a gadget, again and again. Music: bouncy xylophone. Sound: loud hammer bangs.
-SHOT 4 [14-18s] Close-up on Bruno. Both eyes snap open. He sits up with a long tired sigh.
-SHOT 5 [18-24s] Low angle in the workshop. An open wooden crate holds the brass horn. Zip chirps into it; his chirp flows into the horn as small turquoise rings and disappears. He shrugs and goes back to hammering. Music: curious celesta that fades out.
-SHOT 6 [24-30s] Medium. Bruno peeks in through the workshop doorway, far too big for it. He sees the horn swallow a hammer bang. One eyebrow rises: an idea. Music: sly pizzicato.
-Cartoon music and sound effects. Bruno only grunts and sighs, Zip only chirps. No words, no on-screen text, no extra characters.
-```
-
-**PART 2 · kısa (sessiz part)**
-```
-Stylized 3D animated family comedy, soft rounded shapes, fluffy fur, big expressive eyes, warm tropical light. No dialogue. 16:9. Six shots with hard cuts.
-CAST: Bruno (Image 1), a big gentle dark gorilla with a yellow headband. Zip (Image 2), a tiny grey raccoon inventor with orange goggles, only knee-high to Bruno (Image 3). Three cartoon seagulls (Image 5). Krank (Image 5), a small orange hermit crab living in a white teacup. Place: the ship-hull house (Image 4). Prop: a brass horn with a turquoise spiral ring and a striped pillowcase tied to its narrow end (Image 6).
-SHOT 1 [00-06s] Medium. Bruno ties a striped pillowcase to the end of the horn with a neat bow and points it at three seagulls on the railing. Their beaks open and close but no sound comes out. Music: a quiet clarinet that fades away.
-SHOT 2 [06-11s] Wide. Bruno sweeps the horn across the beach: a wave breaks without a sound; the palm trees go still; Krank walks past in his teacup.
-SHOT 3 [11-16s] Two-shot. Zip runs out and bangs his hammer: no sound. He chirps: no sound. He stares at his own mouth. Bruno lies back down, smiling sleepily.
-SHOT 4 [16-21s] Medium. Zip sits alone on the stairs, taps a pan, then hugs his knees, lonely.
-SHOT 5 [21-25s] Close-up of a glass jar on a shelf: two small brass parts inside glow softly turquoise.
-SHOT 6 [25-30s] Medium. Bruno sleeps in the hammock. The pillowcase slowly puffs up like a big balloon and lifts the horn off the floor.
-Very quiet part: almost no music, almost no sound, only soft ambience. No words, no on-screen text, no extra characters.
-```
-
-**PART 3 · kısa**
-```
-Stylized 3D animated family comedy, soft rounded shapes, fluffy fur, big expressive eyes, warm tropical light. No dialogue. 16:9. Six shots with hard cuts.
-CAST: Bruno (Image 1), a big gentle dark gorilla with a yellow headband. Zip (Image 2), a tiny grey raccoon inventor with orange goggles, only knee-high to Bruno (Image 3). Krank and three seagulls (Image 5). Place: the ship-hull house (Image 4). Prop: the brass horn with a puffed-up striped pillowcase (Image 6).
-SHOT 1 [00-04s] Close-up. Krank's teacup gives one tiny clink. The puffed pillowcase wobbles.
-SHOT 2 [04-09s] Wide. The pillowcase pops open with a huge cartoon whoosh of air; the gulls tumble backward, one splashes into the lagoon, palm trees bend. A small brass ring pops off the horn into the sand. Music: big comic orchestra hit, then timpani roll.
-SHOT 3 [09-13s] Medium. Bruno bounces out of the hammock and lands softly on the stairs, all his fur standing straight out like a puffball. Sound: comic boing.
-SHOT 4 [13-18s] Close-up on Bruno, lying down again, eyes wide open, twitching, unable to sleep.
-SHOT 5 [18-24s] Two-shot, soft golden light. Zip sits beside Bruno and hums softly with his eyes closed. Bruno's fur slowly settles; he leans back, calm. Music: very soft calm pad.
-SHOT 6 [24-30s] Medium inside the workshop. Zip pulls a striped sock over his hammer and taps gently. Through the round window Bruno sleeps peacefully. Krank brings the brass ring in his teacup; Zip drops it into the glass jar. Music: soft woodblock and warm harp.
-Cartoon music and sound effects. Bruno only grunts and hums, Zip only chirps. No words, no on-screen text, no extra characters.
 
 ---
 
@@ -236,7 +188,7 @@ Cartoon music and sound effects. Bruno only grunts and hums, Zip only chirps. No
 
 5. **Sessizlik (Fizibilite §2.2):** HappyWan ses üretse bile hook ve 2.2–2.6'nın ses kanalı CapCut'ta tamamen kapatılır. 2.5'e yalnızca **spiral çanı (çok yumuşak, tek başına)** eklenir.
 6. **Hook (5 sn):** 2.2'den, sessiz. Hook'tan 1.1'e geçerken ilk ses (ninni) yumuşak gelir.
-7. **3.2 patlama:** Sessizlikten sonra ses kanalı 0 dB'e ani açılır; sonra -6 dB'e iner (kulak yorulmasın).
+7. **3.2 patlama (torba açılır):** Sessizlikten sonra ses kanalı 0 dB'e ani açılır; sonra -6 dB'e iner (kulak yorulmasın).
 8. **Ninni (1.1, 3.5):** 1.1 Bruno'nun ninnisi (alçak, kaybolarak); 3.5 Zip'in titrek versiyonu, altında Bruno'nun alçak mırıltısı. İkisi aynı melodinin iki kaydıdır (Fizibilite §6).
 9. **Gözlük yok:** Bu bölümde Zip'in 3 notalı ıslığı (gözlük sesi) kullanılmaz; 2.4'te ıslık sessizdir.
 
@@ -258,11 +210,11 @@ Bruno & Zip is a dialogue-free animated comedy for the whole family. Episode 3 o
 
 **Yatay thumbnail (16:9):**
 ```
-[STYLE LOCK] Bright thumbnail, 16:9: [BRUNO], every hair of his fur standing straight out, eyes wide, sits on the stairs; beside him a burst striped pillowcase and a brass horn; [ZIP] on the right with his paws over his ears; a visible shockwave ring in the air. [NEGATIVE]
+[STYLE LOCK] Bright thumbnail, 16:9: [BRUNO], all his fur standing straight out like a puffball, eyes wide, sits on the stairs; beside him a popped striped pillowcase and a brass horn; [ZIP] on the right with his paws over his ears. [NEGATIVE]
 ```
 **Dikey thumbnail (9:16):**
 ```
-[STYLE LOCK] Vertical 9:16 thumbnail: a giant bulging striped pillowcase balloon tied to a brass horn floating above the veranda, [BRUNO] asleep in his hammock below, [ZIP] staring up open-mouthed at the bottom. [NEGATIVE]
+[STYLE LOCK] Vertical 9:16 thumbnail: a giant puffed-up striped pillowcase balloon on a brass horn floating above the veranda, [BRUNO] asleep in his hammock below, [ZIP] staring up open-mouthed at the bottom. [NEGATIVE]
 ```
 
 ---

@@ -161,7 +161,7 @@ SHOT 3 [09-14s] Medium. The flying tin can knocks the magnet off Zip's head with
 HARD CUT.
 SHOT 4 [14-19s] Wide. Bruno pushes the tower upright. It settles. They both breathe out. Music: a relieved horn exhale.
 HARD CUT.
-SHOT 5 [19-24s] Medium. Rehanging the pans. One has a dent the exact shape of Zip's face. Bruno hesitates… and hangs it right in the center. Below, Krank's tin has the same dent; he wears it proudly. Music: a gentle, touching ukulele.
+SHOT 5 [19-24s] Medium. Rehanging the pans. One has a dent the exact shape of Zip's face. Bruno hesitates... and hangs it right in the center. Below, Krank's tin has the same dent; he wears it proudly. Music: a gentle, touching ukulele.
 HARD CUT.
 SHOT 6 [24-30s] Low, looking up. Zip picks the magnet up from the sand. It still twitches, pointing up at the windmill hub. He follows the line and, for the first time, squints at the spiral-shaped socket. Music: a mysterious soft harp, rising.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.

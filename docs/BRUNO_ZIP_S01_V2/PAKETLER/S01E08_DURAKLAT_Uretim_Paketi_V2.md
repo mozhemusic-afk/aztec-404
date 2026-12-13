@@ -146,7 +146,7 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 2 · 00:34–01:04
 ```
 OVERALL: Premium stylized 3D animated comedy series: soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes, warm tropical light with turquoise shadows. Silent slapstick, no dialogue. 16:9, key action in the central third. 6 shots joined by hard cuts. Turquoise light only from the brass spiral parts. In wide exteriors a faint dormant volcano on the far horizon, no smoke.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). The gulls (Image 5): Gak tall and smug with half-closed eyes; Tombul round and chubby, always chewing; Minnoş the smallest, fluffy and shy. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The remote (Image 6): an old grey TV remote with a single brass button engraved with a turquoise spiral. Gull Rock: a tall rock outside the lagoon shaped like a throne.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). Three seagulls (Image 5): the tall gull, tall and smug with half-closed eyes; the chubby gull, round and always chewing; the little gull, the smallest, fluffy and shy. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The remote (Image 6): an old grey TV remote with a single brass button engraved with a turquoise spiral. Gull Rock: a tall rock outside the lagoon shaped like a throne.
 SHOT 1 [00-05s] Medium. Zip snatches the remote and presses a button. Then close on the plate: a pancake is tossed from Zip's paw in a small arc and lands on the plate. Music: a fast comic tug-of-war gallop.
 HARD CUT.
 SHOT 2 [05-10s] Medium. Bruno grabs the remote and presses a button: Zip runs toward the plate, cheeks rippling in the wind. Music: a fast comic tug-of-war gallop.
@@ -155,9 +155,9 @@ SHOT 3 [10-15s] Wide. Zip grabs the remote and presses a button: Bruno busily ti
 HARD CUT.
 SHOT 4 [15-20s] Wide. They tug the remote between them, mashing buttons; behind them a single wave rolls up the lagoon and breaks. Music: a fast comic tug-of-war gallop.
 HARD CUT.
-SHOT 5 [20-25s] Medium. On the roof, Gak watches the shiny remote. His eyes narrow. Music: a sly low clarinet.
+SHOT 5 [20-25s] Medium. On the roof, the tall gull watches the shiny remote. His eyes narrow. Music: a sly low clarinet.
 HARD CUT.
-SHOT 6 [25-30s] Wide. Gak swoops down and snatches the remote. Bruno and Zip pull at empty air and bonk heads. Music: a swoop and a comic bonk.
+SHOT 6 [25-30s] Wide. The tall gull swoops down and snatches the remote. Bruno and Zip pull at empty air and bonk heads. Music: a swoop and a comic bonk.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
 CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; chalk drawings are pictures only; no on-screen text, numbers, subtitles, logos or watermark; no extra characters.
 ```
@@ -165,16 +165,16 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 3 · 01:04–01:34
 ```
 OVERALL: Premium stylized 3D animated comedy series: soft rounded sculpted forms, tactile stylized fur with bright rim light, big expressive eyes, warm tropical light with turquoise shadows. Silent slapstick, no dialogue. 16:9, key action in the central third. Gull Rock, a throne-shaped rock outside the lagoon, faces the ship-house. 6 shots joined by hard cuts. Turquoise light only from the brass spiral parts. In wide exteriors a faint dormant volcano on the far horizon, no smoke.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). The gulls (Image 5): Gak tall and smug with half-closed eyes; Tombul round and chubby, always chewing; Minnoş the smallest, fluffy and shy. Minik: Bruno's tiny bonsai in a coral-orange pot, three round leaf puffs. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The remote (Image 6): an old grey TV remote with a single brass button engraved with a turquoise spiral. Gull Rock: a tall rock outside the lagoon shaped like a throne.
-SHOT 1 [00-05s] Low, heroic. On top of Gull Rock, Gak presses the button aimed at the beach: Bruno and Zip stop dead mid-chase, perfectly still like statues. Gak puffs out his chest. King. Music: a pompous royal fanfare.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). Three seagulls (Image 5): the tall gull, tall and smug with half-closed eyes; the chubby gull, round and always chewing; the little gull, the smallest, fluffy and shy. Minik: Bruno's tiny bonsai in a coral-orange pot, three round leaf puffs. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The remote (Image 6): an old grey TV remote with a single brass button engraved with a turquoise spiral. Gull Rock: a tall rock outside the lagoon shaped like a throne.
+SHOT 1 [00-05s] Low, heroic. On top of Gull Rock, the tall gull presses the button aimed at the beach: Bruno and Zip stop dead mid-chase, perfectly still like statues. The tall gull puffs out his chest. King. Music: a pompous royal fanfare.
 HARD CUT.
-SHOT 2 [05-10s] Medium. He aims at Tombul: Tombul stops dead mid-bite of a fish, perfectly still. Minnoş flutters nearby, shy, unsure. Music: a pompous march with a shy flute answer.
+SHOT 2 [05-10s] Medium. He aims at the chubby gull: The chubby gull stops dead mid-bite of a fish, perfectly still. The little gull flutters nearby, shy, unsure. Music: a pompous march with a shy flute answer.
 HARD CUT.
 SHOT 3 [10-16s] High wide. High wide over the sea: the tide rushes in and out; foam traces a giant spiral current circling the island, flowing in toward the roller pier. Music: a fast churning orchestral swirl.
 HARD CUT.
 SHOT 4 [16-21s] Medium. He swings the remote at the veranda. Minik, caught in the beam, grows in fast motion: new branches, a bud, a single white flower opens. The ladybug rides on it. Music: a blooming harp and celesta crescendo.
 HARD CUT.
-SHOT 5 [21-25s] Close. The remote sparks. Its spiral glows hot. Gak flinches. Music: an electric crackle in the strings.
+SHOT 5 [21-25s] Close. The remote sparks. Its spiral glows hot. The tall gull flinches. Music: an electric crackle in the strings.
 HARD CUT.
 SHOT 6 [25-30s] Wide. His wing slips onto play. Bruno and Zip unfreeze mid-stride and tumble across the sand. Music: a tumble of comic percussion.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
@@ -187,13 +187,13 @@ OVERALL: Premium stylized 3D animated comedy series: soft rounded sculpted forms
 CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey fur mantle on his shoulders, small head tuft, huge round belly, bright yellow terry-cloth headband, amber eyes, heavy expressive brow. Zip (Image 2): a tiny grey raccoon inventor walking upright, bandit mask, turquoise eyes, ringed tail, orange aviator goggles pushed up on his forehead; less than a quarter of Bruno's height, ear tips at Bruno's knee (scale as Image 3). Minik: Bruno's tiny bonsai in a coral-orange pot, three round leaf puffs. Place: the ship-hull house of Image 4 with the orange workshop, yellow windmill propeller and roller pier. The remote (Image 6): an old grey TV remote with a single brass button engraved with a turquoise spiral. Gull Rock: a tall rock outside the lagoon shaped like a throne.
 SHOT 1 [00-05s] Medium. Zip yanks the tarp off the old pancake launcher. The only ammo: the last pancake. He hesitates. Looks at Bruno in the doorway. Bruno nods. Music: a solemn drum roll.
 HARD CUT.
-SHOT 2 [05-10s] Wide. The pancake launcher fires: the pancake sails up toward Gull Rock. Tombul, food-crazed, lunges for it and collides with Gak. The remote flies loose. Music: a heroic brass launch and a comic crash.
+SHOT 2 [05-10s] Wide. The pancake launcher fires: the pancake sails up toward Gull Rock. The chubby gull, food-crazed, lunges for it and collides with the tall gull. The remote flies loose. Music: a heroic brass launch and a comic crash.
 HARD CUT.
-SHOT 3 [10-15s] Medium. Minnoş darts and catches the remote in her beak, flies down and drops it into Bruno's palm. She starts to flee, and stops on the railing. Stays. Music: a soft brave flute.
+SHOT 3 [10-15s] Medium. The little gull darts and catches the remote in her beak, flies down and drops it into Bruno's palm. She starts to flee, and stops on the railing. Stays. Music: a soft brave flute.
 HARD CUT.
 SHOT 4 [15-20s] Medium. Bruno raises the remote toward the whole island. Stops. Looks at Minik's new white flower. Lowers the remote. Then, carefully, presses one small button with a single finger. Music: a tender hesitation on strings, then a small magical shimmer.
 HARD CUT.
-SHOT 5 [20-25s] Two-shot. The remote fizzles; the spiral button pops out into Zip's paw. Bruno cuts the pancake exactly in half with his tweezers and hands Zip his half. One crumb on the railing for Minnoş. Music: a warm ukulele sharing theme.
+SHOT 5 [20-25s] Two-shot. The remote fizzles; the spiral button pops out into Zip's paw. Bruno cuts the pancake exactly in half with his tweezers and hands Zip his half. One crumb on the railing for the little gull. Music: a warm ukulele sharing theme.
 HARD CUT.
 SHOT 6 [25-30s] Close on the jar. Zip drops the button into the jar. Eight parts spin fast, rattling, glowing. Outside the porthole, dark storm clouds roll in. Thunder. Music: an ominous low rumble under a mysterious harp.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters.
@@ -236,8 +236,8 @@ CONSTRAINTS: no text, no speech; no extra characters.
 **4.4 · Geri sarma eki (6 sn HappyWan 16:9 olarak ileri üretilir; son 2 sn CapCut'ta ters oynatılır):**
 ```
 OVERALL: Premium stylized 3D animated comedy, 16:9, bright day by Gull Rock. One continuous shot, no cuts.
-CAST: Tombul (Image 5): a round chubby seagull, always chewing. Bruno (Image 1) at the right edge holding a plate.
-SHOT 1 [00-06s] A pancake lifts off Bruno's plate, flies in an arc and lands in Tombul's open beak; Tombul bites into it, delighted. Music: a small magical shimmer. Sound: whoosh, a soft bite.
+CAST: The chubby gull (Image 5): a round chubby seagull, always chewing. Bruno (Image 1) at the right edge holding a plate.
+SHOT 1 [00-06s] A pancake lifts off Bruno's plate, flies in an arc and lands in the chubby gull's open beak; the chubby gull bites into it, delighted. Music: a small magical shimmer. Sound: whoosh, a soft bite.
 CONSTRAINTS: keep every character identical to the references; no text, no speech; no extra characters.
 ```
 
