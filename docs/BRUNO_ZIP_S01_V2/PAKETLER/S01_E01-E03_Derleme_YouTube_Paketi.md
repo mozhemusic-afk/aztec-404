@@ -101,6 +101,6 @@ Which crate was your favourite? 🥞 Pancakes, ❄️ Snow or 🤫 Silence? Tell
 
 - [ ] Üç bölüm art arda; bölüm zamanları açıklamadakiyle aynı.
 - [ ] Thumbnail yüzler küçük ekranda (telefon) okunuyor.
-- [ ] Başlık 100 karakterin altında (A: 84 karakter).
+- [ ] Başlık 100 karakterin altında (A: 81 karakter).
 - [ ] Kitle ayarı seçildi.
 - [ ] Bitiş ekranı için son 20 sn uygun (outro).
