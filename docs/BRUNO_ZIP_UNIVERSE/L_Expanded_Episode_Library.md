@@ -26,7 +26,7 @@
 
 | Kod | EN | TR | Canon | Ana karakter | Motor | Süre | Zorluk | Alt stil | Dönem |
 |---|---|---|---|---|---|---|---|---|---|
-| G01 | BANANA HEIST *(çalışma adı: GRAND THEFT BANANA)* | Muz Vurgunu | SC | Zip | Kovalamaca | 150 | 4 | — | Yıl boyu; oyun ilgisi zirveleri |
+| G01 | BANANA HEIST *(yayın adı onaylı)* | Muz Vurgunu | SC | Zip | Kovalamaca | 150 | 4 | — | Yıl boyu; oyun ilgisi zirveleri |
 | G02 | BLOCK ISLAND | Blok Ada | AU | Bruno | Hayatta kalma + inşa | 180 | 5 | Voxel | Yaz tatili |
 | G03 | ISLAND ROYALE | Ada Royale | SC | Gak | Daralan alan rekabeti | 150 | 4 | — | Yaz / sömestr |
 | G04 | ISLAND KART | Ada Kart | SC | Krank | Yarış + aşırı rekabet | 150 | 4 | — | Kasım (oyun sezonu) |
@@ -74,7 +74,7 @@
 ## G · OYUN VE POPÜLER KÜLTÜR
 
 ### G01 · BANANA HEIST · MUZ VURGUNU
-*İç çalışma adı: GRAND THEFT BANANA. Yayın adı için Belge K §6/3'teki IP notuna bakın.*
+*Yayın adı onaylandı. Eski iç çalışma adı yayında kullanılmaz (Belge K §6).*
 
 | Kategori | Canon | Süre | Zorluk | Alt stil | Uluslararası | Yayın dönemi |
 |---|---|---|---|---|---|---|

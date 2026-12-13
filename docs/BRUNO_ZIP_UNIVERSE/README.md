@@ -9,3 +9,25 @@ Bu paket, `../BRUNO_ZIP_S01_V2/` (Master Revision V2.0) belgelerine eklenen **Un
 | [M · Özel Bölüm Geliştirme](M_Special_Episodes_Development.md) | Christmas, New Year, Halloween, Banana Heist, Block Island, Coconut Cup ve Island Kart için zaman kodlu çekim akışları (216 çekim, betikle doğrulandı); Island Royale kısa taslağı |
 | [N · Alternatif Dünya Stil Rehberi](N_Alternative_World_Style_Guide.md) | Kimlik değişmezleri; 9 dünyanın WORLD LOCK promptları; giriş ve çıkış kuralları; dönemsel katman; AU-QC |
 | [O · İçerik Yayın Yol Haritası](O_Content_Release_Roadmap.md) | Aralık 2026 için Plan A / B; S1 takvimi; 2027–2028 takvimi; playlistler; Shorts stratejisi; kapasite |
+
+## Üretim paketleri (`PAKETLER/`)
+
+Her paket S01E02 paketiyle aynı yapıda:
+- A · Özet
+- B · Yeni unsurlar ve prop sayfası promptu
+- C · Shot list
+- D · Keyframe promptları
+- E · Part part HappyWan promptları
+- F · CapCut notları
+- G · YouTube paketi
+- H · Kontrol listesi
+
+| Paket | Süre | Part |
+|---|---|---|
+| [SA-G01 BANANA HEIST](PAKETLER/SA-G01_BANANA_HEIST_Uretim_Paketi.md) | 2:34 | 5 |
+| [AU-G02 BLOCK ISLAND](PAKETLER/AU-G02_BLOCK_ISLAND_Uretim_Paketi.md) | 3:04 | 6 |
+| [SA-S02 COCONUT CUP](PAKETLER/SA-S02_COCONUT_CUP_Uretim_Paketi.md) | 2:04 | 4 |
+| [SA-G04 ISLAND KART](PAKETLER/SA-G04_ISLAND_KART_Uretim_Paketi.md) | 2:34 | 5 |
+| [SP-X01 CHRISTMAS IN PARADISE](PAKETLER/SP-X01_CHRISTMAS_IN_PARADISE_Uretim_Paketi.md) | 3:04 (kompakt 2:04) | 6 |
+| [SP-X02 MIDNIGHT MAYHEM](PAKETLER/SP-X02_MIDNIGHT_MAYHEM_Uretim_Paketi.md) | 2:34 (kompakt 2:04 / 1:34) | 5 |
+| [SP-X03 TRICK OR SWITCH](PAKETLER/SP-X03_TRICK_OR_SWITCH_Uretim_Paketi.md) | 2:34 | 5 |

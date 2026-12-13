@@ -141,7 +141,7 @@ Hook kuralı (V2.0'dan): Hook gövdeden kesilir, 3–6 sn, türü çeşitlenir, 
 1. **Esin, kopya değil.** Oyunlardan yalnız **mekanik** alınır (açık dünya, inşa, daralan alan, yarış eşyası). Karakter, logo, harita, arayüz, müzik, ses efekti, tipografi, renk kodlu marka unsurları ve ayırt edici varlıklar kopyalanmaz.
 2. **Ekranda arayüz yok.** Can barı, mini harita, puan, görev yazısı gibi oyun arayüzleri yerine **dünyanın içindeki nesneler** kullanılır: görev = Zip'in tebeşir piktogramı; can = Bruno'nun muz salkımındaki muz sayısı; daralan alan = yükselen gelgit. (Diyalogsuz ve yazısız kuralla da uyumlu.)
 3. **Yayın adları özgündür.** Bir oyun adına çok yakın başlıklar yalnız **iç çalışma adı** olarak kullanılır.
-   - `GRAND THEFT BANANA` → **iç çalışma adı**. Yayın adı önerisi: **BANANA HEIST** (Muz Vurgunu). "Grand Theft …" kalıbı tescilli bir oyun serisinin adına çok yakın. Yayın adı olarak kullanılacaksa önce hukuki görüş alınmalı.
+   - **Yayın adı onaylandı (13.12.2026): BANANA HEIST (Muz Vurgunu).** "Grand Theft …" kalıbı tescilli bir oyun serisinin adına çok yakın olduğu için yayında, açıklamada ve etiketlerde kullanılmaz.
    - `BLOCK ISLAND`, `ISLAND ROYALE`, `ISLAND KART`: genel tür sözcükleri; yayın adı olarak uygundur. Yine de yayından önce marka araması önerilir.
 4. **Prompt kuralı:** AI prompt'larında hiçbir oyun, film ya da çizgi film adı geçmez (Sanat Yönetimi kuralı). Görsel tarif tür terimleriyle yazılır: `blocky voxel world`, `open-world city chase`, `kart racing`.
 5. **Açıklama ve etiketler:** YouTube açıklamasında oyun adına göndermeli etiket kullanımı (ör. "inspired by …") ayrıca hukuki değerlendirme gerektirir. Güvenli varsayılan: tür etiketleri (`#gaming #kartrace #blockworld`).

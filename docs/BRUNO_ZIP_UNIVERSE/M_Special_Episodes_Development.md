@@ -297,7 +297,7 @@ RUNTIME 02:34  (hook 4s + body 150s)
 
 | Canon | Atmosfer | Ses | Yeni referans |
 |---|---|---|---|
-| SC. İç çalışma adı GRAND THEFT BANANA; yayın adı için Belge K §6 | Ana palet; öğle sıcaklığı; "açık dünya" kamera dili: yüksek takip, yan araç çekimleri | Funk bas + bongo, kovalamaca brass vuruşları, motor "pırpır"ı; telifli oyun müziği taklidi yok | R-G01a küvet-araba (çim biçme motorlu); R-G01b tekerlekli hamak sepeti; R-G01c Trafik Polisi Krank (trafik konisi kabuk + düdük) |
+| SC. Yayın adı BANANA HEIST (onaylı) | Ana palet; öğle sıcaklığı; "açık dünya" kamera dili: yüksek takip, yan araç çekimleri | Funk bas + bongo, kovalamaca brass vuruşları, motor "pırpır"ı; telifli oyun müziği taklidi yok | R-G01a küvet-araba (çim biçme motorlu); R-G01b tekerlekli hamak sepeti; R-G01c Trafik Polisi Krank (trafik konisi kabuk + düdük) |
 
 **Oyun ilhamı (kopya değil):**
 
