@@ -173,6 +173,54 @@ AUDIO: lively orchestral cartoon score that follows every action beat, with bras
 CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; chalk drawings are pictures only; no on-screen text, numbers, subtitles, logos or watermark; no extra characters.
 ```
 
+### KISA SÜRÜM · HappyWan hata verirse bunları kullan
+
+Aynı çekimler, sadeleştirilmiş metin. Değişiklikler:
+- Her prompt yaklaşık 1.500–1.700 karakter.
+- Yalnız İngilizce ASCII karakter kullanıldı ("Minnoş" yerine "Minnos").
+- Part 2'deki çelişkili ses talimatı kaldırıldı ("lively score" ile "total silence" bir aradaydı).
+- Güvenlik filtresine takılabilecek kelimeler yumuşatıldı: "sucked", "bursts", "shockwave", "launched" yerine daha yumuşak ifadeler.
+
+Görseller aynı: Image 1 Bruno · Image 2 Zip · Image 3 ölçek · Image 4 Gemi-Ev · Image 5 Krank ve martılar · Image 6 R3 boru.
+
+**PART 1 · kısa**
+```
+Stylized 3D animated family comedy, soft rounded shapes, fluffy fur, big expressive eyes, warm tropical light. No dialogue. 16:9. Six shots with hard cuts.
+CAST: Bruno (Image 1), a big gentle dark gorilla with a yellow headband. Zip (Image 2), a tiny grey raccoon inventor with orange goggles on his forehead, only knee-high to Bruno (Image 3). Place: the ship-hull house with an orange workshop (Image 4). Prop: a brass gramophone horn with a turquoise spiral ring (Image 6).
+SHOT 1 [00-06s] Medium. Bruno settles into his yellow hammock on the veranda; a little bonsai in an orange pot sits on the shelf. His eyes close. Music: very soft calm pad.
+SHOT 2 [06-10s] Close-up on Bruno. A gull squawks; his eyelid twitches. A wave crashes; twitch. Sound: gull squawk, wave crash.
+SHOT 3 [10-14s] Inside the workshop. Zip hammers happily on a gadget, again and again. Music: bouncy xylophone. Sound: loud hammer bangs.
+SHOT 4 [14-18s] Close-up on Bruno. Both eyes snap open. He sits up with a long tired sigh.
+SHOT 5 [18-24s] Low angle in the workshop. An open wooden crate holds the brass horn. Zip chirps into it; his chirp flows into the horn as small turquoise rings and disappears. He shrugs and goes back to hammering. Music: curious celesta that fades out.
+SHOT 6 [24-30s] Medium. Bruno peeks in through the workshop doorway, far too big for it. He sees the horn swallow a hammer bang. One eyebrow rises: an idea. Music: sly pizzicato.
+Cartoon music and sound effects. Bruno only grunts and sighs, Zip only chirps. No words, no on-screen text, no extra characters.
+```
+
+**PART 2 · kısa (sessiz part)**
+```
+Stylized 3D animated family comedy, soft rounded shapes, fluffy fur, big expressive eyes, warm tropical light. No dialogue. 16:9. Six shots with hard cuts.
+CAST: Bruno (Image 1), a big gentle dark gorilla with a yellow headband. Zip (Image 2), a tiny grey raccoon inventor with orange goggles, only knee-high to Bruno (Image 3). Three cartoon seagulls (Image 5). Krank (Image 5), a small orange hermit crab living in a white teacup. Place: the ship-hull house (Image 4). Prop: a brass horn with a turquoise spiral ring and a striped pillowcase tied to its narrow end (Image 6).
+SHOT 1 [00-06s] Medium. Bruno ties a striped pillowcase to the end of the horn with a neat bow and points it at three seagulls on the railing. Their beaks open and close but no sound comes out. Music: a quiet clarinet that fades away.
+SHOT 2 [06-11s] Wide. Bruno sweeps the horn across the beach: a wave breaks without a sound; the palm trees go still; Krank walks past in his teacup.
+SHOT 3 [11-16s] Two-shot. Zip runs out and bangs his hammer: no sound. He chirps: no sound. He stares at his own mouth. Bruno lies back down, smiling sleepily.
+SHOT 4 [16-21s] Medium. Zip sits alone on the stairs, taps a pan, then hugs his knees, lonely.
+SHOT 5 [21-25s] Close-up of a glass jar on a shelf: two small brass parts inside glow softly turquoise.
+SHOT 6 [25-30s] Medium. Bruno sleeps in the hammock. The pillowcase slowly puffs up like a big balloon and lifts the horn off the floor.
+Very quiet part: almost no music, almost no sound, only soft ambience. No words, no on-screen text, no extra characters.
+```
+
+**PART 3 · kısa**
+```
+Stylized 3D animated family comedy, soft rounded shapes, fluffy fur, big expressive eyes, warm tropical light. No dialogue. 16:9. Six shots with hard cuts.
+CAST: Bruno (Image 1), a big gentle dark gorilla with a yellow headband. Zip (Image 2), a tiny grey raccoon inventor with orange goggles, only knee-high to Bruno (Image 3). Krank and three seagulls (Image 5). Place: the ship-hull house (Image 4). Prop: the brass horn with a puffed-up striped pillowcase (Image 6).
+SHOT 1 [00-04s] Close-up. Krank's teacup gives one tiny clink. The puffed pillowcase wobbles.
+SHOT 2 [04-09s] Wide. The pillowcase pops open with a huge cartoon whoosh of air; the gulls tumble backward, one splashes into the lagoon, palm trees bend. A small brass ring pops off the horn into the sand. Music: big comic orchestra hit, then timpani roll.
+SHOT 3 [09-13s] Medium. Bruno bounces out of the hammock and lands softly on the stairs, all his fur standing straight out like a puffball. Sound: comic boing.
+SHOT 4 [13-18s] Close-up on Bruno, lying down again, eyes wide open, twitching, unable to sleep.
+SHOT 5 [18-24s] Two-shot, soft golden light. Zip sits beside Bruno and hums softly with his eyes closed. Bruno's fur slowly settles; he leans back, calm. Music: very soft calm pad.
+SHOT 6 [24-30s] Medium inside the workshop. Zip pulls a striped sock over his hammer and taps gently. Through the round window Bruno sleeps peacefully. Krank brings the brass ring in his teacup; Zip drops it into the glass jar. Music: soft woodblock and warm harp.
+Cartoon music and sound effects. Bruno only grunts and hums, Zip only chirps. No words, no on-screen text, no extra characters.
+
 ---
 
 ## F · CapCut notları
