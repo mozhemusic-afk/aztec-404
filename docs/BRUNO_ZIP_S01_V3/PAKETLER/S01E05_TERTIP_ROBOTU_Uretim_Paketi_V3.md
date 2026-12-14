@@ -10,7 +10,7 @@
 
 - **Logline:** Bruno düzeni sever, Zip kaosu. Bir temizlik robotu her şeyi, sonunda bütün adayı, düzene sokar ve Bruno neyi özlediğini anlar.
 - **Mekânlar:** Gemi-Ev · Palmiye Korusu · kumsal · Yüzen Pazar · lagün
-- **Yeni karakterler:** Robot Uyuşuk'u tarar ve dalını düzeltir; Fıstık'ın pazarını renk sırasına dizer
+- **Yeni karakterler:** Robot Snooze'u tarar ve dalını düzeltir; Peanut'ın pazarını renk sırasına dizer
 - **Kaos zinciri:** Robot atölyeyi → Zip'i çekmeceye → adayı → martıları → pazarı → dalgaları düzenlemeye çalışır; sonra Bruno kaosu başlatır ve bütün ada katılır
 - **Kritik seçim:** Bruno muz dizisini tek parmakla bozar: hayatındaki ilk bilinçli dağınıklık.
 - **Süreklilik:** Gün 5. Kavanoz 4 → 5 (rozet). Krank: ayakkabı → faraş. Zip köşesi ve kaşık rüzgâr çanı doğar.
@@ -24,7 +24,7 @@
 **Yeni (V3):**
 - Küp şeklinde budanmış palmiyeler.
 - Kumda tırmıkla çizilmiş ızgara.
-- Fıstık'ın renk sırasına dizilmiş "gökkuşağı" pazarı.
+- Peanut'ın renk sırasına dizilmiş "gökkuşağı" pazarı.
 - Kaşık rüzgâr çanı (V2).
 - Zip köşesi (V2).
 
@@ -46,10 +46,10 @@
 | P2 · Çekmece | 00:35–01:05 | 2B | 10-20 | *Alçak ikili plan.* Zip kurtardığı kaşık çanını arkasında saklayarak gelir, göstermek için Bruno'nun tüyünü çeker. Bruno aşağı bakmaz. |
 | P2 · Çekmece | 00:35–01:05 | 2C | 20-30 | *Orta.* Robot Zip'i düzgünce katlar ve bir şifonyer çekmecesine dosyalar. Klik. Muz dizisine hayran Bruno fark etmez. |
 | P3 · Düzen adaya yayılır | 01:05–01:35 | 3A | 00-10 | *Yakın, çekmece aralığı.* Aralıktan Zip'in gözlükleri görünür: kırgın. Karanlıkta kaşık çanına sarılır. Sonra gözlüğü iner, klik: kaçış planı. Tırnağıyla çekmecenin içine minik bir anahtar çizer. |
-| P3 · Düzen adaya yayılır | 01:05–01:35 | 3B | 10-20 | *Geniş, Palmiye Korusu.* Robot palmiyeleri küp şeklinde budar, kumu kusursuz bir ızgara olacak şekilde tırmıklar. Uyuşuk'un dalını düzeltir ve tüylerini tarar. Uyuşuk on saniye sonra fark eder ve yavaşça şaşırır. |
+| P3 · Düzen adaya yayılır | 01:05–01:35 | 3B | 10-20 | *Geniş, Palmiye Korusu.* Robot palmiyeleri küp şeklinde budar, kumu kusursuz bir ızgara olacak şekilde tırmıklar. Snooze'un dalını düzeltir ve tüylerini tarar. Snooze on saniye sonra fark eder ve yavaşça şaşırır. |
 | P3 · Düzen adaya yayılır | 01:05–01:35 | 3C | 20-30 | *Geniş, kumsal.* Robot eski ayakkabısındaki Krank'ı "çöp" diye faraşına süpürür ve çöplerin yanına döker. Krank geri yürür. Yine süpürülür. Üçüncüde Krank kollarını kavuşturup faraşın içinde oturur. |
-| P4 · Pazar ve dalgalar | 01:35–02:05 | 4A | 00-10 | *Geniş, kumsal.* Robot martıları boy sırasına dizer. Gak derinden alınır. Tombul o kadar yuvarlak ki duramaz, sıradan yuvarlanıp lagüne düşer. |
-| P4 · Pazar ve dalgalar | 01:35–02:05 | 4B | 10-20 | *Orta, Yüzen Pazar.* Robot Fıstık'ın bütün hurdalarını renk sırasına göre gökkuşağı gibi dizer. Fıstık önce bayılır gibi sevinir. Sonra bir martı kaşık ister: Fıstık hiçbir şeyi bulamaz ve paniğe kapılır. |
+| P4 · Pazar ve dalgalar | 01:35–02:05 | 4A | 00-10 | *Geniş, kumsal.* Robot martıları boy sırasına dizer. Rex derinden alınır. Biscuit o kadar yuvarlak ki duramaz, sıradan yuvarlanıp lagüne düşer. |
+| P4 · Pazar ve dalgalar | 01:35–02:05 | 4B | 10-20 | *Orta, Yüzen Pazar.* Robot Peanut'ın bütün hurdalarını renk sırasına göre gökkuşağı gibi dizer. Peanut önce bayılır gibi sevinir. Sonra bir martı kaşık ister: Peanut hiçbir şeyi bulamaz ve paniğe kapılır. |
 | P4 · Pazar ve dalgalar | 01:35–02:05 | 4C | 20-30 | *Geniş, lagün.* Robot lagünün dalgalarını tırmıkla düzeltmeye çalışır. Dalgalar gelmeye devam eder. Robot kıvılcım saçarak iki kat hızlanır. |
 | P5 · Sıra Bruno'da | 02:05–02:35 | 5A | 00-10 | *Yakın, raf.* Robot kavanozdaki dört parçayı boy sırasına dizer. Parçalar kendiliğinden küçük bir spirale kayar ve birlikte parlar. Robotun rozeti cevap verir gibi titrer `[CapCut spiral çanı, akor]`. |
 | P5 · Sıra Bruno'da | 02:05–02:35 | 5B | 10-20 | *Bruno'ya orta yakın plan.* Robot Bruno'nun tüylerini fırçalar, tepesini yandan ayırır, bandını düzeltir. Dehşet. |
@@ -60,7 +60,7 @@
 | P7 · İlk dağınıklık | 03:05–03:35 | 7A | 00-10 | *Orta.* Bruno tahtayı robottan alır. Sonra yavaşça, tek parmakla, kusursuz muz dizisini eğriltir. Bir duraklama. Sonra bir yastık fırlatır. |
 | P7 · İlk dağınıklık | 03:05–03:35 | 7B | 10-20 | *Orta.* Çekmece tıkırdar. Bruno açar; Zip katlanmış hâlinden fırlayıp açılır, dağınıklığı görür. Kocaman bir sırıtma. |
 | P7 · İlk dağınıklık | 03:05–03:35 | 7C | 20-30 | *Geniş, veranda.* Neşeli kaos: yastıklar uçar, tavalar tangırdar, Zip kaşıklarla hokkabazlık yapar. Robot dağınıklıklar arasında döner ve hepsini aynı anda toplamaya çalışır. Kıvılcımlar. |
-| P8 · Kaos herkesin | 03:35–04:05 | 8A | 00-10 | *Geniş, ada.* Herkes katılır: Fıstık gökkuşağı dizisini mutlulukla dağıtır, martılar sırayı bozup üst üste yığılır, Uyuşuk kendi tüylerini çok yavaşça karıştırır. |
+| P8 · Kaos herkesin | 03:35–04:05 | 8A | 00-10 | *Geniş, ada.* Herkes katılır: Peanut gökkuşağı dizisini mutlulukla dağıtır, martılar sırayı bozup üst üste yığılır, Snooze kendi tüylerini çok yavaşça karıştırır. |
 | P8 · Kaos herkesin | 03:35–04:05 | 8B | 10-20 | *Alçak, kumsal.* Aşırı yüklenmiş robot Krank'ı faraşına bir kez fazla süpürür. |
 | P8 · Kaos herkesin | 03:35–04:05 | 8C | 20-30 | *Yakın.* Öfkeli Krank kıskacıyla parlayan rozeti yakalar ve çeker. Pop. Robot sade, sessiz bir süpürgeye dönüşür. |
 | P9 · Zip köşesi | 04:05–04:35 | 9A | 00-10 | *Orta, veranda.* Bruno kaosa bakar. Gözü seğirir. Sonra dağınık hamağa Zip'in yanına kendini bırakır, memnun bir iç çeker. Zip kaşık çanını uzatır; Bruno onu veranda kirişine asar. Rüzgârda şıngırdar. |
@@ -71,7 +71,7 @@
 
 ## D · Keyframe promptları (her partın ilk karesi)
 
-**Kullanım:** `[STYLE LOCK]` + `[FRAME LOCK]` + ilgili karakter kilitleri (Fıstık/Uyuşuk için R15/R16 kilitleri) + aşağıdaki satır + `[NEGATIVE]`. Referans olarak D0 ölçek sayfası ve bir önceki partın son karesi eklenir.
+**Kullanım:** `[STYLE LOCK]` + `[FRAME LOCK]` + ilgili karakter kilitleri (Peanut/Snooze için R15/R16 kilitleri) + aşağıdaki satır + `[NEGATIVE]`. Referans olarak D0 ölçek sayfası ve bir önceki partın son karesi eklenir.
 
 **KF-P1 · Hediye**
 ```
@@ -158,11 +158,11 @@ RULES: hard cuts only between scenes; every character identical to the reference
 
 ### PART 3 · 01:05–01:35 · Düzen adaya yayılır
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R5 temizlik robotu · Image 7 R16 Uyuşuk
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R5 temizlik robotu · Image 7 R16 Snooze
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. Turquoise light only from the robot's spiral badge and the brass parts. In wide exteriors a faint dormant volcano on the far horizon, no smoke.
 STORY OF THIS PART: Locked in the drawer, Zip plans an escape while the robot tidies the whole island, even the sleepy sloth, and keeps sweeping Krank away as rubbish.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): Krank, a small grumpy coral-orange hermit crab living in an old worn sneaker. Prop (Image 6): a round cream-white cleaning robot about Zip's size, two small folding arms, a small dustpan at its front and a brass badge with a glowing turquoise spiral on its forehead. The sloth (Image 7): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow. Also: The spoon chime: old spoons hanging on strings from a driftwood ring.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): Krank, a small grumpy coral-orange hermit crab living in an old worn sneaker. Prop (Image 6): a round cream-white cleaning robot about Zip's size, two small folding arms, a small dustpan at its front and a brass badge with a glowing turquoise spiral on its forehead. Snooze the sloth (Image 7): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow. Also: The spoon chime: old spoons hanging on strings from a driftwood ring.
 SCENE 1 [00-10s] Close shot of a dresser drawer slightly open in the dark: Zip's goggles visible through the gap. 0-4s: Zip's sad eyes look out through the gap; he hugs the spoon chime. 4-7s: his goggles snap down with a click. 7-10s: with his claw he scratches a tiny key drawing on the inside of the drawer: an escape plan. Music: a lonely music box, then a determined pizzicato. Sound: a goggle click.
 HARD CUT.
 SCENE 2 [10-20s] Wide shot of the palm grove: palms, sand and the sloth hanging from a branch. 0-4s: the robot trims the palm trees into perfect cubes and rakes the sand into a neat grid. 4-7s: it straightens the sloth's branch and combs his fur neatly. 7-10s: long after the robot has gone, the sloth slowly notices and looks surprised. Music: a mechanical tidy march. Sound: snipping, raking.
@@ -174,11 +174,11 @@ RULES: hard cuts only between scenes; every character identical to the reference
 
 ### PART 4 · 01:35–02:05 · Pazar ve dalgalar
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R5 temizlik robotu · Image 7 R15 Fıstık
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R5 temizlik robotu · Image 7 R15 Peanut
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. Turquoise light only from the robot's spiral badge and the brass parts. In wide exteriors a faint dormant volcano on the far horizon, no smoke.
 STORY OF THIS PART: The robot puts the gulls in a line, sorts the otter's market into a rainbow, and even tries to straighten the waves.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: the tall gull (tall, smug, half-closed eyes), the chubby gull (round, always chewing) and the little gull (small, fluffy, shy). Prop (Image 6): a round cream-white cleaning robot about Zip's size, two small folding arms, a small dustpan at its front and a brass badge with a glowing turquoise spiral on its forehead. The otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell. Also: The spoon chime: old spoons hanging on strings from a driftwood ring.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: Rex, the tall gull (tall, smug, half-closed eyes), Biscuit, the chubby gull (round, always chewing) and Pip, the little gull (small, fluffy, shy). Prop (Image 6): a round cream-white cleaning robot about Zip's size, two small folding arms, a small dustpan at its front and a brass badge with a glowing turquoise spiral on its forehead. Peanut the otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell. Also: The spoon chime: old spoons hanging on strings from a driftwood ring.
 SCENE 1 [00-10s] Wide shot of the beach: three seagulls standing on the sand. 0-4s: the robot lines the gulls up by size. 4-7s: the tall gull looks deeply offended. 7-10s: the chubby gull is too round to stand still; he rolls out of line into the lagoon with a splash. Music: a pompous little march. Sound: a splash.
 HARD CUT.
 SCENE 2 [10-20s] Medium shot of the otter's floating market raft at the lagoon shore: the otter and the robot on the raft. 0-4s: the robot sorts all the otter's junk by colour into a rainbow. 4-6s: the otter claps, delighted. 6-10s: a gull asks for a spoon; the otter searches everywhere and cannot find anything, panicking. Music: a bright sorting xylophone, then a panicked flurry. Sound: clinking, a bell.
@@ -238,11 +238,11 @@ RULES: hard cuts only between scenes; every character identical to the reference
 
 ### PART 8 · 03:35–04:05 · Kaos herkesin
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R5 temizlik robotu · Image 7 R15 Fıstık · Image 8 R16 Uyuşuk
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R5 temizlik robotu · Image 7 R15 Peanut · Image 8 R16 Snooze
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. Turquoise light only from the robot's spiral badge and the brass parts. In wide exteriors a faint dormant volcano on the far horizon, no smoke.
 STORY OF THIS PART: The whole island joins the mess, the overloaded robot sweeps Krank one time too many, and Krank pulls out its badge.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): Krank, a small grumpy coral-orange hermit crab living in an old worn sneaker. Also three cartoon seagulls: the tall gull (tall, smug, half-closed eyes), the chubby gull (round, always chewing) and the little gull (small, fluffy, shy). Prop (Image 6): a round cream-white cleaning robot about Zip's size, two small folding arms, a small dustpan at its front and a brass badge with a glowing turquoise spiral on its forehead. The otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell. The sloth (Image 8): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): Krank, a small grumpy coral-orange hermit crab living in an old worn sneaker. Also three cartoon seagulls: Rex, the tall gull (tall, smug, half-closed eyes), Biscuit, the chubby gull (round, always chewing) and Pip, the little gull (small, fluffy, shy). Prop (Image 6): a round cream-white cleaning robot about Zip's size, two small folding arms, a small dustpan at its front and a brass badge with a glowing turquoise spiral on its forehead. Peanut the otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell. Snooze the sloth (Image 8): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow.
 SCENE 1 [00-10s] Wide shot from the veranda over the beach and lagoon. 0-4s: the otter throws his rainbow-sorted junk happily into a big messy pile. 4-7s: the gulls break their line and pile on top of each other. 7-10s: in the palm grove the sloth slowly messes up his own combed fur. Music: a joyful polka spreading. Sound: happy honks.
 HARD CUT.
 SCENE 2 [10-20s] Low shot on the beach: Krank in his sneaker, the sparking robot approaching. 0-4s: the overloaded robot sweeps Krank into its dustpan one time too many. 4-7s: Krank climbs out, shaking with anger. 7-10s: he stares at the glowing badge. Music: the polka grinds down. Sound: sweeping, sparks.
@@ -314,10 +314,10 @@ Bruno & Zip is a dialogue-free animated comedy for the whole family. Episode 5 o
 
 | Kontrol | Not |
 |---|---|
-| Referanslar | R5 robot, R15 Fıstık, R16 Uyuşuk üretildi mi? |
-| Boy oranı | Bruno : Zip = 4,4 : 1; Fıstık Zip boyunda; Uyuşuk asılıyken Bruno'nun belinde. |
+| Referanslar | R5 robot, R15 Peanut, R16 Snooze üretildi mi? |
+| Boy oranı | Bruno : Zip = 4,4 : 1; Peanut Zip boyunda; Snooze asılıyken Bruno'nun belinde. |
 | Turkuaz | Turkuaz ışık yalnız spiral parçalardan. |
-| Yazı | Tebeşir çizimleri yalnız resim; Fıstık'ın pazarında tabela/yazı yok. |
+| Yazı | Tebeşir çizimleri yalnız resim; Peanut'ın pazarında tabela/yazı yok. |
 | İsimler | Prompt'larda Türkçe isim yok: the otter, the sloth, the tall/chubby/little gull, the bonsai. |
 | Krank | P8'e kadar eski ayakkabı (üç kez süpürülür); P9'dan sonra robotun faraşı kabuk. |
 | Bruno'nun tepesi | P5–P6 yana taranmış; P7'den sonra kendi hâline döner. |

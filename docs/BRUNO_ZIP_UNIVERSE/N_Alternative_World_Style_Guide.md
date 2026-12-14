@@ -14,13 +14,13 @@ Her dünyada **korunacak** sekiz unsur:
 
 | # | Unsur | BRUNO | ZIP | KRANK | MARTILAR | MİNİK |
 |---|---|---|---|---|---|---|
-| 1 | Silüet | Dev, yuvarlak göbek, yere sarkan uzun kollar, tepede küçük tutam | Minik, dik duruş, sivri kulak, kabarık halkalı kuyruk | Tek dev kıskaç, iki uzun göz sapı | Gak uzun ve ince; Tombul yuvarlak; Minnoş en küçük ve kabarık | Üç yuvarlak yaprak topu |
-| 2 | Yüz | Ağır, ifadeli kaş; amber gözler; yumuşak gülümseme | Siyah haydut maskesi; büyük turkuaz gözler | Ağır, huysuz göz kapakları | Gak yarı kapalı kibirli göz; Tombul hep çiğner; Minnoş büyük utangaç gözler | — |
+| 1 | Silüet | Dev, yuvarlak göbek, yere sarkan uzun kollar, tepede küçük tutam | Sprout, dik duruş, sivri kulak, kabarık halkalı kuyruk | Tek dev kıskaç, iki uzun göz sapı | Rex uzun ve ince; Biscuit yuvarlak; Pip en küçük ve kabarık | Üç yuvarlak yaprak topu |
+| 2 | Yüz | Ağır, ifadeli kaş; amber gözler; yumuşak gülümseme | Siyah haydut maskesi; büyük turkuaz gözler | Ağır, huysuz göz kapakları | Rex yarı kapalı kibirli göz; Biscuit hep çiğner; Pip büyük utangaç gözler | — |
 | 3 | Çekirdek renk | Koyu kahve-siyah + gümüş-gri sırt + sarı | Gri + krem + siyah maske + turuncu gözlük | Mercan turuncusu | Beyaz, açık gri, sarı gaga | Yeşil yaprak + mercan saksı |
 | 4 | İmza aksesuar | **Parlak sarı havlu kumaş kafa bandı** | **Turuncu çerçeveli pilot gözlüğü** (alında) | "Hurdadan kabuk": her dünyada o dünyanın hurdası | — | Mercan saksı |
-| 5 | Kişilik | Sakin, dikkatli, düzenli, şefkatli | Hızlı, kendinden emin, icatçı, sabırsız | Huysuz, kural esnetici, ev düşkünü | Gak statü; Tombul yemek; Minnoş cesaret yayı | Sessiz tanık |
+| 5 | Kişilik | Sakin, dikkatli, düzenli, şefkatli | Hızlı, kendinden emin, icatçı, sabırsız | Huysuz, kural esnetici, ev düşkünü | Rex statü; Biscuit yemek; Pip cesaret yayı | Sessiz tanık |
 | 6 | Davranış | Küçük şeyleri incelikle tutar; gücünü öfkeyle kullanmaz | Eller belde; sürekli kurcalar; 3 notalı ıslık | Kıskacını kaldırır; kabuğuna saklanır | Senkron kafa eğme | — |
-| 7 | Ölçek | **4,4 : 1** (Zip'in kulak ucu Bruno'nun dizinde) | | Zip'in yarısı | Gak ≈ Zip boyu | Avuç içi |
+| 7 | Ölçek | **4,4 : 1** (Zip'in kulak ucu Bruno'nun dizinde) | | Zip'in yarısı | Rex ≈ Zip boyu | Avuç içi |
 | 8 | Komedi kimliği | Tepki ustası (kaş); sabırla kazanan | Neden-sonuç motoru; hızla kaybeden | Kabuk gag'i; bürokrat | Kaos tetikçisi | Tehlikede ya da tanık |
 
 **Not (kafa bandı):** Yönergede "sarı bandana" geçiyor. Kilitli tasarım bir **sarı havlu kumaş spor kafa bandıdır**. Bu rehber her dünyada bu tasarımı korur; "bandana" (bağlanan üçgen eşarp) tasarımına geçilmez.
@@ -153,7 +153,7 @@ WORLD: a soft dreamy outer space: deep navy sky with turquoise nebula glow, a mo
 | Zip | "Taş Zip": gözlük yerine **turuncu çerçeveli taş halka gözlük** |
 | Krank | Kabuk: fosil sarmal kabuk |
 | Martılar | Tüylü, biraz iri "ilkel" martılar; aynı karakterler |
-| Kural | Dinozor yok; dev kertenkele görünümü yalnız Tombul'un kostümü |
+| Kural | Dinozor yok; dev kertenkele görünümü yalnız Biscuit'in kostümü |
 
 **WORLD LOCK:**
 ```
@@ -164,12 +164,12 @@ WORLD: a friendly prehistoric version of the island: giant ferns, smooth river s
 
 | Alan | Tanım |
 |---|---|
-| Giriş | Hikâye çerçevesi: Bruno'nun Minnoş'a sayfalarını çevirdiği resimli kitap; dalga sayfadan taşar |
+| Giriş | Hikâye çerçevesi: Bruno'nun Pip'e sayfalarını çevirdiği resimli kitap; dalga sayfadan taşar |
 | Palet | Ana palet + eski kağıt sepyası, gemi ahşabı kahvesi, yelken krem |
 | Malzeme ve ışık | Resimli kitap dokusu kenarlarda; içi ana 3D stil |
 | Bruno | Tayfa: **kafa bandı aynı** + çizgili yelek |
 | Zip | "Kaptan Zip": üç köşe şapka bandın değil gözlüğün **arkasında**, gözlük görünür; göz bandı yok |
-| Gak | "Kaptan Gak": rakip gemi; yaprak göz bandı |
+| Rex | "Kaptan Rex": rakip gemi; yaprak göz bandı |
 | Krank | Kabuk: hazine sandığı |
 | Gemi-Ev | Gerçek yelkenli olarak denize iner |
 | Kural | Silah yok; düello tahta kaşıkla ve su balonuyla; kafatası sembolü yok, yerine pankek ve çatal amblemi (yazısız) |
@@ -204,7 +204,7 @@ WORLD: a rounded, friendly solarpunk future city: smooth white and turquoise tow
 | Giriş | Gerektirmez; ana dünyada "yarış kamerası" dili. İsteğe bağlı olarak Zip'in kask kamerası bakışı |
 | Palet | Ana palet; yüksek kontrast öğle ışığı; çamur düzlüğünde gri-kahve |
 | Malzeme ve ışık | Ana stil; hareket bulanıklığı; toz ve kum partikülleri |
-| Araçlar | Her araç karakterinin malzemesinden: Bruno hamak ve ahşap; Zip roket hurdası; Krank tost makinesi; Gak sörf tahtası; Tombul karpuz; Minnoş yaprak |
+| Araçlar | Her araç karakterinin malzemesinden: Bruno hamak ve ahşap; Zip roket hurdası; Krank tost makinesi; Rex sörf tahtası; Biscuit karpuz; Pip yaprak |
 | Kural | Sponsor, numara, bayrak deseni, eşya kutusu ve sıralama göstergesi yok; bitiş çizgisi ip ve palmiye kemeri |
 
 **WORLD LOCK:**
@@ -234,7 +234,7 @@ WORLD: the main island as a racing course: low tracking camera, motion blur, fly
 |---|---|
 | D1 | Dönemsel bölümler ana STYLE LOCK'u kullanır; yalnız palet ağırlığı ve ışık değişir (Belge L, X tablosu) |
 | D2 | Kostümler tasarımın üstüne giyilir; kafa bandı, gözlük, yüz ve göz rengi görünür kalır |
-| D3 | Kostüm ya da dekor bölüm sonunda kaldırılır veya yalnız dekor olarak kalır (X03: çorap bant Minik'in saksısında) |
+| D3 | Kostüm ya da dekor bölüm sonunda kaldırılır veya yalnız dekor olarak kalır (X03: çorap bant Sprout'un saksısında) |
 | D4 | Dekor gerçek ada malzemesinden yapılır: deniz kabuğu, palmiye yaprağı, şişe, hurda. Satın alınmış görünen marka ürün yok |
 | D5 | Kar, yalnız X01'de tek bir kar tanesi olarak; tipi ve kar örtüsü yok (E02 ayrımı) |
 | D6 | Halloween: korku yok; mor ve turuncu palet, gülen hindistancevizi fenerleri (E09 ayrımı) |

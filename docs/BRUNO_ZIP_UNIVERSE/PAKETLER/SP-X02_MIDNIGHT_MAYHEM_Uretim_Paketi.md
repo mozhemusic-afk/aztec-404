@@ -12,18 +12,18 @@
 Yılbaşı akşamı Bruno ipe ölçerek uzun bir sofra kurar. Zip geri sayım kulesini getirir: üzerinde boyalı ay olan dev ahşap bir çark, altında 12 tava çanı ve çarkı ilerleten bir su damlası zamanlayıcısı.
 
 - Krank parti şapkası kabuğuyla gelip cılız bir düdük öttürür.
-- Gak kuleye poz vermeye konar; çark eğilir, damla kabı dökülür, çark sıkışır.
+- Rex kuleye poz vermeye konar; çark eğilir, damla kabı dökülür, çark sıkışır.
 - Zip tamire tırmanır, Bruno kuleyi aşağıdan tutar.
 - Gerçek ay hızla yükselir. Tamir bir yayı fırlatır; tabaklar domino gibi devrilir, konfeti torbası Bruno'nun üstünde patlar.
-- Minnoş yanlış ipi çeker ve ışık gösterisi erken, yanlış sırayla yanar. Krank'ın düdüğü çarka kaçar; çark ters döner.
+- Pip yanlış ipi çeker ve ışık gösterisi erken, yanlış sırayla yanar. Krank'ın düdüğü çarka kaçar; çark ters döner.
 
 Bruno derin bir nefes alır. İkisi çarkı elle, yavaşça çevirir; boyalı ay tepeye ulaşır, 12 tava çalar. Ama gökteki gerçek ay çoktan tepeyi geçmiştir: gece yarısını kaçırmışlardır. Bruno sessizce gülmeye başlar, Zip de ona katılır.
 
-O anda gökyüzünde bir meteor yağmuru başlar. Herkes dev hamakta yan yana yatar. Zip'in fener çarkı yelkene yılın gölge resimlerini düşürür; ninni ve ıslık birlikte çalar. Minnoş'un ayağı 12. tavaya değer: son, yumuşak bir çan sesi.
+O anda gökyüzünde bir meteor yağmuru başlar. Herkes dev hamakta yan yana yatar. Zip'in fener çarkı yelkene yılın gölge resimlerini düşürür; ninni ve ıslık birlikte çalar. Pip'in ayağı 12. tavaya değer: son, yumuşak bir çan sesi.
 
 - **Duygusal adım:** Kusursuz kutlama değil, birlikte geçirilen zaman.
 - **Yazısız gece yarısı:** Boyalı ay çentiğe ulaşır + 12 tava + gökteki gerçek ay.
-- **Sabit gag'ler:** Gözlük (4.4'te kayar) · tek kaş (3.6) · Krank'ın kabuğu: parti şapkası · Tombul puding çalar (2.2).
+- **Sabit gag'ler:** Gözlük (4.4'te kayar) · tek kaş (3.6) · Krank'ın kabuğu: parti şapkası · Biscuit puding çalar (2.2).
 
 ---
 
@@ -58,12 +58,12 @@ Dikey kodlar: **O** orta kırpma · **K** kaydırılmış pencere · **T** pence
 | 1.2 | 00:10–00:15 | MED | Zip geri sayım kulesini getirir | Music: proud brass flourish. Sound: wheels creaking. Voice: Zip's proud chirp. | O |
 | 1.3 | 00:15–00:20 | CU | Boyalı ay tepeden bir çentik aşağıda; damla zamanlayıcı | Music: ticking alone. Sound: drip, drip. | O |
 | 1.4 | 00:20–00:25 | MED | Krank parti şapkasıyla gelir, cılız düdük | Music: sad trombone blip. Sound: weak toot. Voice: Krank's grumpy click. | O |
-| 1.5 | 00:25–00:29 | MED | Rayda üç martı atıştırmalık kaselere bakar | Music: sneaky woodwind. Voice: Tombul's hungry gulp. | K |
+| 1.5 | 00:25–00:29 | MED | Rayda üç martı atıştırmalık kaselere bakar | Music: sneaky woodwind. Voice: Biscuit's hungry gulp. | K |
 | 1.6 | 00:29–00:34 | MED | Bruno son bardağı koyar, kusursuz hizalama | Music: warm chord. Voice: Bruno's satisfied hum. | O |
 | **P2** | | | **The tower jams** | | |
 | 2.1 | 00:34–00:39 | MED | Zip renkli şişe fenerlerini gövdeye dizer | Music: twinkly marimba. Sound: glass clinks. | T |
-| 2.2 | 00:39–00:44 | MED | Tombul puding çalar; Bruno boş tabağı düzeltir | Music: comic bassoon. Sound: gulp. Voice: Bruno's patient sigh. | O |
-| 2.3 | 00:44–00:49 | MED | Gak kuleye konar; çark eğilir, damla kabı dökülür | Music: wobbling tuba. Sound: creak, splash. | O |
+| 2.2 | 00:39–00:44 | MED | Biscuit puding çalar; Bruno boş tabağı düzeltir | Music: comic bassoon. Sound: gulp. Voice: Bruno's patient sigh. | O |
+| 2.3 | 00:44–00:49 | MED | Rex kuleye konar; çark eğilir, damla kabı dökülür | Music: wobbling tuba. Sound: creak, splash. | O |
 | 2.4 | 00:49–00:54 | CU | Çark sıkışır; ay durur; damla durur | Music: ticking stops dead. Sound: grinding. | O |
 | 2.5 | 00:54–00:59 | MED | Zip ağzında anahtarla kuleye tırmanır | Music: urgent strings. Sound: scrambling claws. Voice: Zip's muffled chitter. | T |
 | 2.6 | 00:59–01:04 | MED | Kule sallanır; Bruno gözleri kapalı, kıpırtısız tutar | Music: one long held cello note. Sound: creaking wood. | O |
@@ -71,7 +71,7 @@ Dikey kodlar: **O** orta kırpma · **K** kaydırılmış pencere · **T** pence
 | 3.1 | 01:04–01:09 | WIDE | Gerçek ay lagünün üstünde hızla yükselir | Music: ticking returns, faster. Sound: waves. | O |
 | 3.2 | 01:09–01:14 | MED | Yay fırlar, sofrada seker; tabaklar domino gibi devrilir | Music: xylophone cascade. Sound: boing, clatter-clatter. | T |
 | 3.3 | 01:14–01:19 | MED | Bruno tabakları tek tek yakalar; konfeti torbası patlar | Music: cymbal crash. Sound: catches, pop. Voice: Bruno's surprised 'oof'. | O |
-| 3.4 | 01:19–01:24 | MED | Minnoş yanlış ipi çeker; ışıklar erken ve karışık yanar | Music: chaotic synth twinkles. Voice: Minnoş's alarmed peep. | O |
+| 3.4 | 01:19–01:24 | MED | Pip yanlış ipi çeker; ışıklar erken ve karışık yanar | Music: chaotic synth twinkles. Voice: Pip's alarmed peep. | O |
 | 3.5 | 01:24–01:29 | MED | Krank'ın düdüğü dişliye kaçar; çark ters döner | Music: reversed tape whoop. Sound: whirring. Voice: Krank's angry clicks. | O |
 | 3.6 | 01:29–01:34 | CU | Konfeti içindeki Bruno göğe, sonra kaosa bakar; karar | Music: everything drops out but a soft tick. | O |
 | **P4** | | | **Missed it** | | |
@@ -87,7 +87,7 @@ Dikey kodlar: **O** orta kırpma · **K** kaydırılmış pencere · **T** pence
 | 5.3 | 02:14–02:19 | MED | Zip fener çarkını döndürür; yelkende gölge resimler | Music: gentle music box. Sound: drum turning. | O |
 | 5.4 | 02:19–02:24 | MED | Herkes dev hamakta; Zip Bruno'nun göğsünde | Music: warm strings. Sound: hammock creak. | O |
 | 5.5 | 02:24–02:29 | CU | Bruno ninniyi mırıldanır; Zip ıslıkla cevap verir | Music: soft harmony. Voice: hum and whistle. | O |
-| 5.6 | 02:29–02:34 | WIDE | Geri çekilme; Minnoş'un ayağı 12. tavaya değer: son çan | Music: final warm chord. Sound: chime, waves. | O |
+| 5.6 | 02:29–02:34 | WIDE | Geri çekilme; Pip'in ayağı 12. tavaya değer: son çan | Music: final warm chord. Sound: chime, waves. | O |
 
 - **Hook:** 3.2 (4 sn), fırlayan yay ve domino tabaklar.
 - **Gerçek ay sürekliliği:** P1 ufukta, P3 yükseliyor, P4 tepeyi geçmiş, P5 batı gökyüzünde. Her part promptunda ayın konumu yazılı.
@@ -146,7 +146,7 @@ Wide night shot of [GEMI-EV] under a sky full of meteor streaks, the moon low in
 ### PART 1 · 00:04–00:34 · Setting up
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. New Year's Eve on a tropical island: deep navy night, warm lantern yellow, coloured bottle lights, lagoon turquoise. Silent chaos comedy. 16:9, key action in the central third. Six shots with hard cuts. The real moon sits low on the horizon.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Gak tall and smug, Tombul round, Minnoş small and shy. Countdown tower and lanterns: Image 6.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Rex tall and smug, Biscuit round, Pip small and shy. Countdown tower and lanterns: Image 6.
 SHOT 1 [00-06s] Dusk wide, deep blue sky, low moon on the horizon: Bruno lays a long table on the deck, measuring each place with a string. Music: neat pizzicato over ticking. Sound: clockwork tick, waves.
 HARD CUT.
 SHOT 2 [06-11s] Zip wheels out his countdown tower: a big wooden wheel with a painted moon, twelve pans hanging below. Music: proud brass flourish. Sound: wheels creaking. Voice: Zip's proud chirp.
@@ -155,7 +155,7 @@ SHOT 3 [11-16s] Close: the painted moon sits one notch below the top; a water-dr
 HARD CUT.
 SHOT 4 [16-21s] Krank arrives wearing a paper party-hat cone and blows a tiny horn: a pathetic toot. Music: sad trombone blip. Sound: weak toot. Voice: Krank's grumpy click.
 HARD CUT.
-SHOT 5 [21-25s] Three gulls on the rail stare at the snack bowls, heads tilting in sync. Music: sneaky woodwind. Voice: Tombul's hungry gulp.
+SHOT 5 [21-25s] Three gulls on the rail stare at the snack bowls, heads tilting in sync. Music: sneaky woodwind. Voice: Biscuit's hungry gulp.
 HARD CUT.
 SHOT 6 [25-30s] Bruno sets the last cup and steps back: perfect alignment. A deep satisfied breath. Music: warm chord. Voice: Bruno's satisfied hum.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. A ticking clockwork motif runs under the score until Part 4.
@@ -165,12 +165,12 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 2 · 00:34–01:04 · The tower jams
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. New Year's Eve on a tropical island: deep navy night, warm lantern yellow, coloured bottle lights, lagoon turquoise. Silent chaos comedy. 16:9, key action in the central third. Six shots with hard cuts. The real moon is rising.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Gak tall and smug, Tombul round, Minnoş small and shy. Countdown tower and lanterns: Image 6.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Rex tall and smug, Biscuit round, Pip small and shy. Countdown tower and lanterns: Image 6.
 SHOT 1 [00-05s] Zip strings coloured-bottle lanterns along the ship's hull and up the windmill blades. Music: twinkly marimba. Sound: glass clinks.
 HARD CUT.
-SHOT 2 [05-10s] Tombul swipes a pudding; Bruno silently re-centres the empty plate. Music: comic bassoon. Sound: gulp. Voice: Bruno's patient sigh.
+SHOT 2 [05-10s] Biscuit swipes a pudding; Bruno silently re-centres the empty plate. Music: comic bassoon. Sound: gulp. Voice: Bruno's patient sigh.
 HARD CUT.
-SHOT 3 [10-15s] Gak lands on top of the countdown tower to pose; his weight tilts the wheel; the drip cup spills. Music: wobbling tuba. Sound: creak, splash.
+SHOT 3 [10-15s] Rex lands on top of the countdown tower to pose; his weight tilts the wheel; the drip cup spills. Music: wobbling tuba. Sound: creak, splash.
 HARD CUT.
 SHOT 4 [15-20s] Close: the wheel grinds and jams; the painted moon stops; drip, drip... nothing. Music: ticking stops dead. Sound: grinding.
 HARD CUT.
@@ -184,14 +184,14 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 3 · 01:04–01:34 · Race against the moon
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. New Year's Eve on a tropical island: deep navy night, warm lantern yellow, coloured bottle lights, lagoon turquoise. Silent chaos comedy. 16:9, key action in the central third. Six shots with hard cuts. The real moon climbs fast toward the top of the sky.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Gak tall and smug, Tombul round, Minnoş small and shy. Countdown tower and lanterns: Image 6.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Rex tall and smug, Biscuit round, Pip small and shy. Countdown tower and lanterns: Image 6.
 SHOT 1 [00-05s] Wide: the real moon climbs fast over the lagoon; time is running out. Music: ticking returns, faster. Sound: waves.
 HARD CUT.
 SHOT 2 [05-10s] A spring pops from the gear and ricochets across the table; plates fall in a domino line. Music: xylophone cascade. Sound: boing, clatter-clatter.
 HARD CUT.
 SHOT 3 [10-15s] Bruno catches plate, plate, plate, too many; a confetti bag bursts over his head. Music: cymbal crash. Sound: catches, pop. Voice: Bruno's surprised 'oof'.
 HARD CUT.
-SHOT 4 [15-20s] Minnoş pulls the wrong rope to help: the lantern lights switch on early in the wrong colours, blinking out of order. Music: chaotic synth twinkles. Voice: Minnoş's alarmed peep.
+SHOT 4 [15-20s] Pip pulls the wrong rope to help: the lantern lights switch on early in the wrong colours, blinking out of order. Music: chaotic synth twinkles. Voice: Pip's alarmed peep.
 HARD CUT.
 SHOT 5 [20-25s] Krank's party horn is sucked into the gear; the wheel spins backwards. Music: reversed tape whoop. Sound: whirring. Voice: Krank's angry clicks.
 HARD CUT.
@@ -203,7 +203,7 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 4 · 01:34–02:04 · Missed it
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. New Year's Eve on a tropical island: deep navy night, warm lantern yellow, coloured bottle lights, lagoon turquoise. Silent chaos comedy. 16:9, key action in the central third. Six shots with hard cuts. The real moon has already passed the top of the sky.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Gak tall and smug, Tombul round, Minnoş small and shy. Countdown tower and lanterns: Image 6.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Rex tall and smug, Biscuit round, Pip small and shy. Countdown tower and lanterns: Image 6.
 SHOT 1 [00-05s] Bruno takes the wrench from Zip gently; together they turn the big gear by hand, slow and steady. Music: steady low strings. Sound: heavy clicks.
 HARD CUT.
 SHOT 2 [05-10s] The wheel creaks forward; the painted moon reaches the top notch; the twelve pans begin to chime left to right. Music: the chimes become the melody. Sound: pan bells.
@@ -222,10 +222,10 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 5 · 02:04–02:34 · Shooting stars
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. New Year's Eve on a tropical island: deep navy night, warm lantern yellow, coloured bottle lights, lagoon turquoise. Silent chaos comedy. 16:9, key action in the central third. Six shots with hard cuts. The real moon is low in the western sky; meteors streak across the stars.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Gak tall and smug, Tombul round, Minnoş small and shy. Countdown tower and lanterns: Image 6.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank (Image 5): grumpy coral-orange hermit crab in a paper party-hat cone shell. Gulls (Image 5): Rex tall and smug, Biscuit round, Pip small and shy. Countdown tower and lanterns: Image 6.
 SHOT 1 [00-05s] Wide: a streak across the sky, then another; a meteor shower begins. Music: shimmering harp. Sound: soft whooshes.
 HARD CUT.
-SHOT 2 [05-10s] The gulls wake, Krank peeks out of his party hat, Minik's leaves lift: everyone looks up. Music: wonder strings. Voice: gulls' soft coos.
+SHOT 2 [05-10s] The gulls wake, Krank peeks out of his party hat, Sprout's leaves lift: everyone looks up. Music: wonder strings. Voice: gulls' soft coos.
 HARD CUT.
 SHOT 3 [10-15s] Zip spins the lantern drum: shadow pictures on the sail, a pancake, a mango, a kite, a hammock, the year together. Music: gentle music box. Sound: drum turning.
 HARD CUT.
@@ -233,7 +233,7 @@ SHOT 4 [15-20s] Everyone squeezes into the big hammock: Zip on Bruno's chest, gu
 HARD CUT.
 SHOT 5 [20-25s] Close: Bruno hums a gentle four-note lullaby; Zip answers with a three-note whistle; they harmonise. Music: soft harmony. Voice: hum and whistle.
 HARD CUT.
-SHOT 6 [25-30s] Wide pull-back: the ship house under falling stars; Minnoş's foot taps the twelfth pan: one last soft chime. Music: final warm chord. Sound: chime, waves.
+SHOT 6 [25-30s] Wide pull-back: the ship house under falling stars; Pip's foot taps the twelfth pan: one last soft chime. Music: final warm chord. Sound: chime, waves.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. A ticking clockwork motif runs under the score until Part 4.
 CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; no on-screen text, numbers, subtitles, logos or watermark; no numbers, no clock digits, no fireworks explosions, no fire; no extra characters.
 ```

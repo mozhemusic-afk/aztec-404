@@ -5,7 +5,7 @@
 **V2 ile ilişki:** `../BRUNO_ZIP_S01_V2/` değiştirilmedi. V3, V2'nin omurgasını korur ve onu genişletir:
 - Spiral parçaları ve kuralları aynı.
 - Her bölümün kritik seçimi ve duygusal adımı aynı.
-- Süreklilik aynı: gün sırası, kavanoz sayısı, Krank'ın kabukları, Minik, pan duvarı.
+- Süreklilik aynı: gün sırası, kavanoz sayısı, Krank'ın kabukları, Sprout, pan duvarı.
 - Sezon finali aynı.
 
 Değişen tek şey bölümlerin ortası: tırmanma artık adaya yayılıyor.
@@ -40,40 +40,40 @@ Değişen tek şey bölümlerin ortası: tırmanma artık adaya yayılıyor.
 1. **Kural koy, sonra boz.** Her sahnede bir beklenti kurulur ve 10 sn içinde ters döner.
 2. **Üçleme.** Aynı gag üç kez denenir; üçüncüsü hep farklı biter.
 3. **Kaos zinciri.** Bir mekândaki kaos, sonraki mekânın sorununu doğurur (pankek → samurun pazarı → martılar).
-4. **Tepki planı.** Büyük gag'den sonra mutlaka bir yan karakterin tepkisi gelir (Krank, Uyuşuk, Fıstık, martılar).
+4. **Tepki planı.** Büyük gag'den sonra mutlaka bir yan karakterin tepkisi gelir (Krank, Snooze, Peanut, martılar).
 5. **Duygu anı korunur.** Kaos ne kadar büyürse büyüsün, P7'deki kritik seçim sessiz ve yavaş anlatılır.
 
 ---
 
 ## 2 · Yeni karakterler (dozunda: 2 kalıcı)
 
-### FISTIK · Su samuru tüccar (kaos motoru)
+### PEANUT · Su samuru tüccar (kaos motoru)
 Hiperaktif, açıkgöz ve iyi kalpli bir su samuru. Hep sırtüstü yüzer, karnının üstünde bir şeyler taşır. Lagün ağzında, fıçı ve tahtalardan bir **Yüzen Pazar**'ı vardır: tencereler, çaydanlıklar, lambalar, çanlar, şişeler. Her şeyi takas eder; kriz anında hemen tezgâh kurar.
 
 - **İşlevi:** Kaosu adaya taşır, ticarete çevirir. Zip'in hurda kaynağıdır. Bruno ve Zip'e karşı rakip değil, şakacı bir komşudur.
 - **İmza gag:** Küçük pirinç zilini çalar ve "pazar açık" der gibi kollarını açar. Her bölümde bir kez **tezgâh kurar.**
 - **Sınır:** Bölüm başına en fazla 2 part görünür. Çözümü asla o bulmaz.
-- **Prompt adı:** *the otter* (İngilizce, Türkçe karakter yok).
+- **Prompt adı:** CAST satırında *Peanut the otter*, sahne metninde *the otter*.
 
 ```
-FISTIK (the otter): a cheerful, hyperactive cartoon sea otter, sleek chocolate-brown fur with a cream-coloured face and chest, round shiny black eyes, long white whiskers, small round ears, a small faded red cap; usually floating on his back in the water, holding things on his belly. About the size of Zip, a little longer. He runs a floating market: a raft of barrels and planks hung with pots, kettles, oil lamps, glass bottles and a small brass bell.
+PEANUT (the otter): a cheerful, hyperactive cartoon sea otter, sleek chocolate-brown fur with a cream-coloured face and chest, round shiny black eyes, long white whiskers, small round ears, a small faded red cap; usually floating on his back in the water, holding things on his belly. About the size of Zip, a little longer. He runs a floating market: a raft of barrels and planks hung with pots, kettles, oil lamps, glass bottles and a small brass bell.
 ```
 
-### UYUŞUK · Tembel hayvan (yavaşlık gag'i)
+### SNOOZE · Tembel hayvan (yavaşlık gag'i)
 Palmiye Korusu'nda baş aşağı sallanan, dünyanın en yavaş komşusu. Her hareketi bir bölüm sürer. Etrafında kaos koparken o tek bir esnemeyi bitirmeye çalışır.
 
 - **İşlevi:** Kaosun tam tersi, ritim kırıcı. Bir bölümde başlattığı hareketi bölüm sonunda bitirir ("koşan gag").
 - **İmza gag:** Herkes kaçarken o yavaşça el sallar. Sahne bittiğinde hâlâ sallıyordur.
 - **Sınır:** Çoğunlukla arka plan ve tepki planı; olayı çözmez.
-- **Prompt adı:** *the sloth*.
+- **Prompt adı:** CAST satırında *Snooze the sloth*, sahne metninde *the sloth*.
 
 ```
-UYUSUK (the sloth): a very slow, sleepy cartoon three-toed sloth, shaggy beige fur with a faint green tint, dark brown eye patches, a permanent gentle sleepy smile, long curved pale claws; usually hanging upside down from a palm branch. Every movement is extremely slow. About as tall as Bruno's waist when hanging.
+SNOOZE (the sloth): a very slow, sleepy cartoon three-toed sloth, shaggy beige fur with a faint green tint, dark brown eye patches, a permanent gentle sleepy smile, long curved pale claws; usually hanging upside down from a palm branch. Every movement is extremely slow. About as tall as Bruno's waist when hanging.
 ```
 
 **Konuk karakterler (yalnız kendi bölümünde, V2'den):** uğur böceği (E04), temizlik robotu (E05), büyük keşiş yengeci (E07).
 
-**Martı isimleri prompt'larda:** Gak → *the tall gull*, Tombul → *the chubby gull*, Minnoş → *the little gull*.
+**Martı isimleri prompt'larda:** Rex → *the tall gull*, Biscuit → *the chubby gull*, Pip → *the little gull*.
 
 ---
 
@@ -82,8 +82,8 @@ UYUSUK (the sloth): a very slow, sleepy cartoon three-toed sloth, shaggy beige f
 | Mekân | Tarif | Bölümler |
 |---|---|---|
 | **Gemi-Ev** | Veranda, atölye, kule, makaralı iskele | Hepsi |
-| **Palmiye Korusu** | Sık palmiyeler, sarmaşıklar; Uyuşuk'un dalı | E01, E02, E03, E04, E05, E06, E08, E09 |
-| **Yüzen Pazar** | Lagün ağzında Fıstık'ın sal-pazarı | E01, E02, E03, E04, E05, E06, E07, E09, E10 |
+| **Palmiye Korusu** | Sık palmiyeler, sarmaşıklar; Snooze'un dalı | E01, E02, E03, E04, E05, E06, E08, E09 |
+| **Yüzen Pazar** | Lagün ağzında Peanut'ın sal-pazarı | E01, E02, E03, E04, E05, E06, E07, E09, E10 |
 | **Kum Tepeleri** | Dalgalı kumullar, kovalamaca alanı | E01, E04, E06 |
 | **Muz Tepesi** | Muz ağaçlarıyla kaplı dik yamaç, tepede halat köprü | E01, E02 |
 | **Yankı Mağarası** | Sahil kayalarında, sesi on kez geri veren mağara | E03 |
@@ -102,19 +102,19 @@ UYUSUK (the sloth): a very slow, sleepy cartoon three-toed sloth, shaggy beige f
 
 | # | Sayfa | Bölüm | Öncelik |
 |---|---|---|---|
-| R15 | Fıstık karakter sayfası + Yüzen Pazar | E01'den itibaren | **Yüksek** |
-| R16 | Uyuşuk karakter sayfası (baş aşağı, yavaş el sallama) | E01'den itibaren | **Yüksek** |
+| R15 | Peanut karakter sayfası + Yüzen Pazar | E01'den itibaren | **Yüksek** |
+| R16 | Snooze karakter sayfası (baş aşağı, yavaş el sallama) | E01'den itibaren | **Yüksek** |
 | R17 | Ada haritası (yukarıda) | Hepsi | Orta |
 | R18 | Muz Tepesi + halat köprü, Kum Tepeleri, Yankı Mağarası (3 ortam paneli) | E01–E04 | Orta |
 
-**R15 · Fıstık + Yüzen Pazar**
+**R15 · Peanut + Yüzen Pazar**
 ```
-[STYLE LOCK] Character model sheet, 16:9, clean warm off-white background, matching the attached sheets' style. FISTIK (the otter) [lock above]: front, side, back; floating on his back holding a kettle on his belly; ringing a small brass bell with open arms; standing next to [ZIP] for scale (about the same height, a little longer). Beside him THE FLOATING MARKET: a raft of barrels and planks hung with pots, kettles, oil lamps, glass bottles and a small brass bell. [NEGATIVE]
+[STYLE LOCK] Character model sheet, 16:9, clean warm off-white background, matching the attached sheets' style. PEANUT (the otter) [lock above]: front, side, back; floating on his back holding a kettle on his belly; ringing a small brass bell with open arms; standing next to [ZIP] for scale (about the same height, a little longer). Beside him THE FLOATING MARKET: a raft of barrels and planks hung with pots, kettles, oil lamps, glass bottles and a small brass bell. [NEGATIVE]
 ```
 
-**R16 · Uyuşuk**
+**R16 · Snooze**
 ```
-[STYLE LOCK] Character model sheet, 16:9, clean warm off-white background, matching the attached sheets' style. UYUSUK (the sloth) [lock above]: hanging upside down from a palm branch, front and side; a slow sleepy wave with one long claw; a huge slow yawn; standing awkwardly on the ground; next to [BRUNO] for scale (hanging, he reaches Bruno's waist). [NEGATIVE]
+[STYLE LOCK] Character model sheet, 16:9, clean warm off-white background, matching the attached sheets' style. SNOOZE (the sloth) [lock above]: hanging upside down from a palm branch, front and side; a slow sleepy wave with one long claw; a huge slow yawn; standing awkwardly on the ground; next to [BRUNO] for scale (hanging, he reaches Bruno's waist). [NEGATIVE]
 ```
 
 **R18 · Yeni mekânlar**
@@ -128,21 +128,21 @@ UYUSUK (the sloth): a very slow, sleepy cartoon three-toed sloth, shaggy beige f
 
 | Bölüm | Süre | Mekânlar | Yeni karakter dozu | Kaos fikri |
 |---|---|---|---|---|
-| E01 Pankek Protokolü | 4:35 | Gemi-Ev, Kum Tepeleri, Palmiye Korusu, Yüzen Pazar, Muz Tepesi | Fıstık ve Uyuşuk tanıtılır | Kaçak pankek makinesi Krank'ı tost makinesinde kızak gibi sürükleyerek bütün adayı turlar |
-| E02 Buz Gibi Ada | 4:35 | Gemi-Ev, Palmiye Korusu, Şelale, Lagün, Muz Tepesi | Uyuşuk donar (kimse fark etmez), Fıstık kayak kiralar | Tropik adada kış; Tombul'un dev kartopu |
-| E03 Sessizlik Makinesi | 4:35 | Gemi-Ev, Palmiye Korusu, Yankı Mağarası, Yüzen Pazar | Uyuşuk'un horlaması, Fıstık'ın zili | Bruno uyuyacak yer arar; ses balonu adanın üstünde şişer |
-| E04 Minik Misafir | 4:35 | Gemi-Ev, Palmiye Korusu, Kum Tepeleri, Yüzen Pazar, kıyı | Fıstık'ın pazarı dağılır | Dev böcek + dev hindistancevizi + dev ayakkabı |
-| E05 Tertip Robotu | 4:35 | Gemi-Ev, Palmiye Korusu, Yüzen Pazar, lagün | Robot Uyuşuk'u tarar, Fıstık'ın pazarını renge göre dizer | Robot bütün adayı düzene sokar, dalgaları bile tırmıkla düzeltmeye çalışır |
-| E06 Mıknatıs Günü | 4:35 | Gemi-Ev, Kum Tepeleri, Palmiye Korusu, Yüzen Pazar, kule | Fıstık tavasıyla su kayağı yapar | Tava topu adadaki bütün metali toplayıp dev bir topa dönüşür |
-| E07 Lagün Kahramanı | 4:35 | Sığlık, iskele, resif, batık denizaltı | Fıstık yüzme hocası olur | Komik yüzme dersi → gerçek su altı kurtarma |
-| E08 Duraklat | 4:35 | Gemi-Ev, Martı Kayası, lagün, Palmiye Korusu | Gak, Fıstık'ı dalışta dondurur; Uyuşuk hızlı ileri sarılır | Gak kumandayla adanın kralı olur |
-| E09 Gece Hayaleti | 4:35 | Gemi-Ev, iskele, gece Palmiye Korusu, Yüzen Pazar kıyısı | Karanlıkta Uyuşuk'un gözleri, Fıstık'ın çamaşırları "hayalet" | Adada fırtınalı gece hayalet avı |
-| E10 Spiral | 5:05 | İskele, Gemi-Ev, Yüzen Pazar, açık deniz, resif, kule | Fıstık ikisine aynı ipi satar; Uyuşuk'un veda el sallaması | Gizli sallar, ayrılık, dönüş |
+| E01 Pankek Protokolü | 4:35 | Gemi-Ev, Kum Tepeleri, Palmiye Korusu, Yüzen Pazar, Muz Tepesi | Peanut ve Snooze tanıtılır | Kaçak pankek makinesi Krank'ı tost makinesinde kızak gibi sürükleyerek bütün adayı turlar |
+| E02 Buz Gibi Ada | 4:35 | Gemi-Ev, Palmiye Korusu, Şelale, Lagün, Muz Tepesi | Snooze donar (kimse fark etmez), Peanut kayak kiralar | Tropik adada kış; Biscuit'in dev kartopu |
+| E03 Sessizlik Makinesi | 4:35 | Gemi-Ev, Palmiye Korusu, Yankı Mağarası, Yüzen Pazar | Snooze'un horlaması, Peanut'ın zili | Bruno uyuyacak yer arar; ses balonu adanın üstünde şişer |
+| E04 Sprout Misafir | 4:35 | Gemi-Ev, Palmiye Korusu, Kum Tepeleri, Yüzen Pazar, kıyı | Peanut'ın pazarı dağılır | Dev böcek + dev hindistancevizi + dev ayakkabı |
+| E05 Tertip Robotu | 4:35 | Gemi-Ev, Palmiye Korusu, Yüzen Pazar, lagün | Robot Snooze'u tarar, Peanut'ın pazarını renge göre dizer | Robot bütün adayı düzene sokar, dalgaları bile tırmıkla düzeltmeye çalışır |
+| E06 Mıknatıs Günü | 4:35 | Gemi-Ev, Kum Tepeleri, Palmiye Korusu, Yüzen Pazar, kule | Peanut tavasıyla su kayağı yapar | Tava topu adadaki bütün metali toplayıp dev bir topa dönüşür |
+| E07 Lagün Kahramanı | 4:35 | Sığlık, iskele, resif, batık denizaltı | Peanut yüzme hocası olur | Komik yüzme dersi → gerçek su altı kurtarma |
+| E08 Duraklat | 4:35 | Gemi-Ev, Martı Kayası, lagün, Palmiye Korusu | Rex, Peanut'ı dalışta dondurur; Snooze hızlı ileri sarılır | Rex kumandayla adanın kralı olur |
+| E09 Gece Hayaleti | 4:35 | Gemi-Ev, iskele, gece Palmiye Korusu, Yüzen Pazar kıyısı | Karanlıkta Snooze'un gözleri, Peanut'ın çamaşırları "hayalet" | Adada fırtınalı gece hayalet avı |
+| E10 Spiral | 5:05 | İskele, Gemi-Ev, Yüzen Pazar, açık deniz, resif, kule | Peanut ikisine aynı ipi satar; Snooze'un veda el sallaması | Gizli sallar, ayrılık, dönüş |
 
 **Koşan gag'ler (sezon boyu):**
-- **Uyuşuk'un esnemesi:** Uyuşuk E08'de bir esneme başlatır ve onu E08'in sonunda bitirir.
-- **Uyuşuk'un el sallaması:** E10'da başlattığı veda el sallaması, finalin son karesinde "hoş geldin"e dönüşür.
-- **Fıstık'ın tezgâhı:** Her bölümde bir kez tezgâh kurar; satılan şey hep o bölümün kaosudur (pankek, kar, sessizlik…).
+- **Snooze'un esnemesi:** Snooze E08'de bir esneme başlatır ve onu E08'in sonunda bitirir.
+- **Snooze'un el sallaması:** E10'da başlattığı veda el sallaması, finalin son karesinde "hoş geldin"e dönüşür.
+- **Peanut'ın tezgâhı:** Her bölümde bir kez tezgâh kurar; satılan şey hep o bölümün kaosudur (pankek, kar, sessizlik…).
 - **Kırmızı acil kol:** E02'den itibaren her bölümde bir kez görünür (V2 kuralı).
 
 ---

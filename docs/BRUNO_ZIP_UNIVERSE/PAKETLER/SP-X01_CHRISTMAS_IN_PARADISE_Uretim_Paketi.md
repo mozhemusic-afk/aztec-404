@@ -2,7 +2,7 @@
 
 **Kaynaklar:** Belge M (SP-X01 çekim akışı), Belge L, Belge N, Sanat Yönetimi (kilitler, §7 dikey kırpma, §8 HappyWan).  
 **Format:** 6 × 30 sn HappyWan partı = 180 sn gövde + 4 sn hook (gövdeden kesilir) = **03:04**. 1080p, 16:9, ses açık.  
-**Canon:** SEASONAL SPECIAL. **Varsayılan: spoiler-safe** (Aralık 2026'da S1'den önce yayınlanabilir): rüzgâr kulesi parlamaz, Minik'te çiçek yok, Krank'ın evi hediye kutusu/yıldız (tost makinesi görünmez). Aralık 2027'de Ara Dönem versiyonu: kule turkuaz parlar, Minik'te beyaz çiçek ve uğur böceği.  
+**Canon:** SEASONAL SPECIAL. **Varsayılan: spoiler-safe** (Aralık 2026'da S1'den önce yayınlanabilir): rüzgâr kulesi parlamaz, Sprout'ta çiçek yok, Krank'ın evi hediye kutusu/yıldız (tost makinesi görünmez). Aralık 2027'de Ara Dönem versiyonu: kule turkuaz parlar, Sprout'ta beyaz çiçek ve uğur böceği.  
 **Hook (EN):** *Who is hiding inside the Christmas star?*
 
 ---
@@ -14,13 +14,13 @@ Gün doğumunda Bruno, tropik bir Noel hazırlığına başlar. Soğuk bir tavan
 - Bruno palmiyeyi kusursuz aralıklarla süsler; martılar süsleri çalıp kendi yuvalarını süsler.
 - Krank bir hediye kutusunu kabuk yapar; Bruno onu "hediye" diye palmiyenin altına koyar.
 - Gece ikisi de kendi atölyesinde çalışır. Kakao ziyaretinde sırlar az kalsın ortaya çıkar: tarafın altı soğuk buhar üfler, Bruno'nun sırtından teneke bir çatı sarkar.
-- Zip'in makinesi önce yalnızca sulu kar yapar. Minnoş çaldığı cam kristali makinenin ağzına bırakır; Zip kristalin altı köşesini görür ve memeye kar tanesi şablonu takar.
+- Zip'in makinesi önce yalnızca sulu kar yapar. Pip çaldığı cam kristali makinenin ağzına bırakır; Zip kristalin altı köşesini görür ve memeye kar tanesi şablonu takar.
 
 Noel gecesi Krank yıldızın içine taşınmıştır. Bruno, Zip'e teneke kutulardan bir çatı kasabası verir; içinde Zip'in ampulü küçük bir ay gibi parlar. Zip, Bruno'yu çatıya götürür ve makine **tek bir kusursuz kar tanesi** üretir. Kar tanesi ağır çekimde adanın üzerinden süzülüp Bruno'nun avucuna düşer ve erir. Bruno yine de gülümser.
 
 - **Duygusal adım:** Hediye almak değil, sevdiğini düşünmek.
 - **E02 ayrımı:** Tipi yok. Makine bir hediye; sorun "az", çözüm tek bir kar tanesi.
-- **Sabit gag'ler:** Gözlük (1.4) · tek kaş (2.4) · Krank'ın kabuğu: hediye kutusu (2.5) → yıldız (5.2) · Tombul sulu karı yer (4.3).
+- **Sabit gag'ler:** Gözlük (1.4) · tek kaş (2.4) · Krank'ın kabuğu: hediye kutusu (2.5) → yıldız (5.2) · Biscuit sulu karı yer (4.3).
 
 ---
 
@@ -32,7 +32,7 @@ Noel gecesi Krank yıldızın içine taşınmıştır. Bruno, Zip'e teneke kutul
 
 **KAR MAKİNESİ (R-X01b):** Eski buzdolabı kompresörü + küçük fan + cam tuzluk + pirinç meme. 4.6'dan sonra memede tenekeden kesilmiş altı köşeli kar tanesi şablonu. Turkuaz parıltı **yok** (spiral nesne değil).
 
-**MİNNOŞ'UN KRİSTALİ:** Avuç içi büyüklüğünde, altı köşeli şeffaf cam süs.
+**PIP'UN KRİSTALİ:** Avuç içi büyüklüğünde, altı köşeli şeffaf cam süs.
 
 **Prompt tanımı (EN):**
 ```
@@ -64,7 +64,7 @@ Dikey kodlar: **O** orta kırpma · **K** kaydırılmış pencere · **T** pence
 | **P2** | | | **Decorating** | | |
 | 2.1 | 00:34–00:39 | WIDE | Bruno kabuk çelenklerini parmakla ölçerek asar | Music: neat marimba. Sound: shells clinking. | O |
 | 2.2 | 00:39–00:44 | MED | Martılar geçerken birer süs kapar | Music: sneaky woodwind run. Sound: wing whoosh, clink. | T |
-| 2.3 | 00:44–00:49 | MED | Martı yuvası süslenir; Minnoş suçlu suçlu kristali tutar | Music: cheeky oboe. Voice: Gak's pleased honk, Minnoş's small peep. | O |
+| 2.3 | 00:44–00:49 | MED | Martı yuvası süslenir; Pip suçlu suçlu kristali tutar | Music: cheeky oboe. Voice: Rex's pleased honk, Pip's small peep. | O |
 | 2.4 | 00:49–00:54 | CU | Bruno boşlukları görür; kaş kalkar; boşluğa kaşık asar | Music: one dry bassoon note. Sound: spoon clink. | O |
 | 2.5 | 00:54–00:59 | MED | Verandadaki hediye kutusu kıpırdar: içinde Krank | Music: jingle-bell sting. Sound: cardboard shuffle. | O |
 | 2.6 | 00:59–01:04 | MED | Bruno kutuyu kaldırır; Krank el sallar; palmiye altına bırakılır | Music: warm comic chord. Voice: Krank's grumpy click. | O |
@@ -78,9 +78,9 @@ Dikey kodlar: **O** orta kırpma · **K** kaydırılmış pencere · **T** pence
 | **P4** | | | **The machine fails** | | |
 | 4.1 | 01:34–01:39 | WIDE | Gün batımı; Bruno'nun simetrik sofrası | Music: warm strings. Sound: tiny clink. | O |
 | 4.2 | 01:39–01:44 | MED | Zip makineyi çatıya taşır; branda yelken olur | Music: struggling tuba. Sound: tarp flap. Voice: Zip's grunt. | T |
-| 4.3 | 01:44–01:49 | MED | Test: makine öksürür, Tombul'un kafasına sulu kar | Music: sad trombone into a comic plunk. Sound: splat, munching. | O |
+| 4.3 | 01:44–01:49 | MED | Test: makine öksürür, Biscuit'in kafasına sulu kar | Music: sad trombone into a comic plunk. Sound: splat, munching. | O |
 | 4.4 | 01:49–01:54 | CU | Zip makineye çöker; yalnız sulu kar | Music: lonely music box. Sound: wind. | O |
-| 4.5 | 01:54–01:59 | MED | Minnoş gelir, kristali memeye bırakır | Music: soft harp. Sound: glass tink. Voice: Minnoş's tiny peep. | O |
+| 4.5 | 01:54–01:59 | MED | Pip gelir, kristali memeye bırakır | Music: soft harp. Sound: glass tink. Voice: Pip's tiny peep. | O |
 | 4.6 | 01:59–02:04 | CU | Zip kristalin altı köşesini görür; teneke şablon keser | Music: rising strings. Sound: snip, click. Voice: Zip's three-note whistle. | T |
 | **P5** | | | **Christmas Eve** | | |
 | 5.1 | 02:04–02:10 | WIDE | Gece; fenerler tek tek yanar, yıldız parlar | Music: celesta and sleigh bells. Sound: soft clicks, waves. | O |
@@ -165,7 +165,7 @@ Close night shot on the roof of [GEMI-EV]: the brass nozzle of THE SNOW MACHINE 
 ### PART 1 · 00:04–00:34 · Two secrets
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical island at Christmas; lagoon turquoise, warm sand, sunshine yellow, coral orange, handmade red and green decorations, warm lantern light. Gentle, heartwarming silent comedy. 16:9, key action in the central third. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Props: Image 6. Minik: Bruno's tiny bonsai.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Rex tall and smug, Biscuit round and chewing, Pip small and shy. Props: Image 6. Sprout: Bruno's tiny bonsai.
 SHOT 1 [00-06s] Sunrise wide over the ship house: warm coral light, the first shell ornaments on the beach palm, a coil of lantern string on the deck. Music: soft celesta over ukulele. Sound: waves, gulls far away.
 HARD CUT.
 SHOT 2 [06-11s] Bruno studies his chalk slate: pictures of a palm, a star, a long table. He nods and ticks the palm. Pictures only. Music: tidy pizzicato. Sound: chalk tick. Voice: Bruno's content hum.
@@ -184,12 +184,12 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 2 · 00:34–01:04 · Decorating
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical island at Christmas; lagoon turquoise, warm sand, sunshine yellow, coral orange, handmade red and green decorations, warm lantern light. Gentle, heartwarming silent comedy. 16:9, key action in the central third. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Props: Image 6. Minik: Bruno's tiny bonsai.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Rex tall and smug, Biscuit round and chewing, Pip small and shy. Props: Image 6. Sprout: Bruno's tiny bonsai.
 SHOT 1 [00-05s] Bruno hangs shell garlands on the palm, measuring every gap with his finger. Perfect spacing. Music: neat marimba. Sound: shells clinking.
 HARD CUT.
-SHOT 2 [05-10s] Gak, Tombul and Minnoş swoop past; each snatches one shiny ornament. Music: sneaky woodwind run. Sound: wing whoosh, clink.
+SHOT 2 [05-10s] Rex, Biscuit and Pip swoop past; each snatches one shiny ornament. Music: sneaky woodwind run. Sound: wing whoosh, clink.
 HARD CUT.
-SHOT 3 [10-15s] At their nest the gulls decorate with the loot; Minnoş hesitates, guilty, holding a small glass crystal. Music: cheeky oboe. Voice: Gak's pleased honk, Minnoş's small peep.
+SHOT 3 [10-15s] At their nest the gulls decorate with the loot; Pip hesitates, guilty, holding a small glass crystal. Music: cheeky oboe. Voice: Rex's pleased honk, Pip's small peep.
 HARD CUT.
 SHOT 4 [15-20s] Close: Bruno sees the gaps; one eyebrow rises. He fills a gap with a polished spoon. Acceptable. Music: one dry bassoon note. Sound: spoon clink.
 HARD CUT.
@@ -203,7 +203,7 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 3 · 01:04–01:34 · Hiding the gifts
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical island at Christmas; lagoon turquoise, warm sand, sunshine yellow, coral orange, handmade red and green decorations, warm lantern light. Gentle, heartwarming silent comedy. 16:9, key action in the central third. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Props: Image 6. Minik: Bruno's tiny bonsai.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Rex tall and smug, Biscuit round and chewing, Pip small and shy. Props: Image 6. Sprout: Bruno's tiny bonsai.
 SHOT 1 [00-06s] Workshop, cold blue light: Zip with welding goggles bolts the compressor to a fan and a salt shaker; a frosty puff blows his fur back. Music: secretive plucked strings. Sound: hiss, wrench clicks.
 HARD CUT.
 SHOT 2 [06-11s] Galley, warm yellow lamplight: Bruno's huge fingers build tiny tin-can rooftops, tongue out in concentration. Music: delicate celesta. Sound: tiny tin taps.
@@ -222,16 +222,16 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 4 · 01:34–02:04 · The machine fails
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical island at Christmas; lagoon turquoise, warm sand, sunshine yellow, coral orange, handmade red and green decorations, warm lantern light. Gentle, heartwarming silent comedy. 16:9, key action in the central third. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Props: Image 6. Minik: Bruno's tiny bonsai.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Rex tall and smug, Biscuit round and chewing, Pip small and shy. Props: Image 6. Sprout: Bruno's tiny bonsai.
 SHOT 1 [00-05s] Sunset: Bruno's long table on the deck, palm-leaf plates, mango pudding, perfect symmetry; he straightens one fork by a millimetre. Music: warm strings. Sound: tiny clink.
 HARD CUT.
 SHOT 2 [05-10s] Zip hauls the covered machine up to the roof; the tarp catches the wind like a sail and drags him two steps back. Music: struggling tuba. Sound: tarp flap. Voice: Zip's grunt.
 HARD CUT.
-SHOT 3 [10-15s] Test: the machine coughs and drops a cold lump of slush onto Tombul's head below. Tombul eats it happily. Music: sad trombone into a comic plunk. Sound: splat, munching.
+SHOT 3 [10-15s] Test: the machine coughs and drops a cold lump of slush onto Biscuit's head below. Biscuit eats it happily. Music: sad trombone into a comic plunk. Sound: splat, munching.
 HARD CUT.
 SHOT 4 [15-20s] Close: Zip slumps against the machine; his goggles slide down over a sad face. Music: lonely music box. Sound: wind.
 HARD CUT.
-SHOT 5 [20-25s] Minnoş lands, looks at him, and drops her stolen glass crystal into the nozzle, apologetic. Music: soft harp. Sound: glass tink. Voice: Minnoş's tiny peep.
+SHOT 5 [20-25s] Pip lands, looks at him, and drops her stolen glass crystal into the nozzle, apologetic. Music: soft harp. Sound: glass tink. Voice: Pip's tiny peep.
 HARD CUT.
 SHOT 6 [25-30s] Zip turns the crystal: six points. He snips a snowflake stencil from a tin lid and fits it on the nozzle. Music: rising strings. Sound: snip, click. Voice: Zip's three-note whistle.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. Christmas colour: celesta, sleigh bells and warm strings over the island ukulele.
@@ -241,7 +241,7 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 5 · 02:04–02:34 · Christmas Eve
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical island at Christmas; lagoon turquoise, warm sand, sunshine yellow, coral orange, handmade red and green decorations, warm lantern light. Gentle, heartwarming silent comedy. 16:9, key action in the central third. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Props: Image 6. Minik: Bruno's tiny bonsai.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Rex tall and smug, Biscuit round and chewing, Pip small and shy. Props: Image 6. Sprout: Bruno's tiny bonsai.
 SHOT 1 [00-06s] Night: lanterns along the ship's hull switch on one by one; the palm star glows. Music: celesta and sleigh bells. Sound: soft clicks, waves.
 HARD CUT.
 SHOT 2 [06-10s] Close: inside the star at the palm top, two eye-stalks: Krank has moved in. He waves a claw. Music: one bright bell. Voice: Krank's pleased click.
@@ -260,16 +260,16 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 6 · 02:34–03:04 · One snowflake
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical island at Christmas; lagoon turquoise, warm sand, sunshine yellow, coral orange, handmade red and green decorations, warm lantern light. Gentle, heartwarming silent comedy. 16:9, key action in the central third. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Props: Image 6. Minik: Bruno's tiny bonsai.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Krank and gulls (Image 5): grumpy coral-orange hermit crab; Rex tall and smug, Biscuit round and chewing, Pip small and shy. Props: Image 6. Sprout: Bruno's tiny bonsai.
 SHOT 1 [00-05s] Close: the brass nozzle releases one single, large, perfect six-pointed snowflake, glinting in lantern light. Music: a crystalline celesta chime. Sound: tiny tinkle.
 HARD CUT.
-SHOT 2 [05-11s] Wide, slow motion: the snowflake drifts over the island; the gulls, Krank in the star and Minik on the sill all look up. Music: warm strings swell. Sound: distant waves.
+SHOT 2 [05-11s] Wide, slow motion: the snowflake drifts over the island; the gulls, Krank in the star and Sprout on the sill all look up. Music: warm strings swell. Sound: distant waves.
 HARD CUT.
 SHOT 3 [11-16s] Close: it lands in the centre of Bruno's huge palm and stays; six tiny points reflected in his amber eyes. Music: held chord. Sound: the faintest tink.
 HARD CUT.
 SHOT 4 [16-21s] Bruno hums softly and cups the flake; it melts into one drop. He smiles anyway and touches Zip's head with one fingertip. Music: gentle lullaby on strings. Voice: Bruno's soft hum.
 HARD CUT.
-SHOT 5 [21-26s] Wide: the gulls have hung the ornaments back on the palm; everyone at the long table, Minnoş on Bruno's shoulder. Music: warm island theme with bells. Sound: happy murmurs.
+SHOT 5 [21-26s] Wide: the gulls have hung the ornaments back on the palm; everyone at the long table, Pip on Bruno's shoulder. Music: warm island theme with bells. Sound: happy murmurs.
 HARD CUT.
 SHOT 6 [26-30s] Wide pull-back: the ship house glowing on the dark lagoon; the palm star twinkles. Music: soft final chord. Sound: waves.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. Christmas colour: celesta, sleigh bells and warm strings over the island ukulele.
@@ -292,7 +292,7 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 **Kompakt versiyon (Plan A, 120 sn):**
 - Sıra: **P1 → P3 → P5 → P6.** P2 ve P4 çıkarılır.
 - 6.5'teki "süsler geri asılmış" detayı kompaktta açıklamasız kalır; yine de okunur.
-- 4.5–4.6 (Minnoş'un kristali) kaybolur. 6.1'in tek kar tanesi bağlam olarak yeterlidir.
+- 4.5–4.6 (Pip'in kristali) kaybolur. 6.1'in tek kar tanesi bağlam olarak yeterlidir.
 
 **Dikey:** Bütün çekimler O. Shorts: hook + 2.5–2.6 (hediye Krank) · 3.3–3.6 (sırlar) · **6.1–6.4 (tek kar tanesi, ana Noel Shorts'u)**.
 

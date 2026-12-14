@@ -72,14 +72,14 @@ Her bölümün başlık kartında (iç belgelerde) dört statüden biri yazılı
 | Bruno yüzemez | Can simidiyle denize girer | Su bölümlerinde sabit gag |
 | Bruno böceklerden korkmaz (uğur böceği) | Diğer böceklerden hâlâ biraz ürkebilir | Yeni korkular yaratılabilir ama E04 sıfırlanmaz |
 | Rüzgâr kulesi turkuaz parlar; pedal yok | Spiral makine kulede | Arka planda soluk turkuaz göbek |
-| Minik | Beyaz çiçek + uğur böceği | Her veranda çekiminde |
+| Sprout | Beyaz çiçek + uğur böceği | Her veranda çekiminde |
 | Tava duvarı | Ezik tava ortada | Her veranda çekiminde |
 | Zip köşesi + kaşık rüzgâr çanı | Verandada | Arka plan |
 | Müzik kutusu | Titrek ninni | Duygusal anlarda (özellikle özel bölümler) |
 | Krank | Ev seçimi tost makinesi; ama hâlâ geçici kabuklar dener (karakter gag'i) | Her bölümde yeni geçici kabuk serbest |
-| Minnoş | Daha cesur; Bruno'nun yanında kalabilir | |
-| Gak | Hâlâ kendini beğenmiş; ama artık hırsız değil, rakip | Spor bölümlerinde ideal rakip |
-| Tombul | Hâlâ obur | |
+| Pip | Daha cesur; Bruno'nun yanında kalabilir | |
+| Rex | Hâlâ kendini beğenmiş; ama artık hırsız değil, rakip | Spor bölümlerinde ideal rakip |
+| Biscuit | Hâlâ obur | |
 | Volkan | Arada bir spiral duman | Ara dönemde **kullanılmaz** (S2'ye saklı) |
 
 ### 3.2 Spoiler güvenli varyant
@@ -87,7 +87,7 @@ S1 finali yayınlanmadan önce yayınlanan Ara Dönem bölümleri (ör. Aralık 
 - Rüzgâr kulesi göbeği yakın çekimde gösterilmez; kule normal döner, turkuaz parıltı yok.
 - Spiral makine, çerçeve ve kavanoz gösterilmez.
 - Zip'in yüzmesi gösterilmez (E07'yi bozar).
-- Minik'in çiçeği gösterilmez (E08'i bozar); uğur böceği gösterilebilir (küçük ayrıntı) ama tercihen yok.
+- Sprout'un çiçeği gösterilmez (E08'i bozar); uğur böceği gösterilebilir (küçük ayrıntı) ama tercihen yok.
 - İlişki sıcaklığı serbesttir: Bruno ve Zip E01'den beri dosttur.
 
 S1 finali yayınlandıktan sonra bütün yeni Ara Dönem bölümleri tam durumu kullanır.
@@ -103,10 +103,10 @@ Bu tablo, karakterleri herhangi bir türe yerleştirince komedinin nereden doğa
 | **Bruno** | Düzen, huzur, ritüel | Sabır, güç, disiplin, nezaket | Değişime direnç; kaygı; yüzemez; aşırı mükemmeliyetçilik | Dev bedenle minik nazik hareketler; ritüelinin bozulması; tek kaş | Güç, dayanıklılık, disiplin; ama rakibi asla incitmez | Panik gücü; birini korumak |
 | **Zip** | Merak, yenilik, onay | Hız, yaratıcılık, teknoloji, hurda | Sabırsızlık; abartı; başarısızlık korkusu | Abartılı icatlar; kısa yollar; gözlük klik + tebeşir piktogramı | Hız, yaratıcılık, araç; kuralları zorlar ama hile yapmaz (çoğu zaman) | Korkusuna rağmen atılmak |
 | **Krank** | Kendine ait yer, statü | Kuralları kendi lehine yorumlamak; inat | Huysuzluk; kibir | Her bölüm yeni hurda kabuk; kabuğun türe uyması (trafik konisi, kupa, hediye kutusu) | Hakem, kural yorumcusu, sürpriz kazanan | Öfkesiyle doğru şeyi yapmak |
-| **Gak** | Statü, parlak şeyler | Gösteriş, çete liderliği | Kibir | Kendini kral ilan etmek; poz vermek | Rakip, kaptan | İade etmek, kabul etmek |
-| **Tombul** | Yemek | Atılmak | Oburluk; düşmek | Yuvarlanmak, yutmak, düşmek | Yanlış anda yemeğe koşan oyuncu | Oburluğuyla kazara çözüm |
-| **Minnoş** | Bruno'nun onayı | Sessiz iyilik | Utangaçlık | Kaçıp geri gelmek | Seyirci, taraftar, gizli yetenek | Cesaret anı |
-| **Minik** | (Sembol) | — | — | Bruno'nun duygusal termometresi | Ödül, maskot | — |
+| **Rex** | Statü, parlak şeyler | Gösteriş, çete liderliği | Kibir | Kendini kral ilan etmek; poz vermek | Rakip, kaptan | İade etmek, kabul etmek |
+| **Biscuit** | Yemek | Atılmak | Oburluk; düşmek | Yuvarlanmak, yutmak, düşmek | Yanlış anda yemeğe koşan oyuncu | Oburluğuyla kazara çözüm |
+| **Pip** | Bruno'nun onayı | Sessiz iyilik | Utangaçlık | Kaçıp geri gelmek | Seyirci, taraftar, gizli yetenek | Cesaret anı |
+| **Sprout** | (Sembol) | — | — | Bruno'nun duygusal termometresi | Ödül, maskot | — |
 
 ### 4.1 Eşleşme formülü
 Her yeni konsept şu dört sorudan en az üçüne "evet" demelidir:
@@ -116,7 +116,7 @@ Her yeni konsept şu dört sorudan en az üçüne "evet" demelidir:
 4. Yan karakterlerden biri (Krank, martılar) olayların yönünü değiştiriyor mu?
 
 ### 4.2 Formül yasağı
-Bağımsız bölümler S1'in eski V1 formülüne (kasa → icat → kontrol kaybı → Minik tehlikede → sökme) **dönmez**. Her konsept L belgesinde ayrı bir **hikâye motoru** ile işaretlenir; aynı motor arka arkaya iki yayında kullanılmaz.
+Bağımsız bölümler S1'in eski V1 formülüne (kasa → icat → kontrol kaybı → Sprout tehlikede → sökme) **dönmez**. Her konsept L belgesinde ayrı bir **hikâye motoru** ile işaretlenir; aynı motor arka arkaya iki yayında kullanılmaz.
 
 Motor listesi: rekabet · iş birliği · yanlış anlama · ritüel çatışması · rol değişimi · keşif · hayatta kalma · kuşatma · kovalamaca · gizli plan / sürpriz · bakım ve şefkat · kural oyunu · zamanla yarış · kayıp eşya · misafir · taklit.
 
@@ -161,7 +161,7 @@ Hook kuralı (V2.0'dan): Hook gövdeden kesilir, 3–6 sn, türü çeşitlenir, 
 **Alternatif dünyaya giriş ve çıkış çerçeveleri** (her AU bölümü birini seçer):
 1. **Rüya çerçevesi:** Hamakta uykuya dalış → dünya → uyanış. Uyanışta küçük bir yankı (ör. Bruno'nun elinde küp şeklinde bir muz, bir an sonra normal).
 2. **Oyun çerçevesi:** Zip'in hurda oyun konsolu ya da arcade kabini; ekran kadrajı doldurur → dünya → ekrandan çıkış.
-3. **Hikâye çerçevesi:** Bruno, Minnoş'a resimli bir kitap "okur" (sözsüz, sayfa çevirerek) → dünya kitabın sayfası olur.
+3. **Hikâye çerçevesi:** Bruno, Pip'e resimli bir kitap "okur" (sözsüz, sayfa çevirerek) → dünya kitabın sayfası olur.
 4. **Oyuncak çerçevesi:** Zip'in maketi ya da diyoraması; kamera içine dalar.
 
 Çıkışta ana evrenin sanat yönetimi ve fiziksel sürekliliği tam olarak geri gelir (Belge N §4).

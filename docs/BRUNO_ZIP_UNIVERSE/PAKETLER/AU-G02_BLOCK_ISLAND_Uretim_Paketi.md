@@ -13,7 +13,7 @@ Zip eski bir televizyon, bir el kolu ve renkli fayanslardan yaptığı "dünya y
 
 **Gündüz:**
 - Bruno blokları düzenle dizmekten mutluluk duyar; Zip hızlı ve çarpık bir kule diker.
-- Krank küp bir kabuk bulur ve zar gibi yuvarlanır. Küp Tombul küp karpuzu ısıramaz.
+- Krank küp bir kabuk bulur ve zar gibi yuvarlanır. Küp Biscuit küp karpuzu ısıramaz.
 - İnşa yarışında Bruno'nun simetrik evi yavaş ilerler; martılar onun bloklarını kendi yuvaları için taşır. Kare güneş batarken Bruno'nun evi hâlâ çatısızdır.
 
 **Gece:** Yumuşak, bulanık, sevimli "gölge ponponları" ormandan zıplayarak çıkar ve çatısız evde Bruno'yu gıdıklar. Zip çarpık kulesinden el sallar. Bruno kaydıraktan ters yönde tırmanarak kuleye sığar; herkes içeride, sıkış tıkış.
@@ -23,12 +23,12 @@ Zip eski bir televizyon, bir el kolu ve renkli fayanslardan yaptığı "dünya y
 2. Bruno çarpık bir bloğu düzeltir ve kule dengelenir.
 3. Bruno destek blokları koyar, Zip pencere ekler; çarpık ama destekli, çatılı bir ev çıkar.
 
-Minnoş bir ponpona küp dut uzatır: ponponlar yalnızdır, tehlikeli değil. Ponponlar ateş böcekleri gibi kulenin etrafında dans eder.
+Pip bir ponpona küp dut uzatır: ponponlar yalnızdır, tehlikeli değil. Ponponlar ateş böcekleri gibi kulenin etrafında dans eder.
 
 Kare güneş doğarken Zip makineyi ters çevirir; bloklar yaprak gibi dökülür ve ada eski haline döner. Bruno'nun muzu hâlâ küptür; omuz silker ve yer. Son çekimde Bruno, Zip'in basamağını bilerek eğri koyar; Zip düzeltir.
 
 - **Duygusal adım:** Düzen ve yaratıcılık birlikte daha iyi bir ev kurar.
-- **Sabit gag'ler:** Blok kaş (1.6) · gözlük (blok versiyonu, 5.3'te iner) · Krank'ın kabuğu: küp zar · Tombul küp karpuz (2.6).
+- **Sabit gag'ler:** Blok kaş (1.6) · gözlük (blok versiyonu, 5.3'te iner) · Krank'ın kabuğu: küp zar · Biscuit küp karpuz (2.6).
 
 ---
 
@@ -91,13 +91,13 @@ Dikey kodlar: **O** orta kırpma · **K** kaydırılmış pencere · **T** pence
 | 2.3 | 00:44–00:49 | MED | Zip hızla çarpık bir kule diker | Music: frantic xylophone. Sound: rapid toks. Voice: Zip's gleeful chitter. | T |
 | 2.4 | 00:49–00:54 | MED | Bruno bir bloğu düzeltir; Zip üç çarpık daha ekler | Music: back-and-forth woodwind gag. Sound: toks. | O |
 | 2.5 | 00:54–00:59 | MED | Krank küp kabuk bulur, zar gibi yuvarlanır | Music: rolling marimba. Sound: clunk-clunk. Voice: Krank's delighted click. | O |
-| 2.6 | 00:59–01:04 | MED | Küp Tombul küp karpuzu ısıramaz, seker | Music: rubbery boing. Voice: Tombul's muffled honk. | O |
+| 2.6 | 00:59–01:04 | MED | Küp Biscuit küp karpuzu ısıramaz, seker | Music: rubbery boing. Voice: Biscuit's muffled honk. | O |
 | **P3** | | | **Build-off** | | |
 | 3.1 | 01:04–01:10 | WIDE | Zaman atlamalı: Bruno'nun simetrik evi yavaş yükselir | Music: steady building theme. Sound: rhythmic toks. | O |
 | 3.2 | 01:10–01:15 | MED | Zip'in kulesi şimdiden dev ve sallanan, kaydıraklı | Music: wobbly tuba. Sound: creaking blocks. Voice: Zip's proud chirp. | O |
 | 3.3 | 01:15–01:20 | CU | Kare güneş ufka iner | Music: a slow warning note. Sound: wind. | O |
 | 3.4 | 01:20–01:24 | MED | Bruno bloklarını sayar: yetmez; tek tek kazar | Music: patient plucks. Sound: tok. Voice: Bruno's worried hum. | O |
-| 3.5 | 01:24–01:29 | MED | Martılar Bruno'nun bloklarını kendi yuvalarına taşır | Music: sneaky woodwinds. Sound: flapping, toks. Voice: Gak's pleased honk. | O |
+| 3.5 | 01:24–01:29 | MED | Martılar Bruno'nun bloklarını kendi yuvalarına taşır | Music: sneaky woodwinds. Sound: flapping, toks. Voice: Rex's pleased honk. | O |
 | 3.6 | 01:29–01:34 | WIDE | Turuncu gök; Bruno'nun evinin duvarları var, çatısı yok | Music: a hollow, unfinished chord. Sound: evening crickets. | O |
 | **P4** | | | **Night** | | |
 | 4.1 | 01:34–01:39 | WIDE | Kare güneş batar; kare yıldızlar ve blok ay | Music: soft synth pad. Sound: night crickets. | O |
@@ -111,7 +111,7 @@ Dikey kodlar: **O** orta kırpma · **K** kaydırılmış pencere · **T** pence
 | 5.2 | 02:09–02:14 | MED | Bruno çarpık bir bloğu düzeltir; kule dengelenir | Music: a relieved chord. Sound: solid tok. | O |
 | 5.3 | 02:14–02:19 | MED | Zip anlar; blok verir, Bruno destek koyar, Zip pencere ekler | Music: building theme in harmony. Sound: toks. Voice: Zip's whistle. | T |
 | 5.4 | 02:19–02:24 | MED | Birlikte bitirirler: çarpık ama destekli, çatılı | Music: warm resolution. Voice: Bruno's proud hum. | O |
-| 5.5 | 02:24–02:29 | MED | Minnoş bir ponpona küp dut uzatır; ponpon parlar: yalnızlarmış | Music: tender music box. Voice: Minnoş's peep, a puff's happy squeak. | O |
+| 5.5 | 02:24–02:29 | MED | Pip bir ponpona küp dut uzatır; ponpon parlar: yalnızlarmış | Music: tender music box. Voice: Pip's peep, a puff's happy squeak. | O |
 | 5.6 | 02:29–02:34 | WIDE | Kule parlar; ponponlar ateş böcekleri gibi dans eder | Music: magical synth and kalimba. Sound: soft chimes. | O |
 | **P6** | | | **Exit: back to the island** | | |
 | 6.1 | 02:34–02:39 | WIDE | Kare gün doğumu | Music: dawn kalimba. Sound: waves. | O |
@@ -214,7 +214,7 @@ SHOT 4 [15-20s] Bruno straightens one of Zip's blocks; Zip immediately adds thre
 HARD CUT.
 SHOT 5 [20-25s] Krank finds a perfect cube shell, tries it on, and tumbles around like a die. Music: rolling marimba. Sound: clunk-clunk. Voice: Krank's delighted click.
 HARD CUT.
-SHOT 6 [25-30s] Block Tombul tries to bite a cube melon and bounces off it. Music: rubbery boing. Voice: Tombul's muffled honk.
+SHOT 6 [25-30s] Block Biscuit tries to bite a cube melon and bounces off it. Music: rubbery boing. Voice: Biscuit's muffled honk.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. Score colour: kalimba and marimba by day, a soft synth pad at night; block placements are soft wooden 'tok' sounds.
 CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; no on-screen text, numbers, subtitles, logos or watermark; no game interface, no hearts, no hotbar, no inventory, no crosshair, no recognisable game creatures or textures; shadow puffs stay cute; no extra characters.
 ```
@@ -231,7 +231,7 @@ SHOT 3 [11-16s] Close: the square sun sinks toward the square horizon. Music: a 
 HARD CUT.
 SHOT 4 [16-20s] Bruno counts his blocks: not enough. He mines carefully, one at a time. Music: patient plucks. Sound: tok. Voice: Bruno's worried hum.
 HARD CUT.
-SHOT 5 [20-25s] The gulls carry off blocks from Bruno's pile to build their own cube nest. Music: sneaky woodwinds. Sound: flapping, toks. Voice: Gak's pleased honk.
+SHOT 5 [20-25s] The gulls carry off blocks from Bruno's pile to build their own cube nest. Music: sneaky woodwinds. Sound: flapping, toks. Voice: Rex's pleased honk.
 HARD CUT.
 SHOT 6 [25-30s] Wide, orange sky: Bruno's house has walls but no roof. Music: a hollow, unfinished chord. Sound: evening crickets.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. Score colour: kalimba and marimba by day, a soft synth pad at night; block placements are soft wooden 'tok' sounds.
@@ -269,7 +269,7 @@ SHOT 3 [10-15s] Zip understands; his block goggles snap down; he hands Bruno blo
 HARD CUT.
 SHOT 4 [15-20s] Together they finish it: crooked but braced, with a roof at last. Music: warm resolution. Voice: Bruno's proud hum.
 HARD CUT.
-SHOT 5 [20-25s] Minnoş offers a shadow puff a cube berry at the window; the puff glows happily: they were only lonely. Music: tender music box. Voice: Minnoş's peep, a puff's happy squeak.
+SHOT 5 [20-25s] Pip offers a shadow puff a cube berry at the window; the puff glows happily: they were only lonely. Music: tender music box. Voice: Pip's peep, a puff's happy squeak.
 HARD CUT.
 SHOT 6 [25-30s] Wide: the tower glows; the puffs dance around it like fireflies. Music: magical synth and kalimba. Sound: soft chimes.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. Score colour: kalimba and marimba by day, a soft synth pad at night; block placements are soft wooden 'tok' sounds.

@@ -8,12 +8,12 @@
 
 ## A · Bölüm özeti
 
-- **Logline:** Tek pankek kaldı. Ve gerçek hayatı durdurabilen bir kumanda. Gak onu kapınca adanın kralı olur.
+- **Logline:** Tek pankek kaldı. Ve gerçek hayatı durdurabilen bir kumanda. Rex onu kapınca adanın kralı olur.
 - **Mekânlar:** Gemi-Ev · lagün · Martı Kayası · Palmiye Korusu
-- **Yeni karakterler:** Gak, Fıstık'ı dalışın ortasında dondurup üstüne taht gibi oturur; Uyuşuk hızlı ileri sarılınca bir günü saniyelere sığdırır
-- **Kaos zinciri:** Pankek savaşı → kumanda savaşı (geri sar, yavaşlat, hızlandır) → Gak kumandayı kapar → Kral Gak bütün adayı oynatır → kumanda ısınır
-- **Kritik seçim:** Bruno her şeyi geri sarabilecekken Minik'in yeni çiçeğine bakıp yalnızca pankeği geri sarar; sonra pankeği ikiye böler.
-- **Süreklilik:** Gün 8. Kavanoz 7 → 8 (düğme). Krank: tost makinesi. Zip kolluksuz yüzüyor. Brandalı fırlatıcı. Minik beyaz çiçek açar. Sonda fırtına bulutları.
+- **Yeni karakterler:** Rex, Peanut'ı dalışın ortasında dondurup üstüne taht gibi oturur; Snooze hızlı ileri sarılınca bir günü saniyelere sığdırır
+- **Kaos zinciri:** Pankek savaşı → kumanda savaşı (geri sar, yavaşlat, hızlandır) → Rex kumandayı kapar → Kral Rex bütün adayı oynatır → kumanda ısınır
+- **Kritik seçim:** Bruno her şeyi geri sarabilecekken Sprout'un yeni çiçeğine bakıp yalnızca pankeği geri sarar; sonra pankeği ikiye böler.
+- **Süreklilik:** Gün 8. Kavanoz 7 → 8 (düğme). Krank: tost makinesi. Zip kolluksuz yüzüyor. Brandalı fırlatıcı. Sprout beyaz çiçek açar. Sonda fırtına bulutları.
 
 ---
 
@@ -23,8 +23,8 @@
 
 **Yeni (V3):**
 - **Martı Kayası:** Lagünde düz tepeli, tüylerle beyazlamış kaya.
-- **Gak'ın tahtı:** Havada donmuş Fıstık.
-- **Minik'in beyaz çiçeği:** Bundan sonra kalıcı.
+- **Rex'in tahtı:** Havada donmuş Peanut.
+- **Sprout'un beyaz çiçeği:** Bundan sonra kalıcı.
 - **Brandalı pankek fırlatıcısı:** E01'den.
 - **Duvarda asılı kolluklar:** E07'den.
 
@@ -50,30 +50,30 @@
 | P3 · Zaman savaşı | 01:05–01:35 | 3A | 00-10 | *Orta.* Zip kumandayı kapar ve gözlüğü iner, klik: bir plan. Geri sarar: pankek tabaktan geri uçup patisine gelir `[CapCut ters oynatma]`. |
 | P3 · Zaman savaşı | 01:05–01:35 | 3B | 10-20 | *Orta.* Bruno kapar, yavaşlatır: Zip salyangoz hızında koşar, yanakları dalgalanır `[CapCut ağır çekim]`. |
 | P3 · Zaman savaşı | 01:05–01:35 | 3C | 20-30 | *Geniş.* Zip kapar, hızlandırır: Bruno verandada hiper hızla dolaşıp her şeyi toplar `[CapCut hızlı ileri]`. |
-| P4 · Gak'ın gözü | 01:35–02:05 | 4A | 00-10 | *Geniş, veranda ve lagün.* İkisi kumandayı çekiştirir, tuşlara basılır: lagündeki bir dalga ileri geri gider `[CapCut ileri-geri-ileri]`. Salıyla geçen Fıstık da ileri geri savrulur, deniz tutar. |
-| P4 · Gak'ın gözü | 01:35–02:05 | 4B | 10-20 | *Orta, çatı.* Çatıdaki Gak parlak kumandayı izler. Gözleri kısılır. |
-| P4 · Gak'ın gözü | 01:35–02:05 | 4C | 20-30 | *Geniş.* Gak dalar ve kumandayı kapar. Bruno ile Zip boş havayı çeker ve kafa kafaya tokuşur. |
-| P5 · Kral Gak | 02:05–02:35 | 5A | 00-10 | *Alçak, kahramanca, Martı Kayası.* Kayanın tepesinde Gak, kumandayı kumsala doğrultur: Bruno ve Zip kovalamacanın ortasında donar. Gak göğsünü şişirir. Kral. |
-| P5 · Kral Gak | 02:05–02:35 | 5B | 10-20 | *Orta, kaya.* Tombul'u balığı ısırırken dondurur. Minnoş yakında çekingen, kararsız uçuyor. |
-| P5 · Kral Gak | 02:05–02:35 | 5C | 20-30 | *Geniş, Palmiye Korusu.* Gak Uyuşuk'u hızlı ileri sarar: Uyuşuk birden normal hızda dolaşır, yer, tırmanır, tüylerini tarar, bir yuva yapar, uyur `[CapCut hızlı ileri]`. Sonra yine yavaşa döner ve şaşkın şaşkın etrafına bakar; ağzı bir esnemeye başlar. |
-| P6 · Bütün ada oyuncak | 02:35–03:05 | 6A | 00-10 | *Geniş, lagün.* Gak dalış yapan Fıstık'ı havada, suyun üstünde bir yay çizerken dondurur. Konup donmuş Fıstık'ın üstüne taht gibi oturur. |
-| P6 · Bütün ada oyuncak | 02:35–03:05 | 6B | 10-20 | *Yüksek geniş.* Gak denize doğru hızlı ileri basılı tutar: gelgit hızla gelip gider; köpük adanın etrafında dev bir spiral akıntı çizer ve makaralı iskeleye doğru akar `[CapCut hız rampası]`. |
-| P6 · Bütün ada oyuncak | 02:35–03:05 | 6C | 20-30 | *Orta, veranda.* Kumandayı verandaya çevirir. Işına yakalanan Minik hızla büyür: yeni dallar, bir tomurcuk, tek bir beyaz çiçek açar. Uğur böceği çiçeğin üstünde. |
-| P7 · Son atış | 03:05–03:35 | 7A | 00-10 | *Yakın, sonra geniş.* Kumanda kıvılcım saçar; spirali ısınır. Gak irkilir, kanadı OYNAT'a kayar: herkes aynı anda çözülür. Bruno ve Zip kumda yuvarlanır, Fıstık suya şlap diye düşer, Tombul ısırığını bitirir. |
+| P4 · Rex'in gözü | 01:35–02:05 | 4A | 00-10 | *Geniş, veranda ve lagün.* İkisi kumandayı çekiştirir, tuşlara basılır: lagündeki bir dalga ileri geri gider `[CapCut ileri-geri-ileri]`. Salıyla geçen Peanut da ileri geri savrulur, deniz tutar. |
+| P4 · Rex'in gözü | 01:35–02:05 | 4B | 10-20 | *Orta, çatı.* Çatıdaki Rex parlak kumandayı izler. Gözleri kısılır. |
+| P4 · Rex'in gözü | 01:35–02:05 | 4C | 20-30 | *Geniş.* Rex dalar ve kumandayı kapar. Bruno ile Zip boş havayı çeker ve kafa kafaya tokuşur. |
+| P5 · Kral Rex | 02:05–02:35 | 5A | 00-10 | *Alçak, kahramanca, Martı Kayası.* Kayanın tepesinde Rex, kumandayı kumsala doğrultur: Bruno ve Zip kovalamacanın ortasında donar. Rex göğsünü şişirir. Kral. |
+| P5 · Kral Rex | 02:05–02:35 | 5B | 10-20 | *Orta, kaya.* Biscuit'i balığı ısırırken dondurur. Pip yakında çekingen, kararsız uçuyor. |
+| P5 · Kral Rex | 02:05–02:35 | 5C | 20-30 | *Geniş, Palmiye Korusu.* Rex Snooze'u hızlı ileri sarar: Snooze birden normal hızda dolaşır, yer, tırmanır, tüylerini tarar, bir yuva yapar, uyur `[CapCut hızlı ileri]`. Sonra yine yavaşa döner ve şaşkın şaşkın etrafına bakar; ağzı bir esnemeye başlar. |
+| P6 · Bütün ada oyuncak | 02:35–03:05 | 6A | 00-10 | *Geniş, lagün.* Rex dalış yapan Peanut'ı havada, suyun üstünde bir yay çizerken dondurur. Konup donmuş Peanut'ın üstüne taht gibi oturur. |
+| P6 · Bütün ada oyuncak | 02:35–03:05 | 6B | 10-20 | *Yüksek geniş.* Rex denize doğru hızlı ileri basılı tutar: gelgit hızla gelip gider; köpük adanın etrafında dev bir spiral akıntı çizer ve makaralı iskeleye doğru akar `[CapCut hız rampası]`. |
+| P6 · Bütün ada oyuncak | 02:35–03:05 | 6C | 20-30 | *Orta, veranda.* Kumandayı verandaya çevirir. Işına yakalanan Sprout hızla büyür: yeni dallar, bir tomurcuk, tek bir beyaz çiçek açar. Uğur böceği çiçeğin üstünde. |
+| P7 · Son atış | 03:05–03:35 | 7A | 00-10 | *Yakın, sonra geniş.* Kumanda kıvılcım saçar; spirali ısınır. Rex irkilir, kanadı OYNAT'a kayar: herkes aynı anda çözülür. Bruno ve Zip kumda yuvarlanır, Peanut suya şlap diye düşer, Biscuit ısırığını bitirir. |
 | P7 · Son atış | 03:05–03:35 | 7B | 10-20 | *Orta, atölye.* Zip eski pankek fırlatıcısının brandasını çeker. Tek mermi: son pankek. Tereddüt eder. Kapıdaki Bruno'ya bakar. Bruno baş sallar. |
-| P7 · Son atış | 03:05–03:35 | 7C | 20-30 | *Geniş.* FUMP. Pankek Martı Kayası'na doğru uçar. Yemeğe deli Tombul atılır ve Gak'la çarpışır. Kumanda havaya fırlar. |
-| P8 · Seçim | 03:35–04:05 | 8A | 00-10 | *Orta.* Minnoş dalıp kumandayı gagasıyla yakalar, aşağı uçar ve Bruno'nun avucuna bırakır. Kaçmaya başlar ve korkulukta durur. Kalır. |
-| P8 · Seçim | 03:35–04:05 | 8B | 10-20 | *Orta.* Bruno her şeyi geri sarmak için kumandayı kaldırır. Durur. Minik'in yeni beyaz çiçeğine bakar. Kumandayı indirir. |
-| P8 · Seçim | 03:35–04:05 | 8C | 20-30 | *Orta.* Sonra sadece biraz geri sarar: pankek Tombul'un gagasından geri uçar ve Bruno'nun tabağına iner `[CapCut ters oynatma]`. |
-| P9 · Yarım pankek ve fırtına | 04:05–04:35 | 9A | 00-10 | *İkili plan.* Kumanda fıssss diye söner; spiral tuş Zip'in patisine fırlar. Bruno pankeği cımbızla tam ortadan böler ve Zip'e yarısını verir. Korkuluğa Minnoş için bir kırıntı. |
-| P9 · Yarım pankek ve fırtına | 04:05–04:35 | 9B | 10-20 | *Geniş, Martı Kayası ve koru.* Tahtından inmiş Gak somurtuyor; Tombul ona yarım balık uzatır. Korudaki Uyuşuk 5C'de başladığı esnemeyi ancak şimdi bitirir. |
+| P7 · Son atış | 03:05–03:35 | 7C | 20-30 | *Geniş.* FUMP. Pankek Martı Kayası'na doğru uçar. Yemeğe deli Biscuit atılır ve Rex'le çarpışır. Kumanda havaya fırlar. |
+| P8 · Seçim | 03:35–04:05 | 8A | 00-10 | *Orta.* Pip dalıp kumandayı gagasıyla yakalar, aşağı uçar ve Bruno'nun avucuna bırakır. Kaçmaya başlar ve korkulukta durur. Kalır. |
+| P8 · Seçim | 03:35–04:05 | 8B | 10-20 | *Orta.* Bruno her şeyi geri sarmak için kumandayı kaldırır. Durur. Sprout'un yeni beyaz çiçeğine bakar. Kumandayı indirir. |
+| P8 · Seçim | 03:35–04:05 | 8C | 20-30 | *Orta.* Sonra sadece biraz geri sarar: pankek Biscuit'in gagasından geri uçar ve Bruno'nun tabağına iner `[CapCut ters oynatma]`. |
+| P9 · Yarım pankek ve fırtına | 04:05–04:35 | 9A | 00-10 | *İkili plan.* Kumanda fıssss diye söner; spiral tuş Zip'in patisine fırlar. Bruno pankeği cımbızla tam ortadan böler ve Zip'e yarısını verir. Korkuluğa Pip için bir kırıntı. |
+| P9 · Yarım pankek ve fırtına | 04:05–04:35 | 9B | 10-20 | *Geniş, Martı Kayası ve koru.* Tahtından inmiş Rex somurtuyor; Biscuit ona yarım balık uzatır. Korudaki Snooze 5C'de başladığı esnemeyi ancak şimdi bitirir. |
 | P9 · Yarım pankek ve fırtına | 04:05–04:35 | 9C | 20-30 | *Yakın, kavanoz.* Zip tuşu kavanoza bırakır. Sekiz parça hızla döner, tıkırdar, parlar `[CapCut spiral çanı]`. Lombozun dışında kara fırtına bulutları yuvarlanır. Gök gürültüsü. |
 
 ---
 
 ## D · Keyframe promptları (her partın ilk karesi)
 
-**Kullanım:** `[STYLE LOCK]` + `[FRAME LOCK]` + ilgili karakter kilitleri (Fıstık/Uyuşuk için R15/R16 kilitleri) + aşağıdaki satır + `[NEGATIVE]`. Referans olarak D0 ölçek sayfası ve bir önceki partın son karesi eklenir.
+**Kullanım:** `[STYLE LOCK]` + `[FRAME LOCK]` + ilgili karakter kilitleri (Peanut/Snooze için R15/R16 kilitleri) + aşağıdaki satır + `[NEGATIVE]`. Referans olarak D0 ölçek sayfası ve bir önceki partın son karesi eklenir.
 
 **KF-P1 · Tek pankek**
 ```
@@ -90,12 +90,12 @@ Medium shot on the veranda. Opening frame, characters in their starting poses, e
 Medium shot on the veranda. Opening frame, characters in their starting poses, everything still.
 ```
 
-**KF-P4 · Gak'ın gözü**
+**KF-P4 · Rex'in gözü**
 ```
 Wide shot of the veranda and the lagoon. Opening frame, characters in their starting poses, everything still.
 ```
 
-**KF-P5 · Kral Gak**
+**KF-P5 · Kral Rex**
 ```
 Low heroic angle at the top of Gull Rock. Opening frame, characters in their starting poses, everything still.
 ```
@@ -174,13 +174,13 @@ AUDIO: lively orchestral cartoon score that follows the action, brass and timpan
 RULES: hard cuts only between scenes; every character identical to the references; Zip always much smaller than Bruno (knee-high); Bruno only grunts, hums and sighs, Zip only chirps; no words, no speech, no singing lyrics; chalk drawings are pictures only; no on-screen text, numbers or logos; no extra characters.
 ```
 
-### PART 4 · 01:35–02:05 · Gak'ın gözü
+### PART 4 · 01:35–02:05 · Rex'in gözü
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R15 Fıstık
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R15 Peanut
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. Turquoise light only from the remote's spiral button and its beam. In wide exteriors a faint dormant volcano on the far horizon, no smoke. All movement is filmed at normal speed and forward; frozen characters simply hold perfectly still like statues.
 STORY OF THIS PART: They wrestle over the remote and the buttons make a wave go back and forth with the otter on it; the tall gull spots the shiny remote, swoops in and snatches it.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: the tall gull (tall, smug, half-closed eyes), the chubby gull (round, always chewing) and the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. The otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: Rex, the tall gull (tall, smug, half-closed eyes), Biscuit, the chubby gull (round, always chewing) and Pip, the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. Peanut the otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell.
 SCENE 1 [00-10s] Wide shot of the veranda and the lagoon. 0-4s: Bruno and Zip tug the remote back and forth; buttons get pressed. 4-7s: a wave in the lagoon rolls in toward the shore. 7-10s: the otter drifting by on his raft rides up the wave, looking seasick. Music: a tug-of-war theme. Sound: a wave, a groan.
 HARD CUT.
 SCENE 2 [10-20s] Medium shot on the roof of the ship-hull house. 0-4s: the tall gull on the roof watches the shiny remote. 4-7s: his eyes narrow. 7-10s: he crouches, ready. Music: a villainous low bassoon.
@@ -190,13 +190,13 @@ AUDIO: lively orchestral cartoon score that follows the action, brass and timpan
 RULES: hard cuts only between scenes; every character identical to the references; Zip always much smaller than Bruno (knee-high); Bruno only grunts, hums and sighs, Zip only chirps; no words, no speech, no singing lyrics; chalk drawings are pictures only; no on-screen text, numbers or logos; no extra characters.
 ```
 
-### PART 5 · 02:05–02:35 · Kral Gak
+### PART 5 · 02:05–02:35 · Kral Rex
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Martı Kayası · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R16 Uyuşuk
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Martı Kayası · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R16 Snooze
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. Turquoise light only from the remote's spiral button and its beam. In wide exteriors a faint dormant volcano on the far horizon, no smoke. All movement is filmed at normal speed and forward; frozen characters simply hold perfectly still like statues.
 STORY OF THIS PART: King Gull: from the top of Gull Rock the tall gull freezes Bruno and Zip mid-chase, freezes the chubby gull mid-bite, and makes the sloth live a whole day in seconds.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): Gull Rock: a tall rock in the lagoon with a flat top, white with gull feathers, the ship-hull house and the beach behind it. Island neighbours (Image 5): three cartoon seagulls: the tall gull (tall, smug, half-closed eyes), the chubby gull (round, always chewing) and the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. The sloth (Image 7): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): Gull Rock: a tall rock in the lagoon with a flat top, white with gull feathers, the ship-hull house and the beach behind it. Island neighbours (Image 5): three cartoon seagulls: Rex, the tall gull (tall, smug, half-closed eyes), Biscuit, the chubby gull (round, always chewing) and Pip, the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. Snooze the sloth (Image 7): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow.
 SCENE 1 [00-10s] Low heroic angle at the top of Gull Rock. 0-4s: the tall gull points the remote at the beach. 4-7s: Bruno and Zip freeze like statues in mid-chase. 7-10s: the tall gull puffs out his chest: king. Music: a pompous royal fanfare. Sound: a whir.
 HARD CUT.
 SCENE 2 [10-20s] Medium shot on the rock. 0-4s: he points the remote at the chubby gull, who freezes like a statue mid-bite on a fish. 4-7s: the little gull flutters nearby, shy and unsure. 7-10s: the tall gull struts past them. Music: a strutting royal march. Sound: a whir, flutters.
@@ -208,11 +208,11 @@ RULES: hard cuts only between scenes; every character identical to the reference
 
 ### PART 6 · 02:35–03:05 · Bütün ada oyuncak
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R15 Fıstık
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R15 Peanut
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. Turquoise light only from the remote's spiral button and its beam. In wide exteriors a faint dormant volcano on the far horizon, no smoke. All movement is filmed at normal speed and forward; frozen characters simply hold perfectly still like statues.
 STORY OF THIS PART: The whole island becomes the tall gull's toy: he freezes the diving otter in mid-air as a throne, makes the tide race in and out, and points the remote at the bonsai, which grows its first white flower.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: the tall gull (tall, smug, half-closed eyes), the chubby gull (round, always chewing) and the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. The otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell. Also: the bonsai: Bruno's tiny bonsai tree in a small coral-orange pot. The bonsai's ladybug: a small cute red ladybug living on the bonsai.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: Rex, the tall gull (tall, smug, half-closed eyes), Biscuit, the chubby gull (round, always chewing) and Pip, the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. Peanut the otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell. Also: Sprout the bonsai: Bruno's tiny bonsai tree in a small coral-orange pot. The bonsai's ladybug: a small cute red ladybug living on the bonsai.
 SCENE 1 [00-10s] Wide shot of the lagoon. 0-4s: the otter dives in a high arc over the water. 4-7s: the tall gull freezes him in mid-air like a statue. 7-10s: the gull lands on the frozen otter and sits on him like a throne. Music: a royal fanfare with a comic twist. Sound: a whir, a splash held.
 HARD CUT.
 SCENE 2 [10-20s] High wide shot over the island. 0-4s: the tall gull points the remote at the sea and holds the button. 4-7s: the tide comes in and goes out again and again. 7-10s: foam draws a giant spiral around the island and flows toward the jetty. Music: a dizzy rising swirl of strings. Sound: rushing water.
@@ -224,11 +224,11 @@ RULES: hard cuts only between scenes; every character identical to the reference
 
 ### PART 7 · 03:05–03:35 · Son atış
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R15 Fıstık
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R15 Peanut
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. Turquoise light only from the remote's spiral button and its beam. In wide exteriors a faint dormant volcano on the far horizon, no smoke. All movement is filmed at normal speed and forward; frozen characters simply hold perfectly still like statues.
 STORY OF THIS PART: The remote overheats and the tall gull hits PLAY by accident, freeing everyone; Zip and Bruno load the last pancake into the old launcher and fire it at Gull Rock, where the chubby gull crashes into the tall gull.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: the tall gull (tall, smug, half-closed eyes), the chubby gull (round, always chewing) and the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. The otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell. Also: The pancake launcher: an old homemade pancake catapult, hidden under a canvas cover.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: Rex, the tall gull (tall, smug, half-closed eyes), Biscuit, the chubby gull (round, always chewing) and Pip, the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. Peanut the otter (Image 7): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell. Also: The pancake launcher: an old homemade pancake catapult, hidden under a canvas cover.
 SCENE 1 [00-10s] Close shot of the remote in the tall gull's wing, then wide on the beach. 0-3s: the remote sparks; its spiral gets hot. 3-6s: the tall gull flinches and his wing slips onto the button: everyone moves again at once. 6-10s: Bruno and Zip tumble in the sand, the otter drops into the water with a splash, the chubby gull finishes his bite. Music: sparks, then a big comic release. Sound: sparks, a splash, a gulp.
 HARD CUT.
 SCENE 2 [10-20s] Medium shot inside the workshop. 0-4s: Zip pulls the canvas cover off the old pancake launcher. 4-7s: one shot left: the last pancake; he hesitates. 7-10s: he looks at Bruno at the door; Bruno nods. Music: a determined snare roll. Sound: canvas rustling.
@@ -244,7 +244,7 @@ Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-E
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. Turquoise light only from the remote's spiral button and its beam. In wide exteriors a faint dormant volcano on the far horizon, no smoke. All movement is filmed at normal speed and forward; frozen characters simply hold perfectly still like statues.
 STORY OF THIS PART: The little gull catches the remote and gives it to Bruno and stays; Bruno could undo everything but looks at the bonsai's new flower and only brings the pancake back.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: the tall gull (tall, smug, half-closed eyes), the chubby gull (round, always chewing) and the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. Also: the bonsai: Bruno's tiny bonsai tree in a small coral-orange pot. The bonsai's ladybug: a small cute red ladybug living on the bonsai.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: Rex, the tall gull (tall, smug, half-closed eyes), Biscuit, the chubby gull (round, always chewing) and Pip, the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. Also: Sprout the bonsai: Bruno's tiny bonsai tree in a small coral-orange pot. The bonsai's ladybug: a small cute red ladybug living on the bonsai.
 SCENE 1 [00-10s] Medium shot on the veranda. 0-4s: the little gull dives, catches the remote in her beak and flies down. 4-7s: she drops it into Bruno's palm. 7-10s: she starts to fly away, stops on the railing, and stays. Music: a sweet shy flute melody. Sound: flutters.
 HARD CUT.
 SCENE 2 [10-20s] Medium shot on the veranda: Bruno with the remote, the bonsai with its white flower behind him. 0-4s: Bruno raises the remote to undo everything. 4-7s: he stops and looks at the bonsai's new white flower. 7-10s: he lowers the remote. Music: a thoughtful soft cello.
@@ -256,11 +256,11 @@ RULES: hard cuts only between scenes; every character identical to the reference
 
 ### PART 9 · 04:05–04:35 · Yarım pankek ve fırtına
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R16 Uyuşuk
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 Gemi-Ev · Image 5 Krank + martılar (D4) · Image 6 R8 kumanda · Image 7 R16 Snooze
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. Turquoise light only from the remote's spiral button and its beam. In wide exteriors a faint dormant volcano on the far horizon, no smoke. All movement is filmed at normal speed and forward; frozen characters simply hold perfectly still like statues.
 STORY OF THIS PART: The remote fizzles out and its spiral button pops off into Zip's paw; Bruno splits the pancake in half with Zip, the gulls make up, the sloth finally finishes his yawn, and the jar gets its eighth part as storm clouds roll in.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: the tall gull (tall, smug, half-closed eyes), the chubby gull (round, always chewing) and the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. The sloth (Image 7): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the ship-hull house on stilts with a veranda, a yellow hammock, a wall of copper pans with a dented pan in the middle, a messy junk corner with a spoon chime, two tin-can water-wings hanging on the wall, and Zip's cluttered orange workshop; a beach and a turquoise lagoon around it. Island neighbours (Image 5): three cartoon seagulls: Rex, the tall gull (tall, smug, half-closed eyes), Biscuit, the chubby gull (round, always chewing) and Pip, the little gull (small, fluffy, shy). Prop (Image 6): a chunky old TV remote with a single big glowing turquoise spiral button. Snooze the sloth (Image 7): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow.
 SCENE 1 [00-10s] Two-shot on the veranda. 0-3s: the remote fizzles out; its spiral button pops into Zip's paw. 3-7s: Bruno cuts the pancake exactly in half with his tweezers and gives Zip one half. 7-10s: he leaves a crumb on the railing for the little gull. Music: a warm sharing theme. Sound: a fizz, a pop.
 HARD CUT.
 SCENE 2 [10-20s] Wide shot of Gull Rock and the palm grove. 0-4s: the tall gull sulks on Gull Rock, no longer king. 4-7s: the chubby gull holds out half a fish to him. 7-10s: in the grove, the sloth finally finishes the yawn he started long ago. Music: a gentle comic resolution. Sound: a long yawn.
@@ -327,14 +327,14 @@ Bruno & Zip is a dialogue-free animated comedy for the whole family. Episode 8 o
 
 | Kontrol | Not |
 |---|---|
-| Referanslar | R8 kumanda, R15 Fıstık, R16 Uyuşuk, R18 Martı Kayası üretildi mi? |
-| Boy oranı | Bruno : Zip = 4,4 : 1; Fıstık Zip boyunda; Uyuşuk asılıyken Bruno'nun belinde. |
+| Referanslar | R8 kumanda, R15 Peanut, R16 Snooze, R18 Martı Kayası üretildi mi? |
+| Boy oranı | Bruno : Zip = 4,4 : 1; Peanut Zip boyunda; Snooze asılıyken Bruno'nun belinde. |
 | Turkuaz | Turkuaz ışık yalnız spiral parçalardan. |
-| Yazı | Tebeşir çizimleri yalnız resim; Fıstık'ın pazarında tabela/yazı yok. |
+| Yazı | Tebeşir çizimleri yalnız resim; Peanut'ın pazarında tabela/yazı yok. |
 | İsimler | Prompt'larda Türkçe isim yok: the otter, the sloth, the tall/chubby/little gull, the bonsai. |
 | Krank | Tost makinesi (bütün bölüm). |
 | Zip | Kolluksuz yüzer; kolluklar duvarda. |
-| Minik | P6'dan itibaren beyaz çiçek + uğur böceği (kalıcı). |
+| Sprout | P6'dan itibaren beyaz çiçek + uğur böceği (kalıcı). |
 | Kavanoz | P1'de yedi parça; P9'da spiral tuş (8. parça). |
 | Gökyüzü | P9 Sahne 3'te fırtına bulutları, E09'a bağlanır. |
 | Zaman efektleri | Prompt'larda yok; hepsi CapCut. |

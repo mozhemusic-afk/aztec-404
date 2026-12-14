@@ -10,7 +10,7 @@
 
 - **Logline:** Fırtınalı bir gecede elektrik kesilir, boş bir çerçeve gelir ve parlayan bir şey merdivenlerden çıkar. Bruno ile Zip el feneri yerine tava ve İngiliz anahtarıyla hayalet avına çıkar.
 - **Mekânlar:** Gemi-Ev · iskele · gece Palmiye Korusu · Yüzen Pazar kıyısı
-- **Yeni karakterler:** Karanlıkta parlayan iki göz: Uyuşuk. Rüzgârda uçuşan "hayalet": Fıstık'ın çamaşırları
+- **Yeni karakterler:** Karanlıkta parlayan iki göz: Snooze. Rüzgârda uçuşan "hayalet": Peanut'ın çamaşırları
 - **Kaos zinciri:** Elektrik kesik → kavanoz kendiliğinden kayar → hayalet avı (koru, pazar) → asıl "hayalet" Krank → kavanoz patlar
 - **Kritik seçim (V2):** Korku anında Bruno kendini değil Zip'i korumak için gövdesini kalkan yapar.
 - **Süreklilik:** Fırtına gecesi → Gün 9 şafağı. Kavanoz kırılır → çerçeve 8/9. Krank: tost makinesi → fener. Işık: mum turuncu, fener sarı, şimşek beyaz, turkuaz yalnız spiral.
@@ -31,8 +31,8 @@ Bu kilit her prompt'un STYLE satırına girdi.
 
 **Yeni (V3):**
 - **Krank'ın feneri:** İçinde mum yanan eski pirinç fener (yeni kabuk). Ayrı referans görseli üret.
-- **Gece korusu:** Baş aşağı Uyuşuk, parlayan gözler.
-- **Fıstık'ın çamaşır ipi:** Beyaz çarşaf "hayalet".
+- **Gece korusu:** Baş aşağı Snooze, parlayan gözler.
+- **Peanut'ın çamaşır ipi:** Beyaz çarşaf "hayalet".
 - **Volkan istisnası:** Yalnız P9 Sahne 3'te ince buhar teli.
 
 **Ek referans prompt'u (Krank fener)**
@@ -64,8 +64,8 @@ Bu kilit her prompt'un STYLE satırına girdi.
 | P4 · Hamak | 01:35–02:05 | 4C | 20-30 | *Orta.* Hamak döner ve ikisini yere döker. Zip'in gözlüğü iner, klik. Tebeşirle döşemeye: tava + İngiliz anahtarı = cesur. |
 | P5 · Hayalet avı: koru | 02:05–02:35 | 5A | 00-10 | *Geniş, veranda.* Bruno göçük tavayla, Zip İngiliz anahtarıyla silahlanır. Parlayan ışığın peşinden yağmurun içine çıkarlar: Bruno Zip'in arkasında, parmak uçlarında. |
 | P5 · Hayalet avı: koru | 02:05–02:35 | 5B | 10-20 | *Orta, gece Palmiye Korusu.* Karanlık ağaçların arasında baş aşağı, parlayan iki göz. İkisi sessiz bir çığlık atar ve birbirine sarılır. |
-| P5 · Hayalet avı: koru | 02:05–02:35 | 5C | 20-30 | *Orta, şimşek.* Şimşek: baş aşağı sallanan Uyuşuk, yavaşça gülümseyip el sallıyor. İkisi nefes verir. Uyuşuk sahne biterken hâlâ el sallıyor. |
-| P6 · Hayalet avı: pazar | 02:35–03:05 | 6A | 00-10 | *Geniş, Yüzen Pazar kıyısı.* Fıstık'ın salı kıyıya bağlanmış, fenerleri sallanıyor; Fıstık bir tencerenin içinde horluyor. Rüzgâr ipteki beyaz bir çarşafı kaldırır: havada uçuşan, kollu bir "hayalet". |
+| P5 · Hayalet avı: koru | 02:05–02:35 | 5C | 20-30 | *Orta, şimşek.* Şimşek: baş aşağı sallanan Snooze, yavaşça gülümseyip el sallıyor. İkisi nefes verir. Snooze sahne biterken hâlâ el sallıyor. |
+| P6 · Hayalet avı: pazar | 02:35–03:05 | 6A | 00-10 | *Geniş, Yüzen Pazar kıyısı.* Peanut'ın salı kıyıya bağlanmış, fenerleri sallanıyor; Peanut bir tencerenin içinde horluyor. Rüzgâr ipteki beyaz bir çarşafı kaldırır: havada uçuşan, kollu bir "hayalet". |
 | P6 · Hayalet avı: pazar | 02:35–03:05 | 6B | 10-20 | *Orta.* Bruno Zip'in arkasına saklanır. Zip titreyerek İngiliz anahtarını kaldırır. Çarşaf yüzlerine yapışır. Çırpınırlar, çekip çıkarırlar: çamaşır. Titrek bir kahkaha. |
 | P6 · Hayalet avı: pazar | 02:35–03:05 | 6C | 20-30 | *Alçak, Gemi-Ev merdivenine doğru.* Eve dönerler. Yumuşak bir tıkırtı merdivenden onlara doğru tırmanıyor. Bir parıltı. Donarlar. ♪ STOP. |
 | P7 · Hayalet | 03:05–03:35 | 7A | 00-10 | *Geniş, şimşek.* Şimşek: merdivende parlayan gözlü bir siluet. Sessiz bir çığlık. Bruno minik Zip'in arkasına saklanır. |
@@ -76,13 +76,13 @@ Bu kilit her prompt'un STYLE satırına girdi.
 | P8 · Kavanoz patlar | 03:35–04:05 | 8C | 20-30 | *Yakın, çerçeve.* Parçalar çerçeveye tek tek oturur. Bir, iki… sekiz. Ortadaki yuva boş kalır. |
 | P9 · Nefes alan ışık | 04:05–04:35 | 9A | 00-10 | *Orta, sonra ikili plan.* Aygıt nefes alır gibi yumuşakça parlayıp söner `[CapCut 3 sn döngü]`. Işığı karanlık verandayı doldurur. Sarıldıklarını fark ederler. Bırakırlar, mahcup, başka yere bakarlar. |
 | P9 · Nefes alan ışık | 04:05–04:35 | 9B | 10-20 | *Geniş, nefes alan ışık.* Bruno hamağa tırmanır, sonra uzanıp Zip'i yanına çeker. Krank fenerini korkuluğa koyar. Turkuaz ışıkta uyurlar. Kaşık çanı tıngırdar, artık korkutucu değil. Alçak ve yüksek bir mırıltı `[CapCut ninni]`. |
-| P9 · Nefes alan ışık | 04:05–04:35 | 9C | 20-30 | *Alçak, kum seviyesi, şafak.* Açık gökyüzü. Minicik parlayan bir kasa iskelenin ucuna çarpar. Minnoş üstüne konup parıltıya bakar. Çok uzakta volkan ince bir buhar teli verir (**istisna**). |
+| P9 · Nefes alan ışık | 04:05–04:35 | 9C | 20-30 | *Alçak, kum seviyesi, şafak.* Açık gökyüzü. Minicik parlayan bir kasa iskelenin ucuna çarpar. Pip üstüne konup parıltıya bakar. Çok uzakta volkan ince bir buhar teli verir (**istisna**). |
 
 ---
 
 ## D · Keyframe promptları (her partın ilk karesi)
 
-**Kullanım:** `[STYLE LOCK]` + `[FRAME LOCK]` + ilgili karakter kilitleri (Fıstık/Uyuşuk için R15/R16 kilitleri) + aşağıdaki satır + `[NEGATIVE]`. Referans olarak D0 ölçek sayfası ve bir önceki partın son karesi eklenir.
+**Kullanım:** `[STYLE LOCK]` + `[FRAME LOCK]` + ilgili karakter kilitleri (Peanut/Snooze için R15/R16 kilitleri) + aşağıdaki satır + `[NEGATIVE]`. Referans olarak D0 ölçek sayfası ve bir önceki partın son karesi eklenir.
 
 **KF-P1 · Fırtına**
 ```
@@ -201,11 +201,11 @@ RULES: hard cuts only between scenes; every character identical to the reference
 
 ### PART 5 · 02:05–02:35 · Hayalet avı: koru
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 R18 gece koru · Image 5 R16 Uyuşuk
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 R18 gece koru · Image 5 R16 Snooze
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. NIGHT LIGHTING: candle light is warm orange, lanterns are soft yellow, lightning is brief bright white; turquoise light comes only from the glowing spiral parts. No volcano visible.
 STORY OF THIS PART: Armed with the dented pan and a wrench, they follow the glow into the rainy palm grove and meet two glowing upside-down eyes, which turn out to be the waving sloth.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the palm grove at night in the rain: dark palm trees, hanging vines, flickers of lightning. The sloth (Image 5): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the palm grove at night in the rain: dark palm trees, hanging vines, flickers of lightning. Snooze the sloth (Image 5): a very slow, sleepy beige sloth with dark eye patches and a gentle smile, usually hanging upside down from a palm branch; every movement is extremely slow.
 SCENE 1 [00-10s] Wide shot on the veranda in the rain. 0-4s: Bruno grabs the dented frying pan, Zip a wrench. 4-7s: they step out into the rain after the glowing light. 7-10s: Bruno tiptoes behind Zip. Music: a sneaky tiptoe march. Sound: rain, tiptoes.
 HARD CUT.
 SCENE 2 [10-20s] Medium shot in the dark palm grove. 0-4s: between the dark trees, two glowing eyes hang upside down. 4-7s: Bruno and Zip open their mouths wide in a silent gasp. 7-10s: they hug each other. Music: a spooky sting. Sound: a gasp, rain.
@@ -217,11 +217,11 @@ RULES: hard cuts only between scenes; every character identical to the reference
 
 ### PART 6 · 02:35–03:05 · Hayalet avı: pazar
 
-Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 R18 Yüzen Pazar (gece) · Image 5 R15 Fıstık
+Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 R18 Yüzen Pazar (gece) · Image 5 R15 Peanut
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. NIGHT LIGHTING: candle light is warm orange, lanterns are soft yellow, lightning is brief bright white; turquoise light comes only from the glowing spiral parts. No volcano visible.
 STORY OF THIS PART: At the otter's market raft a white sheet flies up like a ghost and sticks to their faces; it is just laundry; on the way home something glowing climbs the stairs toward them.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the lagoon shore at night: the otter's floating market raft moored at the shore, lanterns swinging, a clothesline with a white sheet. The otter (Image 5): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the lagoon shore at night: the otter's floating market raft moored at the shore, lanterns swinging, a clothesline with a white sheet. Peanut the otter (Image 5): a cheerful chocolate-brown sea otter with a cream face, long whiskers and a small faded red cap, usually floating on his back; he runs a floating market raft of barrels hung with pots, kettles, lamps and a small brass bell.
 SCENE 1 [00-10s] Wide shot of the lagoon shore at night. 0-4s: the otter's raft is moored at the shore, lanterns swinging; the otter snores inside a pot. 4-7s: the wind lifts a white sheet off the clothesline. 7-10s: it floats in the air with flapping arms like a ghost. Music: a spooky waltz on celesta. Sound: snoring, flapping cloth.
 HARD CUT.
 SCENE 2 [10-20s] Medium shot on the shore. 0-4s: Bruno hides behind tiny Zip; Zip raises the wrench, shaking. 4-7s: the sheet blows onto their faces; they flail. 7-10s: they pull it off: just laundry; a shaky laugh. Music: a frantic flail, then a nervous chuckle. Sound: flapping, a laugh.
@@ -269,7 +269,7 @@ Görseller: Image 1 Bruno · Image 2 Zip · Image 3 D0 ölçek · Image 4 verand
 ```
 STYLE: Premium stylized 3D animated family comedy, soft rounded shapes, fluffy stylized fur with warm rim light, big expressive eyes, bright tropical colours with turquoise shadows. No dialogue. 16:9, key action in the central third. Three long scenes joined by two hard cuts. Inside each scene the camera stays steady and every action finishes before the next one starts. NIGHT LIGHTING: soft turquoise light only from the breathing frame, Krank's lantern warm yellow; in the third scene a clear pink dawn and, as the one exception, the faraway volcano lets out one thin wisp of white steam.
 STORY OF THIS PART: The frame glows softly like breathing and fills the veranda with light; embarrassed after their hug, Bruno and Zip fall asleep together in the hammock; at dawn a tiny glowing crate bumps the jetty and the faraway volcano breathes out one thin wisp of steam.
-CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the veranda and stairs of the ship-hull house at night, wet planks, the hammock. Island neighbours (Image 5): Krank, a small grumpy coral-orange hermit crab living in an old brass lantern with a small candle burning inside. Also three cartoon seagulls: the tall gull (tall, smug, half-closed eyes), the chubby gull (round, always chewing) and the little gull (small, fluffy, shy). Prop (Image 6): a round brass frame with nine empty slots arranged in a spiral; on its back an engraved map of the island with the ship-hull house, the windmill and a spiral on the windmill hub. Also: The spoon chime: old spoons hanging on strings from a driftwood ring.
+CAST: Bruno (Image 1): a big gentle dark brown-black gorilla, silver-grey shoulder fur, small head tuft, round belly, yellow terry-cloth headband, amber eyes. Zip (Image 2): a tiny grey raccoon inventor walking upright, black bandit mask, turquoise eyes, ringed tail, orange aviator goggles on his forehead. He is only knee-high to Bruno (scale as Image 3). Place (Image 4): the veranda and stairs of the ship-hull house at night, wet planks, the hammock. Island neighbours (Image 5): Krank, a small grumpy coral-orange hermit crab living in an old brass lantern with a small candle burning inside. Also three cartoon seagulls: Rex, the tall gull (tall, smug, half-closed eyes), Biscuit, the chubby gull (round, always chewing) and Pip, the little gull (small, fluffy, shy). Prop (Image 6): a round brass frame with nine empty slots arranged in a spiral; on its back an engraved map of the island with the ship-hull house, the windmill and a spiral on the windmill hub. Also: The spoon chime: old spoons hanging on strings from a driftwood ring.
 SCENE 1 [00-10s] Medium shot, then a two-shot on the veranda. 0-4s: the frame glows softly on and off, like slow breathing. 4-7s: its light fills the dark veranda; Bruno and Zip notice they are hugging. 7-10s: they let go, embarrassed, and look away. Music: a gentle breathing pad. Sound: soft hum.
 HARD CUT.
 SCENE 2 [10-20s] Wide shot of the veranda in the breathing light. 0-4s: Bruno climbs into the hammock, then reaches down and pulls Zip up beside him. 4-7s: Krank sets his lantern on the railing. 7-10s: they fall asleep in the turquoise light; the spoon chime tinkles, no longer scary; a low and a high hum. Music: a tender lullaby on music box and cello. Sound: spoons tinkling, two hums.
@@ -328,10 +328,10 @@ Bruno & Zip is a dialogue-free animated comedy for the whole family. Episode 9 o
 
 | Kontrol | Not |
 |---|---|
-| Referanslar | R9 çerçeve, R15 Fıstık (gece), R16 Uyuşuk (gece), R18 gece koru üretildi mi? |
-| Boy oranı | Bruno : Zip = 4,4 : 1; Fıstık Zip boyunda; Uyuşuk asılıyken Bruno'nun belinde. |
+| Referanslar | R9 çerçeve, R15 Peanut (gece), R16 Snooze (gece), R18 gece koru üretildi mi? |
+| Boy oranı | Bruno : Zip = 4,4 : 1; Peanut Zip boyunda; Snooze asılıyken Bruno'nun belinde. |
 | Turkuaz | Turkuaz ışık yalnız spiral parçalardan. |
-| Yazı | Tebeşir çizimleri yalnız resim; Fıstık'ın pazarında tabela/yazı yok. |
+| Yazı | Tebeşir çizimleri yalnız resim; Peanut'ın pazarında tabela/yazı yok. |
 | İsimler | Prompt'larda Türkçe isim yok: the otter, the sloth, the tall/chubby/little gull, the bonsai. |
 | Işık | Mum turuncu, fener sarı, şimşek beyaz, turkuaz yalnız spiral parçalar. |
 | Krank | P1–P3 tost makinesi; P4'ten itibaren fener. E10'da tost makinesine döner. |

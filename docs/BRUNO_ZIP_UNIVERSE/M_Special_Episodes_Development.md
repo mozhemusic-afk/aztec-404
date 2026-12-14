@@ -54,12 +54,12 @@ Kontrolsüz kar fırtınası formülü yok.
 **Spoiler-safe varyant:**
 - Krank tost makinesi yerine bir hediye kutusunu kabuk yapar; bu zaten bölümün kendi gag'i.
 - Rüzgâr kulesi parlamaz.
-- Minik'te çiçek yok.
+- Sprout'ta çiçek yok.
 - Sokak lambası ampulü Zip'in geçmişine dair yeni bir eşyadır; E10'a bağlı değil.
 
 **Krank imza anı:** Hediye kutusu kabuğu (P2) → palmiye yıldızı (P5–P6).
 
-**Martı rolü:** Süs hırsızlığıyla başlar; P6'da süsleri geri asarak biter. Minnoş'un kristali çözüm anahtarı olur (4.5).
+**Martı rolü:** Süs hırsızlığıyla başlar; P6'da süsleri geri asarak biter. Pip'in kristali çözüm anahtarı olur (4.5).
 
 ### Çekim akışı
 
@@ -78,8 +78,8 @@ PART 1 — EPISODE 00:04–00:34   · Two secrets
 
 PART 2 — EPISODE 00:34–01:04   · Decorating
 2.1  [00:34–00:39]  5s  WIDE  [O]  Bruno hangs shell garlands on the palm, measuring every gap with his finger. Perfect spacing.
-2.2  [00:39–00:44]  5s  MED   [T]  Gak, Tombul and Minnoş swoop past; each snatches one shiny ornament.
-2.3  [00:44–00:49]  5s  MED   [O]  At the gull nest: the three decorate their own nest with the loot. Minnoş hesitates, guilty, holding a small glass crystal.
+2.2  [00:39–00:44]  5s  MED   [T]  Rex, Biscuit and Pip swoop past; each snatches one shiny ornament.
+2.3  [00:44–00:49]  5s  MED   [O]  At the gull nest: the three decorate their own nest with the loot. Pip hesitates, guilty, holding a small glass crystal.
 2.4  [00:49–00:54]  5s  CU    [O]  Bruno sees the gaps. One eyebrow rises. He fills a gap with a polished spoon. Acceptable.
 2.5  [00:54–00:59]  5s  MED   [O]  A red gift box with a bow on the veranda wiggles, shuffles sideways: Krank is wearing it as a shell.
 2.6  [00:59–01:04]  5s  MED   [O]  Bruno lifts the 'gift', Krank's claw pops out and waves. Bruno sets him gently under the palm like a present. Krank poses.
@@ -95,9 +95,9 @@ PART 3 — EPISODE 01:04–01:34   · Hiding the gifts
 PART 4 — EPISODE 01:34–02:04   · The machine fails
 4.1  [01:34–01:39]  5s  WIDE  [O]  Sunset. Bruno's table: palm-leaf plates, mango pudding, perfect symmetry. He straightens one fork by a millimetre.
 4.2  [01:39–01:44]  5s  MED   [T]  Zip hauls the covered machine up to the roof; the tarp catches wind like a sail and drags him two steps back.
-4.3  [01:44–01:49]  5s  MED   [O]  Test: the machine coughs, sputters, drops a cold lump of slush onto Tombul's head. Tombul eats it happily.
+4.3  [01:44–01:49]  5s  MED   [O]  Test: the machine coughs, sputters, drops a cold lump of slush onto Biscuit's head. Biscuit eats it happily.
 4.4  [01:49–01:54]  5s  CU    [O]  Zip slumps against the machine. Only slush. His goggles slide down over a sad face.
-4.5  [01:54–01:59]  5s  MED   [O]  Minnoş lands, looks at him, then drops her stolen glass crystal into the nozzle, apologetic.
+4.5  [01:54–01:59]  5s  MED   [O]  Pip lands, looks at him, then drops her stolen glass crystal into the nozzle, apologetic.
 4.6  [01:59–02:04]  5s  CU    [T]  Zip turns the crystal: its six-pointed shape. Eureka. He snips a snowflake stencil from a tin lid and fits it to the nozzle.
 
 PART 5 — EPISODE 02:04–02:34   · Christmas Eve
@@ -110,10 +110,10 @@ PART 5 — EPISODE 02:04–02:34   · Christmas Eve
 
 PART 6 — EPISODE 02:34–03:04   · One snowflake
 6.1  [02:34–02:39]  5s  CU    [O]  The nozzle releases one single, large, perfect snowflake, glinting in lantern light.
-6.2  [02:39–02:45]  6s  WIDE  [O]  Slow motion: the snowflake drifts over the island. Gulls, Krank in the star, Minik on the sill: everyone looks up.
+6.2  [02:39–02:45]  6s  WIDE  [O]  Slow motion: the snowflake drifts over the island. Gulls, Krank in the star, Sprout on the sill: everyone looks up.
 6.3  [02:45–02:50]  5s  CU    [O]  It lands in the centre of Bruno's huge palm and stays. Amber eyes reflect six tiny points.
 6.4  [02:50–02:55]  5s  MED   [O]  Bruno hums his 4-note lullaby, cups the flake; it melts into one drop. He smiles anyway and touches Zip's head.
-6.5  [02:55–03:00]  5s  WIDE  [O]  The gulls have put the ornaments back on the palm. Everyone at the long table, Minnoş on Bruno's shoulder.
+6.5  [02:55–03:00]  5s  WIDE  [O]  The gulls have put the ornaments back on the palm. Everyone at the long table, Pip on Bruno's shoulder.
 6.6  [03:00–03:04]  4s  WIDE  [O]  Pull back: Gemi-Ev glowing on the dark lagoon; the palm star (Krank) twinkles. Spiral chime.
 
 RUNTIME 03:04  (hook 4s + body 180s)
@@ -164,7 +164,7 @@ Karakterler gece yarısını *kaçırır*: gerçek ay çoktan tepeyi geçmiştir
 
 **Krank imza anı:** Parti şapkası kabuğu; kornası çarkı geri döndürür (3.5).
 
-**Martı rolü:** Bozucu (Gak kuleye konar, Tombul puding çalar), sonra yardımcı (Minnoş, yanlış da olsa).
+**Martı rolü:** Bozucu (Rex kuleye konar, Biscuit puding çalar), sonra yardımcı (Pip, yanlış da olsa).
 
 ### Çekim akışı
 
@@ -183,8 +183,8 @@ PART 1 — EPISODE 00:04–00:34   · Setting up
 
 PART 2 — EPISODE 00:34–01:04   · The tower jams
 2.1  [00:34–00:39]  5s  MED   [T]  Zip strings coloured-bottle lanterns along the hull and the windmill blades.
-2.2  [00:39–00:44]  5s  MED   [O]  Tombul swipes a pudding; Bruno silently re-centres the empty plate.
-2.3  [00:44–00:49]  5s  MED   [O]  Gak lands on top of the countdown tower to pose; his weight tilts the wheel; the drip cup spills.
+2.2  [00:39–00:44]  5s  MED   [O]  Biscuit swipes a pudding; Bruno silently re-centres the empty plate.
+2.3  [00:44–00:49]  5s  MED   [O]  Rex lands on top of the countdown tower to pose; his weight tilts the wheel; the drip cup spills.
 2.4  [00:49–00:54]  5s  CU    [O]  The wheel grinds and jams. The painted moon stops. Drip, drip... nothing.
 2.5  [00:54–00:59]  5s  MED   [T]  Zip scrambles up the tower, wrench in his teeth.
 2.6  [00:59–01:04]  5s  MED   [O]  The tower wobbles; Bruno braces it from below with both hands, eyes closed, perfectly still.
@@ -193,7 +193,7 @@ PART 3 — EPISODE 01:04–01:34   · Race against the moon
 3.1  [01:04–01:09]  5s  WIDE  [O]  The real moon climbs fast over the lagoon. Time is running out.
 3.2  [01:09–01:14]  5s  MED   [T]  A spring pops from the gear, ricochets across the table; plates fall in a domino line. [HOOK SOURCE]
 3.3  [01:14–01:19]  5s  MED   [O]  Bruno catches plate, plate, plate — too many; a confetti bag bursts over his head.
-3.4  [01:19–01:24]  5s  MED   [O]  Minnoş pulls the wrong rope to help: the lantern light show switches on early, wrong colours, blinking out of order.
+3.4  [01:19–01:24]  5s  MED   [O]  Pip pulls the wrong rope to help: the lantern light show switches on early, wrong colours, blinking out of order.
 3.5  [01:24–01:29]  5s  MED   [O]  Krank's party horn gets sucked into the gear; the wheel spins backwards.
 3.6  [01:29–01:34]  5s  CU    [O]  Bruno, covered in confetti, looks at the sky, then at the chaos. One slow breath. He decides.
 
@@ -207,11 +207,11 @@ PART 4 — EPISODE 01:34–02:04   · Missed it
 
 PART 5 — EPISODE 02:04–02:34   · Shooting stars
 5.1  [02:04–02:09]  5s  WIDE  [O]  A streak across the sky. Then another. A meteor shower begins.
-5.2  [02:09–02:14]  5s  MED   [O]  Gulls wake, Krank peeks from his hat, Minik's leaves lift: everyone looks up.
+5.2  [02:09–02:14]  5s  MED   [O]  Gulls wake, Krank peeks from his hat, Sprout's leaves lift: everyone looks up.
 5.3  [02:14–02:19]  5s  MED   [O]  Zip spins the lantern wheel: shadow pictures on the sail — pancake, mango, kite, hammock — the year together.
 5.4  [02:19–02:24]  5s  MED   [O]  Everyone squeezes into the big hammock; Zip on Bruno's chest, gulls along the edge.
 5.5  [02:24–02:29]  5s  CU    [O]  Bruno hums the 4-note lullaby; Zip answers with the 3-note whistle. Harmony.
-5.6  [02:29–02:34]  5s  WIDE  [O]  Pull back: Gemi-Ev under falling stars. Minnoş's foot taps the twelfth pan: one last soft chime.
+5.6  [02:29–02:34]  5s  WIDE  [O]  Pull back: Gemi-Ev under falling stars. Pip's foot taps the twelfth pan: one last soft chime.
 
 RUNTIME 02:34  (hook 4s + body 150s)
 ```
@@ -231,7 +231,7 @@ RUNTIME 02:34  (hook 4s + body 150s)
 | Tür | Korku ve gizem | Kimlik ve rol değişimi |
 | Doruk | Yanlış anlaşılan bir "hayalet" | Karakterlerin özüne dönmesi |
 
-Gece ve fener ortak ama başka hiçbir şey ortak değil. Hayalet yok: Minnoş'un çarşafı kostümdür ve korkutmaz, takılır.
+Gece ve fener ortak ama başka hiçbir şey ortak değil. Hayalet yok: Pip'in çarşafı kostümdür ve korkutmaz, takılır.
 
 **Komedi mekanizması:** Ölçek ve davranış ters çevrilir. Dev "rakun" hızlı olmaya çalışır, minik "goril" sakin olmaya.
 
@@ -261,7 +261,7 @@ PART 2 — EPISODE 00:34–01:04   · Being each other
 2.2  [00:39–00:44]  5s  MED   [O]  Zip-as-Bruno makes pancakes slowly and properly; a foam hand flips one onto the ceiling. It sticks.
 2.3  [00:44–00:49]  5s  MED   [T]  Bruno tries to dash like Zip; the veranda shakes, his costume tail flops behind him.
 2.4  [00:49–00:54]  5s  MED   [O]  Zip tries to sit calm like Bruno; he lasts two seconds, then fidgets.
-2.5  [00:54–00:59]  5s  MED   [O]  Trick-or-treaters: Gak with a leaf eye-patch, Tombul as a pumpkin, Minnoş under a little sheet.
+2.5  [00:54–00:59]  5s  MED   [O]  Trick-or-treaters: Rex with a leaf eye-patch, Biscuit as a pumpkin, Pip under a little sheet.
 2.6  [00:59–01:04]  5s  MED   [O]  The gulls stare at the huge 'raccoon' and tiny 'gorilla', baffled, and hand sweets to the wrong ones. [HOOK SOURCE]
 
 PART 3 — EPISODE 01:04–01:34   · Seeing the effort
@@ -274,18 +274,18 @@ PART 3 — EPISODE 01:04–01:34   · Seeing the effort
 
 PART 4 — EPISODE 01:34–02:04   · Lights out
 4.1  [01:34–01:39]  5s  WIDE  [O]  A gust: Zip's little battery bulbs inside the coconut lanterns flicker and die. The deck goes dark.
-4.2  [01:39–01:44]  5s  MED   [O]  Minnoş's sheet tangles in the rail; she is stuck and peeping in fright.
+4.2  [01:39–01:44]  5s  MED   [O]  Pip's sheet tangles in the rail; she is stuck and peeping in fright.
 4.3  [01:44–01:49]  5s  MED   [O]  Bruno, still in the raccoon suit, moves to her slowly and steadily, like himself.
 4.4  [01:49–01:54]  5s  MED   [T]  Zip, still in the gorilla suit, rewires the lanterns in a flash with a hairpin, like himself.
-4.5  [01:54–01:59]  5s  MED   [O]  Light returns; Bruno untangles Minnoş with two careful fingers.
+4.5  [01:54–01:59]  5s  MED   [O]  Light returns; Bruno untangles Pip with two careful fingers.
 4.6  [01:59–02:04]  5s  CU    [O]  Bruno and Zip notice: in the crisis each acted as himself. They laugh.
 
 PART 5 — EPISODE 02:04–02:34   · Thank-you gifts
 5.1  [02:04–02:09]  5s  MED   [O]  Costumes off. Bruno gives Zip a new stick of chalk for plans; Zip gives Bruno shiny tweezers for his order.
 5.2  [02:09–02:14]  5s  MED   [T]  Costume parade along the deck; Krank wins with his pumpkin shell.
-5.3  [02:14–02:19]  5s  MED   [O]  Tombul quietly eats his own pumpkin costume.
+5.3  [02:14–02:19]  5s  MED   [O]  Biscuit quietly eats his own pumpkin costume.
 5.4  [02:19–02:24]  5s  MED   [O]  Everyone dances under the purple sky, lanterns swinging.
-5.5  [02:24–02:29]  5s  CU    [O]  Bruno ties the little sock headband round Minik's pot as decoration.
+5.5  [02:24–02:29]  5s  CU    [O]  Bruno ties the little sock headband round Sprout's pot as decoration.
 5.6  [02:29–02:34]  5s  WIDE  [O]  Gemi-Ev among orange lanterns, full moon above. Spiral chime.
 
 RUNTIME 02:34  (hook 4s + body 150s)
@@ -312,7 +312,7 @@ RUNTIME 02:34  (hook 4s + body 150s)
 Harita, logo, arayüz, "wanted" yıldızları ve silah **yok**.
 
 **Aile dostu:**
-- "Hırsızlık" yanlış anlamaya dayanır: muzları alan Minnoş, Bruno için pasta yapıyordur.
+- "Hırsızlık" yanlış anlamaya dayanır: muzları alan Pip, Bruno için pasta yapıyordur.
 - Çarpışmalar kumda yumuşak düşüşlerdir.
 - Su balonları zararsızdır.
 
@@ -340,11 +340,11 @@ PART 2 — EPISODE 00:34–01:04   · Mission 1: the nest
 2.2  [00:39–00:44]  5s  MED   [O]  Krank in a traffic-cone shell steps into the road with a whistle, claw up: stop. [HOOK SOURCE]
 2.3  [00:44–00:49]  5s  MED   [O]  The bathtub skids in a sand spray. Krank inspects the tyres slowly and hands Zip a leaf 'ticket'.
 2.4  [00:49–00:54]  5s  MED   [O]  They roll away at walking pace past Krank, then floor it once he turns.
-2.5  [00:54–00:59]  5s  MED   [O]  At the gull nest: Gak and Tombul, no bananas. Gak is deeply offended.
-2.6  [00:59–01:04]  5s  MED   [O]  Gak takes off to chase them away: an aerial pursuit begins.
+2.5  [00:54–00:59]  5s  MED   [O]  At the gull nest: Rex and Biscuit, no bananas. Rex is deeply offended.
+2.6  [00:59–01:04]  5s  MED   [O]  Rex takes off to chase them away: an aerial pursuit begins.
 
 PART 3 — EPISODE 01:04–01:34   · Mission 2: the chase
-3.1  [01:04–01:09]  5s  MED   [T]  The bathtub flees; Gak dive-bombs with water balloons; splash.
+3.1  [01:04–01:09]  5s  MED   [T]  The bathtub flees; Rex dive-bombs with water balloons; splash.
 3.2  [01:09–01:14]  5s  MED   [T]  Zip swerves; the hammock sidecar detaches with Bruno in it.
 3.3  [01:14–01:19]  5s  MED   [T]  Bruno glides serenely down the hill in his rolling hammock, hands behind his head.
 3.4  [01:19–01:24]  5s  MED   [O]  A banana peel on the path: both vehicles spin like tops.
@@ -356,11 +356,11 @@ PART 4 — EPISODE 01:34–02:04   · Mission 3: the trail
 4.2  [01:39–01:44]  5s  MED   [T]  Bruno follows slowly on foot, kneeling, sniffing; Zip impatiently launches a drone.
 4.3  [01:44–01:49]  5s  MED   [O]  The drone sticks in a palm. Zip sighs and follows Bruno on foot.
 4.4  [01:49–01:54]  5s  MED   [O]  The trail ends at a small hidden nest in the cliff.
-4.5  [01:54–01:59]  5s  MED   [O]  Peeking in: Minnoş, feathers dusted with flour, stacking banana slices onto a wobbly pancake cake.
-4.6  [01:59–02:04]  5s  CU    [O]  Minnoş is caught. She freezes, guilty, a banana slice in her beak.
+4.5  [01:54–01:59]  5s  MED   [O]  Peeking in: Pip, feathers dusted with flour, stacking banana slices onto a wobbly pancake cake.
+4.6  [01:59–02:04]  5s  CU    [O]  Pip is caught. She freezes, guilty, a banana slice in her beak.
 
 PART 5 — EPISODE 02:04–02:34   · The real plan
-5.1  [02:04–02:09]  5s  MED   [O]  Minnoş points to a scratched drawing on the rock: Bruno with a candle on a cake.
+5.1  [02:04–02:09]  5s  MED   [O]  Pip points to a scratched drawing on the rock: Bruno with a candle on a cake.
 5.2  [02:09–02:14]  5s  CU    [O]  Bruno is touched. One soft eyebrow lift.
 5.3  [02:14–02:19]  5s  MED   [O]  The cake starts to slide; Bruno holds it with one finger, Zip props it with his wrench.
 5.4  [02:19–02:24]  5s  MED   [O]  Krank arrives with his cone, considers, then whistles 'go': party. The gulls arrive.
@@ -421,7 +421,7 @@ PART 2 — EPISODE 00:34–01:04   · Block paradise
 2.3  [00:44–00:49]  5s  MED   [T]  Zip builds a crazy crooked tower at speed, blocks sticking out at every angle.
 2.4  [00:49–00:54]  5s  MED   [O]  Bruno straightens one of Zip's blocks; Zip adds three more crooked ones.
 2.5  [00:54–00:59]  5s  MED   [O]  Krank finds a perfect cube shell, tries it on, and tumbles around like a die.
-2.6  [00:59–01:04]  5s  MED   [O]  Cube Tombul tries to bite a cube melon and bounces off it.
+2.6  [00:59–01:04]  5s  MED   [O]  Cube Biscuit tries to bite a cube melon and bounces off it.
 
 PART 3 — EPISODE 01:04–01:34   · Build-off
 3.1  [01:04–01:10]  6s  WIDE  [O]  Time-lapse: Bruno's symmetrical house rises slowly; foundations, then perfect walls.
@@ -444,7 +444,7 @@ PART 5 — EPISODE 02:04–02:34   · Two kinds of building
 5.2  [02:09–02:14]  5s  MED   [O]  Bruno pushes one crooked block straight: the tower steadies.
 5.3  [02:14–02:19]  5s  MED   [T]  Zip understands, hands Bruno blocks; Bruno sets them as braces, Zip adds a window.
 5.4  [02:19–02:24]  5s  MED   [O]  Together they finish it: crooked but braced, with a roof at last.
-5.5  [02:24–02:29]  5s  MED   [O]  Puffs peek in the window; Minnoş offers one a cube berry. The puff glows: they were only lonely.
+5.5  [02:24–02:29]  5s  MED   [O]  Puffs peek in the window; Pip offers one a cube berry. The puff glows: they were only lonely.
 5.6  [02:29–02:34]  5s  WIDE  [O]  The tower glows; puffs dance around it like fireflies.
 
 PART 6 — EPISODE 02:34–03:04   · Exit: back to the island
@@ -503,19 +503,19 @@ HOOK  [00:00–00:04]  4s  cut from 1.3 — Bruno steps into goal; the goal disa
 
 PART 1 — EPISODE 00:04–00:34   · Kick-off
 1.1  [00:04–00:09]  5s  WIDE  [O]  A beach pitch drawn with a stick; palm-leaf goalposts at each end.
-1.2  [00:09–00:14]  5s  MED   [O]  The gulls line up as a team; Gak, captain, stretches theatrically.
+1.2  [00:09–00:14]  5s  MED   [O]  The gulls line up as a team; Rex, captain, stretches theatrically.
 1.3  [00:14–00:19]  5s  MED   [O]  Bruno steps into goal; the goal disappears behind him. [HOOK SOURCE]
 1.4  [00:19–00:24]  5s  MED   [O]  Referee Krank flips a flat shell for kick-off and checks the result suspiciously.
 1.5  [00:24–00:29]  5s  MED   [T]  Kick-off: Zip dribbles the coconut too fast, circling everyone twice.
-1.6  [00:29–00:34]  5s  MED   [O]  Zip shoots alone; Tombul in goal tries to eat the coconut and can't.
+1.6  [00:29–00:34]  5s  MED   [O]  Zip shoots alone; Biscuit in goal tries to eat the coconut and can't.
 
 PART 2 — EPISODE 00:34–01:04   · 0–1
-2.1  [00:34–00:39]  5s  MED   [O]  Gak fakes a dramatic injury; Krank awards him a free kick.
-2.2  [00:39–00:44]  5s  MED   [O]  Gak's free kick; Bruno simply stands still; the ball bounces off his belly.
+2.1  [00:34–00:39]  5s  MED   [O]  Rex fakes a dramatic injury; Krank awards him a free kick.
+2.2  [00:39–00:44]  5s  MED   [O]  Rex's free kick; Bruno simply stands still; the ball bounces off his belly.
 2.3  [00:44–00:49]  5s  MED   [O]  Bruno tries a kick; a gentle tap launches the coconut into the sky.
 2.4  [00:49–00:54]  5s  WIDE  [O]  The coconut flies over the whole island and plops into the lagoon.
-2.5  [00:54–00:59]  5s  MED   [T]  Zip ignores Bruno waving free, goes solo again, and loses the ball to Minnoş.
-2.6  [00:59–01:04]  5s  MED   [O]  Gak scores past Bruno, who is still watching the sky. 0–1 in pebbles on the sand.
+2.5  [00:54–00:59]  5s  MED   [T]  Zip ignores Bruno waving free, goes solo again, and loses the ball to Pip.
+2.6  [00:59–01:04]  5s  MED   [O]  Rex scores past Bruno, who is still watching the sky. 0–1 in pebbles on the sand.
 
 PART 3 — EPISODE 01:04–01:34   · Half-time lesson
 3.1  [01:04–01:09]  5s  MED   [O]  Zip, frustrated, kicks the sand.
@@ -530,7 +530,7 @@ PART 4 — EPISODE 01:34–02:04   · The pass
 4.2  [01:39–01:44]  5s  CU    [O]  Zip sees Bruno free; he looks at the goal; he chooses the pass.
 4.3  [01:44–01:49]  5s  MED   [O]  Bruno's gentle tap; the ball rolls slowly, slowly... goal. 1–1.
 4.4  [01:49–01:54]  5s  MED   [O]  Krank whistles full time and raises both claws: a draw.
-4.5  [01:54–01:59]  5s  MED   [O]  The cup, a coconut shell: Bruno splits it into two perfect halves and gives one to Gak.
+4.5  [01:54–01:59]  5s  MED   [O]  The cup, a coconut shell: Bruno splits it into two perfect halves and gives one to Rex.
 4.6  [01:59–02:04]  5s  WIDE  [O]  Sunset: both teams drink coconut water from the halves.
 
 RUNTIME 02:04  (hook 4s + body 120s)
@@ -567,39 +567,39 @@ HOOK  [00:00–00:04]  4s  cut from 1.3 — toast pops out of Krank's toaster ka
 
 PART 1 — EPISODE 00:04–00:34   · Start line
 1.1  [00:04–00:10]  6s  WIDE  [O]  Start line on the beach: six karts in a row.
-1.2  [00:10–00:15]  5s  MED   [T]  Pan along the karts: Bruno's wheeled hammock-sled, Zip's junk rocket, Gak's surfboard glider, Tombul's watermelon cart, Minnoş's leaf cart.
+1.2  [00:10–00:15]  5s  MED   [T]  Pan along the karts: Bruno's wheeled hammock-sled, Zip's junk rocket, Rex's surfboard glider, Biscuit's watermelon cart, Pip's leaf cart.
 1.3  [00:15–00:19]  4s  CU    [O]  Krank's toaster kart. A slice of toast pops up. [HOOK SOURCE]
-1.4  [00:19–00:24]  5s  MED   [O]  Starter Minnoş drops a feather: go!
+1.4  [00:19–00:24]  5s  MED   [O]  Starter Pip drops a feather: go!
 1.5  [00:24–00:29]  5s  WIDE  [O]  Zip blasts off; Bruno starts slowly, pushing on his knuckles; Krank barely moves.
-1.6  [00:29–00:34]  5s  MED   [O]  Tombul's watermelon rolls off the track into the bushes.
+1.6  [00:29–00:34]  5s  MED   [O]  Biscuit's watermelon rolls off the track into the bushes.
 
 PART 2 — EPISODE 00:34–01:04   · Rivals
-2.1  [00:34–00:39]  5s  MED   [T]  Bruno builds speed downhill and overtakes Gak.
+2.1  [00:34–00:39]  5s  MED   [T]  Bruno builds speed downhill and overtakes Rex.
 2.2  [00:39–00:44]  5s  MED   [T]  Zip glances back, sees Bruno closing, and drops banana peels.
 2.3  [00:44–00:49]  5s  MED   [O]  Bruno spins on a peel, spins right back onto the track, and drops a coconut behind him.
 2.4  [00:49–00:54]  5s  MED   [T]  Zip swerves round the coconut and bumps Bruno's sled.
 2.5  [00:54–00:59]  5s  MED   [O]  Krank meets a log; toast pop: the toaster hops over it.
-2.6  [00:59–01:04]  5s  MED   [O]  Gak glides overhead and drops a water balloon on both leaders.
+2.6  [00:59–01:04]  5s  MED   [O]  Rex glides overhead and drops a water balloon on both leaders.
 
 PART 3 — EPISODE 01:04–01:34   · The mud flat
 3.1  [01:04–01:09]  5s  WIDE  [O]  The race reaches the mud flat at low tide.
 3.2  [01:09–01:14]  5s  MED   [T]  Bruno and Zip side by side, nudging and glaring.
 3.3  [01:14–01:19]  5s  MED   [O]  Zip fires a rocket boost straight into a mud pool; Bruno, right behind, plunges in too.
 3.4  [01:19–01:24]  5s  MED   [O]  Both stuck to the waist, wheels spinning, mud flying.
-3.5  [01:24–01:29]  5s  MED   [O]  Gak and Minnoş pass. Krank toast-pops slowly across the mud.
+3.5  [01:24–01:29]  5s  MED   [O]  Rex and Pip pass. Krank toast-pops slowly across the mud.
 3.6  [01:29–01:34]  5s  CU    [O]  Zip sinking; mud up to his chest.
 
 PART 4 — EPISODE 01:34–02:04   · Hand out
 4.1  [01:34–01:39]  5s  MED   [O]  Bruno stops trying to free his sled and reaches out.
 4.2  [01:39–01:44]  5s  MED   [O]  He lifts Zip out by the hand and sets him on his shoulder.
 4.3  [01:44–01:49]  5s  MED   [O]  Zip ties his kart rope to a palm; Bruno pulls; both karts come free.
-4.4  [01:49–01:54]  5s  MED   [O]  Up ahead Gak sees his reflection in a puddle, stops to pose.
-4.5  [01:54–01:59]  5s  MED   [O]  Minnoş stops to help Tombul push the watermelon back onto the track.
+4.4  [01:49–01:54]  5s  MED   [O]  Up ahead Rex sees his reflection in a puddle, stops to pose.
+4.5  [01:54–01:59]  5s  MED   [O]  Pip stops to help Biscuit push the watermelon back onto the track.
 4.6  [01:59–02:04]  5s  MED   [O]  Krank's toaster pops up over the finish rope: toast first.
 
 PART 5 — EPISODE 02:04–02:34   · Finish
 5.1  [02:04–02:09]  5s  MED   [O]  Krank wins; the toast lands on his head like a crown.
-5.2  [02:09–02:14]  5s  MED   [O]  Gak, Minnoş and Tombul cross the line together.
+5.2  [02:09–02:14]  5s  MED   [O]  Rex, Pip and Biscuit cross the line together.
 5.3  [02:14–02:19]  5s  MED   [O]  Bruno and Zip cross last, hand in hand, their karts tied together.
 5.4  [02:19–02:24]  5s  MED   [O]  Crate podium: Krank on top; Bruno lifts the whole podium with everyone on it.
 5.5  [02:24–02:29]  5s  MED   [O]  Krank's toaster pops slice after slice; everyone shares toast.
@@ -627,17 +627,17 @@ RUNTIME 02:34  (hook 4s + body 150s)
 
 **Part akışı:**
 
-1. **P1 · Gelgit geliyor (30 sn).** Yukarıdan ada. Bir dalga kumsalın yarısını yutar. Gak bir sandığın üstünde "kral" pozu verir ve herkesi düelloya çağırır. Her karakter malzeme toplar.
+1. **P1 · Gelgit geliyor (30 sn).** Yukarıdan ada. Bir dalga kumsalın yarısını yutar. Rex bir sandığın üstünde "kral" pozu verir ve herkesi düelloya çağırır. Her karakter malzeme toplar.
 2. **P2 · Malzeme ve ilk düellolar (30 sn).**
    - Bruno'nun kendisi bir sığınaktır: Zip onun arkasında.
-   - Tombul kendi su balonunu yemeye çalışır ve patlatır.
+   - Biscuit kendi su balonunu yemeye çalışır ve patlatır.
    - Krank'ın tost makinesi tuzakları ekmek fırlatır.
-3. **P3 · Daralan ada (30 sn).** Su her çekimde bir kademe yükselir. Islananlar havluyla kenara çekilir. Kalanlar: Bruno+Zip, Gak, Minnoş.
-4. **P4 · Son tepe (30 sn).** Tepe tek kişilik. Gak kazanmak için Minnoş'u iter mi? Hayır; tereddüt eder. Su Bruno'nun beline gelir.
+3. **P3 · Daralan ada (30 sn).** Su her çekimde bir kademe yükselir. Islananlar havluyla kenara çekilir. Kalanlar: Bruno+Zip, Rex, Pip.
+4. **P4 · Son tepe (30 sn).** Tepe tek kişilik. Rex kazanmak için Pip'i iter mi? Hayır; tereddüt eder. Su Bruno'nun beline gelir.
 5. **P5 · Bruno-ada (30 sn).**
    - Herkes Bruno'nun omzuna, sırtına ve başına tırmanır: Bruno adanın son "kuru tepesi" olur.
-   - Gak kendi tepesinden iner ve Bruno'nun başına konar.
-   - Gelgit çekilir. Herkes kumsala yığılır. Gak, "kral" sandığını Minnoş'a verir.
+   - Rex kendi tepesinden iner ve Bruno'nun başına konar.
+   - Gelgit çekilir. Herkes kumsala yığılır. Rex, "kral" sandığını Pip'e verir.
 
 **Tema:** Tek kazananlı oyunlarda bile birlikte ayakta kalmak.
 **Risk:** Su seviyesinin süreklilik takibi. Her part için su çizgisi referansı gerekir (Belge 06 risk sınıfı: Yüksek).

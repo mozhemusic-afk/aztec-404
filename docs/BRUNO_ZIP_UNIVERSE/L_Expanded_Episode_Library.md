@@ -28,15 +28,15 @@
 |---|---|---|---|---|---|---|---|---|---|
 | G01 | BANANA HEIST *(yayın adı onaylı)* | Muz Vurgunu | SC | Zip | Kovalamaca | 150 | 4 | — | Yıl boyu; oyun ilgisi zirveleri |
 | G02 | BLOCK ISLAND | Blok Ada | AU | Bruno | Hayatta kalma + inşa | 180 | 5 | Voxel | Yaz tatili |
-| G03 | ISLAND ROYALE | Ada Royale | SC | Gak | Daralan alan rekabeti | 150 | 4 | — | Yaz / sömestr |
+| G03 | ISLAND ROYALE | Ada Royale | SC | Rex | Daralan alan rekabeti | 150 | 4 | — | Yaz / sömestr |
 | G04 | ISLAND KART | Ada Kart | SC | Krank | Yarış + aşırı rekabet | 150 | 4 | — | Kasım (oyun sezonu) |
 | G05 | PIXEL PANIC | Piksel Paniği | AU | Bruno | Keşif (platform) | 120 | 4 | Retro arcade | Bahar |
 | G06 | SPEEDRUN | Rekor Koşusu | SC | Zip | Zamanla yarış | 90 | 2 | — | Yıl boyu (Shorts) |
 | G07 | THE UNBOXING | Kutu Açılışı | SC | Krank | Ritüel çatışması | 90 | 2 | — | Kasım–Aralık |
 | G08 | CHAIN REACTION | Zincirleme Reaksiyon | SC | Zip | İş birliği | 120 | 3 | — | Yıl boyu |
 | G09 | COCONUT DEFENSE | Hindistancevizi Savunması | SC | Bruno | Kuşatma | 120 | 3 | — | Yaz (meyve) |
-| G10 | RHYTHM ISLAND | Ritim Adası | SC | Minnoş | Taklit / dans düellosu | 90 | 3 | — | Yaz |
-| S01 | ISLAND GAMES | Ada Oyunları | SC | Minnoş | Rekabet → katılım | 180 | 4 | — | Temmuz 2028 |
+| G10 | RHYTHM ISLAND | Ritim Adası | SC | Pip | Taklit / dans düellosu | 90 | 3 | — | Yaz |
+| S01 | ISLAND GAMES | Ada Oyunları | SC | Pip | Rekabet → katılım | 180 | 4 | — | Temmuz 2028 |
 | S02 | COCONUT CUP | Hindistancevizi Kupası | SC | Zip | Takım çalışması | 120 | 4 | — | Haziran–Temmuz 2027 |
 | S03 | THE BOXING MATCH | Boks Maçı | SC | Bruno | Kural oyunu | 120 | 3 | — | Yıl boyu |
 | S04 | BEACH VOLLEYBALL | Plaj Voleybolu | SC | Bruno + Zip | Güven | 90 | 3 | — | Yaz |
@@ -45,7 +45,7 @@
 | S07 | OBSTACLE ISLAND | Engel Adası | SC | Bruno | Başkası için inşa etmek | 120 | 3 | — | Yıl boyu |
 | S08 | THE FISHING CONTEST | Balık Tutma Yarışması | SC | Bruno | Bırakmayı öğrenmek | 120 | 3 | — | İlkbahar |
 | S09 | MINI GOLF MAYHEM | Mini Golf Kaosu | SC | Zip | Hile ve dürüstlük | 120 | 3 | — | Yıl boyu |
-| S10 | BAT & BALL | Sopa ve Top | SC | Tombul | Doğaçlama | 90 | 3 | — | Ekim–Kasım 2027 |
+| S10 | BAT & BALL | Sopa ve Top | SC | Biscuit | Doğaçlama | 90 | 3 | — | Ekim–Kasım 2027 |
 | X01 | CHRISTMAS IN PARADISE | Cennette Noel | SS | Bruno | Gizli plan | 180 | 4 | Dönemsel | 15–25 Aralık |
 | X02 | MIDNIGHT MAYHEM | Gece Yarısı Kaosu | SS | Zip | Zamanla yarış | 150 | 4 | Dönemsel | 28–31 Aralık |
 | X03 | TRICK OR SWITCH | Şaka mı, Takas mı | SS | Bruno + Zip | Rol değişimi | 150 | 4 | Dönemsel | 20–31 Ekim |
@@ -64,10 +64,10 @@
 | D02 | THE HICCUPS | Hıçkırık | SC | Bruno | Çare arayışı | 90 | 2 | — | Yıl boyu |
 | D03 | THE SPLINTER | Diken | SC | Zip | Bakım ve şefkat | 90 | 2 | — | Yıl boyu |
 | D04 | KRANK'S OPEN HOUSE | Krank'ın Açık Evi | SC | Krank | Misafir / ev arayışı | 120 | 3 | — | Yıl boyu |
-| D05 | THE SLEEPOVER | Pijama Partisi | SC | Minnoş | Misafir | 120 | 3 | — | Sonbahar |
+| D05 | THE SLEEPOVER | Pijama Partisi | SC | Pip | Misafir | 120 | 3 | — | Sonbahar |
 | D06 | SICK DAY | Hasta Gün | SC | Zip | Rol değişimi (bakan ve bakılan) | 90 | 2 | — | Kış |
 
-**Motor çeşitliliği:** 40 konseptte 20'den fazla farklı motor var. Hiçbir konsept S1'in eski formülünü (kasa → icat → kontrol kaybı → Minik tehlikede → sökme) kullanmaz. Spiral nesne yalnız iki konseptte küçük bir gönderme olarak geçer (X02, X05).
+**Motor çeşitliliği:** 40 konseptte 20'den fazla farklı motor var. Hiçbir konsept S1'in eski formülünü (kasa → icat → kontrol kaybı → Sprout tehlikede → sökme) kullanmaz. Spiral nesne yalnız iki konseptte küçük bir gönderme olarak geçer (X02, X05).
 
 ---
 
@@ -86,10 +86,10 @@
 - **Temel çatışma:** Zip ve Bruno'nun muz salkımını geri alma yöntemi: hız ve kaos mı, sabır ve iz sürme mi?
 - **Komedi mekanizması:** Hurda araçlar (küvet-araba, tekerlekli hamak, el arabası motosiklet); Trafik Polisi Krank (trafik konisi kabuk, düdük); martılarla havadan takip; her görevden sonra dünyanın biraz daha dağılması (çevresel fizik)
 - **Açılış kancası:** Bruno'nun eli boş muz sapını tutar; altın muzun yerinde bir martı tüyü.
-- **Beklenmedik dönüş:** Hırsız martılar değil. Muzları, Bruno'ya doğum günü pastası yapmak için gizlice toplayan Minnoş'tur.
-- **Çözüm:** Bruno izi (düşen muz kabukları) sabırla takip eder ve Minnoş'un yuvasında pastayı bulur. Kovalamaca biter, pasta paylaşılır.
+- **Beklenmedik dönüş:** Hırsız martılar değil. Muzları, Bruno'ya doğum günü pastası yapmak için gizlice toplayan Pip'tir.
+- **Çözüm:** Bruno izi (düşen muz kabukları) sabırla takip eder ve Pip'in yuvasında pastayı bulur. Kovalamaca biter, pasta paylaşılır.
 - **Duygusal tema:** Herkesin bir planı vardır; önce anlamak gerekir.
-- **Ana sezon bağlantısı:** Zip'in hurda araç tutkusu; Minnoş'un sessiz iyilikleri (S1 P9 zinciri); E01 fırlatıcısı görev aracı olarak geri döner.
+- **Ana sezon bağlantısı:** Zip'in hurda araç tutkusu; Pip'in sessiz iyilikleri (S1 P9 zinciri); E01 fırlatıcısı görev aracı olarak geri döner.
 - **Güvenlik notu:** Silah, gerçekçi suç, araçla çarpışmada yaralanma yok. "Kovalamaca" su balonu ve muz kabuğu kayma gag'leriyle yürür.
 
 ### G02 · BLOCK ISLAND · BLOK ADA
@@ -102,7 +102,7 @@
 - **Ana karakter:** Bruno
 - **Hikâye motoru:** Hayatta kalma + inşa (gündüz ve gece döngüsü)
 - **Temel çatışma:** Bruno'nun kusursuz, simetrik ama yavaş evi ile Zip'in hızlı, çarpık ama işe yarayan yapıları
-- **Komedi mekanizması:** Küp muz, küp pankek, küp Tombul; Bruno'nun küp toplama hazzı; Krank'ın küp kabuk bulması; gece "gölge kabarcıkları" (zararsız, bulanık, yumuşak yaratıklar) ile saklambaç
+- **Komedi mekanizması:** Küp muz, küp pankek, küp Biscuit; Bruno'nun küp toplama hazzı; Krank'ın küp kabuk bulması; gece "gölge kabarcıkları" (zararsız, bulanık, yumuşak yaratıklar) ile saklambaç
 - **Açılış kancası:** Bruno'nun avucunda kare bir muz. Kaşı kalkar ve kaşı da köşeli.
 - **Beklenmedik dönüş:** Gece Bruno'nun kusursuz evi tamamlanmamıştır. Sığınak, Zip'in çarpık kulesidir. Bruno kuleye bir pencere "düzeltmesi" ekler. İkisinin yapısı birleşir ve en iyi ev çıkar.
 - **Çözüm:** Şafakta Zip yazıcıyı ters çalıştırır; dünya pikselleri dökülerek ana dünyaya döner.
@@ -115,16 +115,16 @@
 |---|---|---|---|---|---|---|
 | Gaming (battle royale) | SC | 150 sn (L) | 4 | Yok | Çok yüksek | Yaz tatili; okul tatilleri |
 
-- **Logline:** Kral gelgiti adayı adım adım yutarken Gak, adanın son kuru tepesinin "kralı" olmak için herkesi su balonu düellosuna çağırır.
-- **Ana karakter:** Gak (antagonist-protagonist) · Bruno ve Zip takım
+- **Logline:** Kral gelgiti adayı adım adım yutarken Rex, adanın son kuru tepesinin "kralı" olmak için herkesi su balonu düellosuna çağırır.
+- **Ana karakter:** Rex (antagonist-protagonist) · Bruno ve Zip takım
 - **Hikâye motoru:** Daralan alan rekabeti (daralan alan = yükselen gelgit)
 - **Temel çatışma:** Kazanmak mı, birlikte kuru kalmak mı?
-- **Komedi mekanizması:** Kaynak toplama (hindistancevizi kalkan, su balonu, yaprak kamuflaj); Bruno'nun kendisi bir "saklanma yeri" olur (Zip onun arkasında); Krank'ın tost makinesinden fırlayan "tost" tuzakları; Tombul'un kendi su balonunu yemeye çalışması
+- **Komedi mekanizması:** Kaynak toplama (hindistancevizi kalkan, su balonu, yaprak kamuflaj); Bruno'nun kendisi bir "saklanma yeri" olur (Zip onun arkasında); Krank'ın tost makinesinden fırlayan "tost" tuzakları; Biscuit'in kendi su balonunu yemeye çalışması
 - **Açılış kancası:** Yukarıdan bakış: ada her şeyiyle duruyor. Bir dalga gelir, kumsalın yarısı kaybolur.
-- **Beklenmedik dönüş:** Son tepe yalnız tek kişiyi taşıyacak kadar küçüktür. Gak kazanır. Ama su yükselirken herkes Bruno'nun omuzlarına, sırtına ve başına tırmanır: Bruno adanın son "kuru tepesi" olur.
-- **Çözüm:** Gak tepesinden iner ve Bruno'nun başına konar. Gelgit geri çekilir.
+- **Beklenmedik dönüş:** Son tepe yalnız tek kişiyi taşıyacak kadar küçüktür. Rex kazanır. Ama su yükselirken herkes Bruno'nun omuzlarına, sırtına ve başına tırmanır: Bruno adanın son "kuru tepesi" olur.
+- **Çözüm:** Rex tepesinden iner ve Bruno'nun başına konar. Gelgit geri çekilir.
 - **Duygusal tema:** Tek kazananlı oyunlarda bile birlikte ayakta kalmak mümkündür.
-- **Ana sezon bağlantısı:** Bruno yüzemez (E07, E10); ama sığ suda bir "ada" olur. Gak'ın statü tutkusu (E08).
+- **Ana sezon bağlantısı:** Bruno yüzemez (E07, E10); ama sığ suda bir "ada" olur. Rex'in statü tutkusu (E08).
 
 ### G04 · ISLAND KART · ADA KART
 
@@ -137,7 +137,7 @@
 - **Hikâye motoru:** Yarış + aşırı rekabet
 - **Temel çatışma:** Bruno ve Zip'in birbirini geçme hırsı dostluklarının önüne geçer.
 - **Komedi mekanizması:**
-  - Araç tasarımları: Bruno'nun hamak-kızağı; Zip'in roket hurda kartı; Krank'ın tost makinesi kartı; Gak'ın sörf tahtası planörü; Tombul'un karpuz arabası.
+  - Araç tasarımları: Bruno'nun hamak-kızağı; Zip'in roket hurda kartı; Krank'ın tost makinesi kartı; Rex'in sörf tahtası planörü; Biscuit'in karpuz arabası.
   - Yol eşyaları dünyadan: muz kabuğu, hindistancevizi, sabun köpüğü.
   - **İmza gag:** Krank'ın tost makinesi her kritik anda "pop" ile zıplayıp engeli aşar.
 - **Açılış kancası:** Başlangıç çizgisinde altı araç; Krank'ın tost makinesinin içinden "tık" diye ekmek fırlar.
@@ -175,7 +175,7 @@
 - **Temel çatışma:** Hız ve keyif
 - **Komedi mekanizması:** Bölünmüş kadraj (16:9'da sol ve sağ; dikeyde üst ve alt); Zip'in "kestirme"leri (hamaktan kayarak geçmek, pankeği havada yemek); sonuçların zincirleme bozulması
 - **Açılış kancası:** Kum saati döner. Zip fırlar. Bruno yavaşça gözlerini açar.
-- **Beklenmedik dönüş:** Zip kum saatini yener ama her şeyi kaçırmıştır. Bruno'nun yavaş rutininde gün doğumu ve Minnoş'un ziyareti vardır.
+- **Beklenmedik dönüş:** Zip kum saatini yener ama her şeyi kaçırmıştır. Bruno'nun yavaş rutininde gün doğumu ve Pip'in ziyareti vardır.
 - **Çözüm:** Zip ikinci turu Bruno'nun temposunda koşar ve en uzun süreyi tutar.
 - **Duygusal tema:** Hızlı bitirmek, iyi yaşamak değildir.
 - **Ana sezon bağlantısı:** Bruno'nun ritüeli (E01).
@@ -224,12 +224,12 @@
 - **Ana karakter:** Bruno
 - **Hikâye motoru:** Kuşatma (dalgalar halinde)
 - **Temel çatışma:** Hasadı korumak ve paylaşmak
-- **Komedi mekanizması:** Fıskiyeli kuleler, rüzgâr pervaneleri, kayan muz kabuğu yolları; her dalgada martıların yeni taktiği (Tombul'un yuvarlanarak gelmesi); Krank'ın gişe memuru gibi geçiş kontrolü
+- **Komedi mekanizması:** Fıskiyeli kuleler, rüzgâr pervaneleri, kayan muz kabuğu yolları; her dalgada martıların yeni taktiği (Biscuit'in yuvarlanarak gelmesi); Krank'ın gişe memuru gibi geçiş kontrolü
 - **Açılış kancası:** Bir mango, dalında. Üç gölge üstünden geçer.
 - **Beklenmedik dönüş:** Son dalga martılar değil, yavru yengeçler; ve aç değiller, kayıplar.
 - **Çözüm:** Bruno savunmayı kaldırır; yolu yavru yengeçlere açar ve fazla mangoları martılarla paylaşır.
 - **Duygusal tema:** Korumak ve paylaşmak çelişmez.
-- **Ana sezon bağlantısı:** Martıların S1'deki dönüşümü (Gak artık rakip, hırsız değil).
+- **Ana sezon bağlantısı:** Martıların S1'deki dönüşümü (Rex artık rakip, hırsız değil).
 
 ### G10 · RHYTHM ISLAND · RİTİM ADASI
 
@@ -237,16 +237,16 @@
 |---|---|---|---|---|---|---|
 | İnternet kültürü (dans akımı, ritim oyunu) | SC | 90 sn (S) | 3 | Yok | Çok yüksek | Yaz; akım dönemleri |
 
-- **Logline:** Martılar plajda bir dans akımı başlatır; utangaç Minnoş katılamaz. Ta ki Bruno'nun ninnisinin dört notası yeni ritmin temeli olana kadar.
-- **Ana karakter:** Minnoş
+- **Logline:** Martılar plajda bir dans akımı başlatır; utangaç Pip katılamaz. Ta ki Bruno'nun ninnisinin dört notası yeni ritmin temeli olana kadar.
+- **Ana karakter:** Pip
 - **Hikâye motoru:** Taklit ve dans düellosu
 - **Temel çatışma:** Dahil olmak ve kendin olmak
 - **Komedi mekanizması:** Tekrarlanan dans hareketi; Bruno'nun ağır ama kusursuz taklidi; Zip'in hızlandırılmış versiyonu; Krank'ın kıskaç şıklatması
-- **Açılış kancası:** Üç martı aynı anda aynı hareketi yapar. Minnoş yarım saniye geç kalır.
-- **Beklenmedik dönüş:** Kimseyi takip edemeyen Minnoş'un kendi hareketi akımın yeni hareketi olur.
-- **Çözüm:** Adanın tamamı Minnoş'un hareketini yapar.
+- **Açılış kancası:** Üç martı aynı anda aynı hareketi yapar. Pip yarım saniye geç kalır.
+- **Beklenmedik dönüş:** Kimseyi takip edemeyen Pip'in kendi hareketi akımın yeni hareketi olur.
+- **Çözüm:** Adanın tamamı Pip'in hareketini yapar.
 - **Duygusal tema:** Kendi ritmin.
-- **Ana sezon bağlantısı:** Ninni; Minnoş'un cesaret yayı.
+- **Ana sezon bağlantısı:** Ninni; Pip'in cesaret yayı.
 
 ---
 
@@ -256,7 +256,7 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 
 | Kod | Tema | Kim kazanır |
 |---|---|---|
-| S01 | Katılım ve vazgeçmemek | Madalya, hiç vazgeçmeyen Minnoş'a |
+| S01 | Katılım ve vazgeçmemek | Madalya, hiç vazgeçmeyen Pip'e |
 | S02 | Takım çalışması | Berabere (1–1) |
 | S03 | Güç ve kavga aynı şey değil | Kimse (dans biter) |
 | S04 | Güven | Bruno ve Zip |
@@ -274,16 +274,16 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 |---|---|---|---|---|---|---|
 | Spor (çok branşlı) | SC | 180 sn (XL) | 4 | Yok | Çok yüksek | Büyük çok branşlı yaz oyunları dönemi (Temmuz 2028) |
 
-- **Logline:** Ada oyunlarında Bruno disipliniyle, Zip icatlarıyla her branşı kazanmaya çalışır. Ama madalyayı, her branşta sonuncu olup hiç vazgeçmeyen Minnoş hak eder.
-- **Ana karakter:** Minnoş (kalp) · Bruno ve Zip (rakipler)
+- **Logline:** Ada oyunlarında Bruno disipliniyle, Zip icatlarıyla her branşı kazanmaya çalışır. Ama madalyayı, her branşta sonuncu olup hiç vazgeçmeyen Pip hak eder.
+- **Ana karakter:** Pip (kalp) · Bruno ve Zip (rakipler)
 - **Hikâye motoru:** Rekabetten katılıma
 - **Temel çatışma:** Kazanmak ve tamamlamak
-- **Komedi mekanizması:** Branş geçişleri (hindistancevizi atma, hamak atlama, sörf tahtası koşusu, muz kabuğu kayağı); Krank'ın her branşta kural değiştirmesi; Gak'ın sahte podyum pozları
+- **Komedi mekanizması:** Branş geçişleri (hindistancevizi atma, hamak atlama, sörf tahtası koşusu, muz kabuğu kayağı); Krank'ın her branşta kural değiştirmesi; Rex'in sahte podyum pozları
 - **Açılış kancası:** Bir meşale yerine bir fener; Krank fenerin içinde.
-- **Beklenmedik dönüş:** Bruno ve Zip, son yarışı bırakıp Minnoş'un finişe ulaşmasını beklemek için durur.
-- **Çözüm:** Kapak madalyası Minnoş'a; Bruno ve Zip ona alkış tutar.
+- **Beklenmedik dönüş:** Bruno ve Zip, son yarışı bırakıp Pip'in finişe ulaşmasını beklemek için durur.
+- **Çözüm:** Kapak madalyası Pip'e; Bruno ve Zip ona alkış tutar.
 - **Duygusal tema:** Asıl zafer vazgeçmemek.
-- **Ana sezon bağlantısı:** Minnoş'un cesaret yayı (S1 P9).
+- **Ana sezon bağlantısı:** Pip'in cesaret yayı (S1 P9).
 - **IP notu:** Halkalar, "Olimpiyat" adı ya da resmî semboller kullanılmaz.
 
 ### S02 · COCONUT CUP · HİNDİSTANCEVİZİ KUPASI
@@ -297,10 +297,10 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 - **Ana karakter:** Zip
 - **Hikâye motoru:** Takım çalışması
 - **Temel çatışma:** Zip'in tek başına kahraman olma isteği ve takım
-- **Komedi mekanizması:** Ölçek (Bruno kaleyi kapatır, ama dev ayakları topa değince top uzaya gider); Hakem Krank (kırmızı kart yerine tost makinesinden fırlayan ekmek); Tombul topu yemeye çalışır; Gak sahte sakatlık oynar
+- **Komedi mekanizması:** Ölçek (Bruno kaleyi kapatır, ama dev ayakları topa değince top uzaya gider); Hakem Krank (kırmızı kart yerine tost makinesinden fırlayan ekmek); Biscuit topu yemeye çalışır; Rex sahte sakatlık oynar
 - **Açılış kancası:** Bruno kalede. Kale tamamen görünmez: arkasında Bruno var.
 - **Beklenmedik dönüş:** Son dakikada Zip, şut yerine Bruno'ya pas verir; Bruno ilk kez nazikçe vurur.
-- **Çözüm:** Bruno'nun yavaş, nazik vuruşu gol olur ve skoru 1–1'e eşitler. Krank berabere ilan eder. Kupa (bir hindistancevizi kabuğu) ikiye bölünür; yarısı Gak'a.
+- **Çözüm:** Bruno'nun yavaş, nazik vuruşu gol olur ve skoru 1–1'e eşitler. Krank berabere ilan eder. Kupa (bir hindistancevizi kabuğu) ikiye bölünür; yarısı Rex'e.
 - **Duygusal tema:** Pas, golden değerlidir.
 - **Ana sezon bağlantısı:** Paylaşma (E08 yarım pankek).
 
@@ -310,13 +310,13 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 |---|---|---|---|---|---|---|
 | Spor (düello) | SC | 120 sn (M) | 3 | Yok | Yüksek | Yıl boyu |
 
-- **Logline:** Gak, Bruno'nun hamağını "kazanmak" için onu yastık eldivenleriyle boks maçına çağırır. Bruno, rakibine asla vurmayacak tek boksör olur.
+- **Logline:** Rex, Bruno'nun hamağını "kazanmak" için onu yastık eldivenleriyle boks maçına çağırır. Bruno, rakibine asla vurmayacak tek boksör olur.
 - **Ana karakter:** Bruno
 - **Hikâye motoru:** Kural oyunu (vurmadan nasıl kazanılır?)
 - **Temel çatışma:** Güç ve nezaket
-- **Komedi mekanizması:** Ring halatı yerine Zip'in ip ve şişme simit düzeneği; Gak'ın havada yumruk kombinasyonları; Bruno'nun yavaş ve zarif kaçışları; Krank hakem, her raundu kendi lehine sayar; Zip köşe yardımcısı (havlu yerine yaprak)
-- **Açılış kancası:** Kocaman, yumuşak, pembe yastık eldivenleri Bruno'nun ellerinde; Gak'ınkiler minicik.
-- **Beklenmedik dönüş:** Gak kendi hızından yorulup ringde sendeler; Bruno onu yere düşmeden yakalar ve nazikçe bir dans pozuna çevirir. Martılar bunu dans sanıp müzik başlatır.
+- **Komedi mekanizması:** Ring halatı yerine Zip'in ip ve şişme simit düzeneği; Rex'in havada yumruk kombinasyonları; Bruno'nun yavaş ve zarif kaçışları; Krank hakem, her raundu kendi lehine sayar; Zip köşe yardımcısı (havlu yerine yaprak)
+- **Açılış kancası:** Kocaman, yumuşak, pembe yastık eldivenleri Bruno'nun ellerinde; Rex'inkiler minicik.
+- **Beklenmedik dönüş:** Rex kendi hızından yorulup ringde sendeler; Bruno onu yere düşmeden yakalar ve nazikçe bir dans pozuna çevirir. Martılar bunu dans sanıp müzik başlatır.
 - **Çözüm:** Maç dans yarışmasına döner. Hamak ikisine yeter.
 - **Duygusal tema:** Güç, kavga etmemeyi seçmektir.
 - **Ana sezon bağlantısı:** Kural: Bruno gücünü yalnız panikte kullanır, asla öfkeyle değil.
@@ -332,7 +332,7 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 - **Ana karakter:** Bruno + Zip
 - **Hikâye motoru:** Güven
 - **Temel çatışma:** Zip'in küçüklüğü takımın zayıf yanı mı, yoksa sırrı mı?
-- **Komedi mekanizması:** Avuç mancınığı; ağır çekim smaçlar; Tombul'un servis yerine topu yutmaya çalışması; Krank'ın sahayı kendi lehine yeniden çizmesi
+- **Komedi mekanizması:** Avuç mancınığı; ağır çekim smaçlar; Biscuit'in servis yerine topu yutmaya çalışması; Krank'ın sahayı kendi lehine yeniden çizmesi
 - **Açılış kancası:** Ağır çekim: minicik Zip havada, devasa gölgesi kumda.
 - **Beklenmedik dönüş:** Zip fırlatılmaktan korkar; Bruno onu fırlatmak yerine omzunda taşıyarak oynar.
 - **Çözüm:** Kazanır, ama kazanma vuruşunu ikisi birlikte yapar.
@@ -349,7 +349,7 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 - **Ana karakter:** Bruno
 - **Hikâye motoru:** Korkuyla yüzleşme
 - **Temel çatışma:** Bruno'nun su korkusu ve dalganın çağrısı
-- **Komedi mekanizması:** Zip'in motorlu tahtası çok hızlı; Gak'ın havada sörf pozları; Bruno'nun meditasyon dengesi (kusursuz, kıpırtısız); Krank'ın tost makinesiyle dalga sörfü
+- **Komedi mekanizması:** Zip'in motorlu tahtası çok hızlı; Rex'in havada sörf pozları; Bruno'nun meditasyon dengesi (kusursuz, kıpırtısız); Krank'ın tost makinesiyle dalga sörfü
 - **Açılış kancası:** Dev bir dalga ve dalganın üstünde sakin, gözleri kapalı Bruno.
 - **Beklenmedik dönüş:** Dalga devrildiğinde Zip yüzerek gelir ve Bruno'yu kıyıya yönlendirir (E10'un hafif bir yankısı).
 - **Çözüm:** Bruno en uzun dalgayı sürer; düşer ama korkmaz.
@@ -396,11 +396,11 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 |---|---|---|---|---|---|---|
 | Spor (sabır) | SC | 120 sn (M) | 3 | Yok | Yüksek | İlkbahar |
 
-- **Logline:** Bruno sabırla oltasını bekler; Zip'in robot balıkçısı her şeyi yakalar: botları, tavaları, Krank'ı. Gak ise martı yöntemiyle hile yapar.
+- **Logline:** Bruno sabırla oltasını bekler; Zip'in robot balıkçısı her şeyi yakalar: botları, tavaları, Krank'ı. Rex ise martı yöntemiyle hile yapar.
 - **Ana karakter:** Bruno
 - **Hikâye motoru:** Bırakmayı öğrenmek
 - **Temel çatışma:** En büyük balığı tutmak ve onu bırakmak
-- **Komedi mekanizması:** Zip'in otomatik oltası sürekli saçma şeyler yakalar; Krank tutulmamak için çeşitli kabuk kamuflajları dener; Tombul yakalanan her şeyi yemeye çalışır
+- **Komedi mekanizması:** Zip'in otomatik oltası sürekli saçma şeyler yakalar; Krank tutulmamak için çeşitli kabuk kamuflajları dener; Biscuit yakalanan her şeyi yemeye çalışır
 - **Açılış kancası:** Bruno'nun oltası. Kıpırtı yok. Kıpırtı yok. Sonra çok küçük bir kıpırtı.
 - **Beklenmedik dönüş:** Bruno sonunda dev ve parlak bir balık tutar; balığın gözlerindeki korkuyu görür.
 - **Çözüm:** Balığı bırakır. Hakem Krank kupayı ona verir: "en büyük balığı bırakan" kazanır.
@@ -419,10 +419,10 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 - **Temel çatışma:** Kazanma isteği ve dürüstlük
 - **Komedi mekanizması:** Rampalar, pervane engelleri, gelgit çukurları; Krank'ın 9. delikte yaşaması (top deliğe girince fırlatır); Zip'in uzaktan kumandalı topu
 - **Açılış kancası:** Top deliğe yuvarlanır; delikten bir kıskaç çıkar ve topu geri atar.
-- **Beklenmedik dönüş:** Zip'in hileli topu kontrolden çıkıp Bruno'nun Minik'ine doğru yuvarlanır; Zip hilesini durdurmak için kumandayı kendi eliyle kırar.
+- **Beklenmedik dönüş:** Zip'in hileli topu kontrolden çıkıp Bruno'nun Sprout'una doğru yuvarlanır; Zip hilesini durdurmak için kumandayı kendi eliyle kırar.
 - **Çözüm:** Zip skor kartını (çizgi piktogramlı) siler ve hileyi itiraf eder. Bruno ona bir tur daha oynatır.
 - **Duygusal tema:** Dürüst kaybetmek, hileyle kazanmaktan iyidir.
-- **Ana sezon bağlantısı:** Krank'ın kural yorumculuğu. Minik bu kez tehlikede değil; top yalnız yaklaşır ve Zip durdurur.
+- **Ana sezon bağlantısı:** Krank'ın kural yorumculuğu. Sprout bu kez tehlikede değil; top yalnız yaklaşır ve Zip durdurur.
 
 ### S10 · BAT & BALL · SOPA VE TOP
 
@@ -430,16 +430,16 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 |---|---|---|---|---|---|---|
 | Spor (sopa-top) | SC | 90 sn (S) | 3 | Yok | Orta (kriket ve beyzbol ülkelerinde çok yüksek) | Ekim–Kasım 2027 (kriket ve rugby dünya kupaları dönemi) |
 
-- **Logline:** Bruno ve Zip palmiye sopası ve hindistancevizi topla bir oyun icat eder; kurallar her vuruşta değişir ve topu Tombul yer.
-- **Ana karakter:** Tombul
+- **Logline:** Bruno ve Zip palmiye sopası ve hindistancevizi topla bir oyun icat eder; kurallar her vuruşta değişir ve topu Biscuit yer.
+- **Ana karakter:** Biscuit
 - **Hikâye motoru:** Doğaçlama
 - **Temel çatışma:** Kuralları kim koyar?
 - **Komedi mekanizması:** Krank'ın her vuruştan sonra yeni kural çizmesi; Bruno'nun vuruşunun topu lagüne fırlatması; martıların saha oyuncusu olması
 - **Açılış kancası:** Bruno vurur; top ufukta kaybolur; herkes başını yukarı kaldırır.
-- **Beklenmedik dönüş:** Tombul topu yer ve oyun bir pikniğe dönüşür; her vuruş bir meyve.
+- **Beklenmedik dönüş:** Biscuit topu yer ve oyun bir pikniğe dönüşür; her vuruş bir meyve.
 - **Çözüm:** Kimse kazanmaz; herkes doyar.
 - **Duygusal tema:** Oyunun amacı birlikte oynamaktır.
-- **Ana sezon bağlantısı:** Tombul'un oburluğu (S1 P16).
+- **Ana sezon bağlantısı:** Biscuit'in oburluğu (S1 P16).
 
 ---
 
@@ -520,12 +520,12 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 - **Ana karakter:** Bruno
 - **Hikâye motoru:** Bakım ve şefkat
 - **Temel çatışma:** Oyun ve sorumluluk
-- **Komedi mekanizması:** Boyalı hindistancevizlerini saklama; Zip'in "yumurta dedektörü" sürekli Tombul'u gösterir; Krank'ın boyalı hindistancevizi kabuk yapması; martıları yavrulardan uzak tutmak için Bruno'nun dev gölgesi
+- **Komedi mekanizması:** Boyalı hindistancevizlerini saklama; Zip'in "yumurta dedektörü" sürekli Biscuit'i gösterir; Krank'ın boyalı hindistancevizi kabuk yapması; martıları yavrulardan uzak tutmak için Bruno'nun dev gölgesi
 - **Açılış kancası:** Kumda bir çatlak. Minicik bir yüzgeç.
-- **Beklenmedik dönüş:** Martılar avlanmak yerine Minnoş'un önderliğinde yavruları korur.
+- **Beklenmedik dönüş:** Martılar avlanmak yerine Pip'in önderliğinde yavruları korur.
 - **Çözüm:** Son yavru denize ulaşır; Bruno ona bir yaprak sallar.
 - **Duygusal tema:** Yeni başlangıçlar korunarak büyür.
-- **Ana sezon bağlantısı:** Minnoş'un dönüşümü; Bruno'nun koruyuculuğu.
+- **Ana sezon bağlantısı:** Pip'in dönüşümü; Bruno'nun koruyuculuğu.
 
 ### X05 · THE SURPRISE · SÜRPRİZ
 
@@ -588,7 +588,7 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 - **Ana karakter:** Krank
 - **Hikâye motoru:** Şaka düellosu
 - **Temel çatışma:** Şakacının kendisi şakaya maruz kalınca
-- **Komedi mekanizması:** Plastik muz; Bruno'nun tava duvarının ters asılması; Zip'in gözlüğüne çizilen gözler; Tombul'a boyalı taş balık
+- **Komedi mekanizması:** Plastik muz; Bruno'nun tava duvarının ters asılması; Zip'in gözlüğüne çizilen gözler; Biscuit'e boyalı taş balık
 - **Açılış kancası:** Bruno'nun muzu ikiye ayrılınca içinden küçük bir kıskaç çıkar.
 - **Beklenmedik dönüş:** Ortak şaka, Krank'a "doğum günü sürprizi" olur ve Krank gerçekten duygulanır.
 - **Çözüm:** Şaka günü kutlamaya dönüşür.
@@ -605,16 +605,16 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 |---|---|---|---|---|---|---|
 | Fantastik (korsan) | AU (hikâye çerçevesi) | 150 sn (L) | 4 | **Korsan dünyası** (Belge N §3.7) | Çok yüksek | Yaz |
 
-- **Logline:** Bruno'nun Minnoş'a sayfalarını çevirdiği resimli kitapta Kaptan Zip ve dev tayfası Bruno, Kaptan Gak'ın korsan gemisiyle bir hazine adası için yarışır.
+- **Logline:** Bruno'nun Pip'e sayfalarını çevirdiği resimli kitapta Kaptan Zip ve dev tayfası Bruno, Kaptan Rex'in korsan gemisiyle bir hazine adası için yarışır.
 - **Ana karakter:** Zip (Kaptan)
 - **Hikâye motoru:** Keşif + rekabet
 - **Temel çatışma:** Hazine mi, yolculuk mu?
-- **Komedi mekanizması:** Göz bandı yerine gözlük; Bruno'nun tek başına gemiyi taşıması; Krank'ın hazine sandığı kabuğu; Tombul'un papağan taklidi
+- **Komedi mekanizması:** Göz bandı yerine gözlük; Bruno'nun tek başına gemiyi taşıması; Krank'ın hazine sandığı kabuğu; Biscuit'in papağan taklidi
 - **Açılış kancası:** Kitabın sayfası açılır ve dalga sayfadan taşar.
 - **Beklenmedik dönüş:** Hazine sandığı Krank'tır ve içinde yalnızca bir pankek tarifi vardır.
 - **Çözüm:** Kitabın son sayfası kapanır; gerçek verandada Bruno tarifle pankek yapar.
 - **Duygusal tema:** Hazine, yanında olanlardır.
-- **Ana sezon bağlantısı:** Çerçeve: Bruno ve Minnoş'un yakınlığı (post-S1).
+- **Ana sezon bağlantısı:** Çerçeve: Bruno ve Pip'in yakınlığı (post-S1).
 
 ### F02 · MOON MANGO · AY MANGOSU
 
@@ -678,7 +678,7 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 - **Ana karakter:** Bruno
 - **Hikâye motoru:** Keşif (ilk icat)
 - **Temel çatışma:** Ateşsiz pankek ve tekerleksiz dünya
-- **Komedi mekanizması:** Taş tava; yuvarlak taş pankek; dinozor yerine dev kertenkele kılığında Tombul; Krank'ın fosil kabuğu
+- **Komedi mekanizması:** Taş tava; yuvarlak taş pankek; dinozor yerine dev kertenkele kılığında Biscuit; Krank'ın fosil kabuğu
 - **Açılış kancası:** Mağara duvarında el izi resimleri: büyük bir el, minik bir pati.
 - **Beklenmedik dönüş:** Tekerlek ilk kez pankek için kullanılır: yuvarlak hamur dönen taşın üstünde kızarır.
 - **Çözüm:** Mağara resmine bir pankek çizilir.
@@ -717,9 +717,9 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 - **Ana karakter:** Bruno
 - **Hikâye motoru:** Kayıp eşya (imza aksesuar)
 - **Temel çatışma:** Kimlik ve eşya
-- **Komedi mekanizması:** Bruno'nun yedek bant denemeleri (yaprak, ip, tava sapı); Zip'in bandı germe makineleri; Minnoş'un minicik bandı kendisine taç yapması
+- **Komedi mekanizması:** Bruno'nun yedek bant denemeleri (yaprak, ip, tava sapı); Zip'in bandı germe makineleri; Pip'in minicik bandı kendisine taç yapması
 - **Açılış kancası:** Çamaşır ipinde bir kafa bandı. Bir parmak yüksüğü büyüklüğünde.
-- **Beklenmedik dönüş:** Küçülen bant Minnoş'a mükemmel oturur.
+- **Beklenmedik dönüş:** Küçülen bant Pip'e mükemmel oturur.
 - **Çözüm:** Zip, Bruno'ya yenisini örer: biraz eğri, aynı sarı. Bruno onu gururla takar.
 - **Duygusal tema:** Hediyenin eğrisi, değeridir.
 - **Ana sezon bağlantısı:** İmza aksesuar kuralı (Belge N §1). Bölüm sonunda Bruno'nun bandı yine **aynı sarı tasarımdır**; kilit bozulmaz.
@@ -768,7 +768,7 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 - **Ana karakter:** Krank
 - **Hikâye motoru:** Misafir / ev arayışı
 - **Temel çatışma:** Başkasının eşyasında yaşamak
-- **Komedi mekanizması:** Bruno'nun çaydanlığı, Zip'in gözlük kutusu, Tombul'un yemek kabı, Gak'ın aynası; her evin sahibinin tepkisi
+- **Komedi mekanizması:** Bruno'nun çaydanlığı, Zip'in gözlük kutusu, Biscuit'in yemek kabı, Rex'in aynası; her evin sahibinin tepkisi
 - **Açılış kancası:** Kumda bir tost makinesi, köpük içinde. Yanında çıplak, utangaç bir Krank.
 - **Beklenmedik dönüş:** Herkes ona kendi yaptıkları bir kabuk hediye etmek ister; Krank hepsini reddedip temizlenmiş tost makinesine döner.
 - **Çözüm:** Hediyelerin her biri tost makinesine bir süs olur.
@@ -781,14 +781,14 @@ Ortak kural: Bruno güç, dayanıklılık ve disiplinle; Zip hız, yaratıcılı
 |---|---|---|---|---|---|---|
 | Günlük yaşam | SC | 120 sn (M) | 3 | Yok | Çok yüksek | Sonbahar |
 
-- **Logline:** Rüzgâr martıların yuvasını dağıtınca çete bir geceliğine gemi-eve taşınır: Gak hamağı ister, Tombul mutfağı, Minnoş ise Bruno'nun yanını.
-- **Ana karakter:** Minnoş
+- **Logline:** Rüzgâr martıların yuvasını dağıtınca çete bir geceliğine gemi-eve taşınır: Rex hamağı ister, Biscuit mutfağı, Pip ise Bruno'nun yanını.
+- **Ana karakter:** Pip
 - **Hikâye motoru:** Misafir
 - **Temel çatışma:** Paylaşılan alan
-- **Komedi mekanizması:** Yastık kavgası (tüyler); Tombul'un gece atıştırması; Gak'ın aynada poz vermesi; Zip'in martı uyku makinesi
+- **Komedi mekanizması:** Yastık kavgası (tüyler); Biscuit'in gece atıştırması; Rex'in aynada poz vermesi; Zip'in martı uyku makinesi
 - **Açılış kancası:** Hamakta Bruno; üstünde üç martı, yan yana.
-- **Beklenmedik dönüş:** Sabah yuva onarılmıştır: geceleyin Minnoş ve Bruno birlikte onarmıştır.
-- **Çözüm:** Martılar evlerine döner; Minnoş bir tüy bırakır.
+- **Beklenmedik dönüş:** Sabah yuva onarılmıştır: geceleyin Pip ve Bruno birlikte onarmıştır.
+- **Çözüm:** Martılar evlerine döner; Pip bir tüy bırakır.
 - **Duygusal tema:** Misafirperverlik.
 - **Ana sezon bağlantısı:** E09'daki ortak hamak.
 

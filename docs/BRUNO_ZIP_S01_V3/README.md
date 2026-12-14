@@ -2,9 +2,23 @@
 
 | Dosya | İçerik |
 |---|---|
-| `00_V3_Revizyon_Plani.md` | Yeni format, komedi kuralları, yeni karakterler (Fıstık, Uyuşuk), ada haritası, yeni referans sayfaları R15–R18 |
+| `00_V3_Revizyon_Plani.md` | Yeni format, komedi kuralları, yeni karakterler (Peanut, Snooze), ada haritası, yeni referans sayfaları R15–R18 |
 | `01_Senaryo_E01-E05_V3.md` | E01–E05, part part ve sahne sahne (9 part × 3 sahne) |
 | `02_Senaryo_E06-E10_V3.md` | E06–E10 (E10: 10 part) |
+
+## Karakter isimleri (V3, yalnız İngilizce)
+
+| Karakter | İsim | Eski isim |
+|---|---|---|
+| Su samuru tüccar | **Peanut** | Fıstık |
+| Tembel hayvan | **Snooze** | Uyuşuk |
+| Uzun, kibirli martı | **Rex** | Gak |
+| Tombul, obur martı | **Biscuit** | Tombul |
+| Küçük, utangaç martı | **Pip** | Minnoş |
+| Bruno'nun bonsaisi | **Sprout** | Minik |
+| Keşiş yengeci | **Krank** | (değişmedi) |
+
+Prompt'larda isimler CAST satırında tanıtılır (ör. *Peanut the otter*, *Rex, the tall gull*); sahne metni tarif adını kullanır (*the otter*, *the tall gull*).
 
 ## Üretim paketleri (V3, E04–E10)
 
@@ -12,7 +26,7 @@ E01–E03 V2 olarak yayımlandı; V3 E04'ten başlar.
 
 | Bölüm | Paket | Süre | Part |
 |---|---|---|---|
-| E04 Minik Misafir | `PAKETLER/S01E04_MINIK_MISAFIR_Uretim_Paketi_V3.md` | 4:35 | 9 |
+| E04 Sprout Misafir | `PAKETLER/S01E04_MINIK_MISAFIR_Uretim_Paketi_V3.md` | 4:35 | 9 |
 | E05 Tertip Robotu | `PAKETLER/S01E05_TERTIP_ROBOTU_Uretim_Paketi_V3.md` | 4:35 | 9 |
 | E06 Mıknatıs Günü | `PAKETLER/S01E06_MIKNATIS_GUNU_Uretim_Paketi_V3.md` | 4:35 | 9 |
 | E07 Lagün Kahramanı | `PAKETLER/S01E07_LAGUN_KAHRAMANI_Uretim_Paketi_V3.md` | 4:35 | 9 |

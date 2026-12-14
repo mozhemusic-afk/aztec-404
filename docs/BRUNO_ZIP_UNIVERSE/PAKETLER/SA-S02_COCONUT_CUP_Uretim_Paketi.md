@@ -13,15 +13,15 @@ Kumsalda sopayla çizilmiş bir saha, palmiye yaprağından kaleler. Bruno ve Zi
 
 - Bruno kaleye geçince kale görünmez olur.
 - Zip topu kimseye vermeden sürer ve kaybeder.
-- Gak sahte sakatlık oynar; Bruno'nun nazik bir dokunuşu topu adanın üstünden lagüne uçurur.
-- Gak gol atar; çakıl taşlarıyla skor **0–1**.
+- Rex sahte sakatlık oynar; Bruno'nun nazik bir dokunuşu topu adanın üstünden lagüne uçurur.
+- Rex gol atar; çakıl taşlarıyla skor **0–1**.
 
 Devre arasında Bruno kuma pas veren iki çöp adam çizer. Zip ikna olur; Bruno topa "minicik dokunmayı" öğrenir. Krank kaleleri sessizce dostların lehine daraltır.
 
-Son dakikada Zip şut yerine Bruno'ya pas verir. Bruno'nun yavaş, nazik vuruşu gol olur: **1–1**. Krank beraberlik düdüğünü çalar. Kupa, bir hindistancevizi kabuğu, ikiye bölünür; yarısı Gak'a.
+Son dakikada Zip şut yerine Bruno'ya pas verir. Bruno'nun yavaş, nazik vuruşu gol olur: **1–1**. Krank beraberlik düdüğünü çalar. Kupa, bir hindistancevizi kabuğu, ikiye bölünür; yarısı Rex'e.
 
 - **Duygusal adım:** Pas, golden değerlidir.
-- **Sabit gag'ler:** Gözlük (4.2'de iner) · tek kaş (3.5) · Krank'ın kabuğu: tost makinesi; kart yerine tost fırlatır · Tombul topu yemeye çalışır (1.6).
+- **Sabit gag'ler:** Gözlük (4.2'de iner) · tek kaş (3.5) · Krank'ın kabuğu: tost makinesi; kart yerine tost fırlatır · Biscuit topu yemeye çalışır (1.6).
 - **Skor:** Yalnız kumdaki çakıl taşları; rakam yok.
 
 ---
@@ -56,18 +56,18 @@ Dikey kodlar: **O** orta kırpma · **K** kaydırılmış pencere · **T** pence
 |---|---|---|---|---|---|
 | **P1** | | | **Kick-off** | | |
 | 1.1 | 00:04–00:09 | WIDE | Kumsala çizilmiş saha, palmiye kaleler | Music: drum-line intro. Sound: waves, gulls. | O |
-| 1.2 | 00:09–00:14 | MED | Martı takımı dizilir; Gak abartılı ısınır | Music: pompous brass march. Voice: Gak's proud honk. | O |
+| 1.2 | 00:09–00:14 | MED | Martı takımı dizilir; Rex abartılı ısınır | Music: pompous brass march. Voice: Rex's proud honk. | O |
 | 1.3 | 00:14–00:19 | MED | Bruno kaleye geçer; kale arkasında kaybolur | Music: one low tuba note. Sound: heavy thump. Voice: Bruno's content hum. | O |
 | 1.4 | 00:19–00:24 | MED | Krank kabuk yazı-tura atar, şüpheyle bakar | Music: drum roll. Sound: shell flip, whistle chirp. | O |
 | 1.5 | 00:24–00:29 | MED | Başlama: Zip topu çok hızlı sürer, herkesin etrafında iki tur | Music: fast bongos. Sound: patter feet. Voice: Zip's gleeful chitter. | T |
-| 1.6 | 00:29–00:34 | MED | Zip tek başına şut; Tombul topu yemeye çalışır | Music: comic plunk. Sound: bonk. Voice: Tombul's muffled honk. | O |
+| 1.6 | 00:29–00:34 | MED | Zip tek başına şut; Biscuit topu yemeye çalışır | Music: comic plunk. Sound: bonk. Voice: Biscuit's muffled honk. | O |
 | **P2** | | | **0–1** | | |
-| 2.1 | 00:34–00:39 | MED | Gak dramatik sakatlık oynar; Krank serbest vuruş verir | Music: melodramatic violin. Sound: toast pop. Voice: Gak's tragic wail. | O |
-| 2.2 | 00:39–00:44 | MED | Gak'ın vuruşu Bruno'nun göbeğinden seker | Music: rubbery boing. Sound: belly bounce. Voice: Bruno's surprised 'hm'. | O |
+| 2.1 | 00:34–00:39 | MED | Rex dramatik sakatlık oynar; Krank serbest vuruş verir | Music: melodramatic violin. Sound: toast pop. Voice: Rex's tragic wail. | O |
+| 2.2 | 00:39–00:44 | MED | Rex'in vuruşu Bruno'nun göbeğinden seker | Music: rubbery boing. Sound: belly bounce. Voice: Bruno's surprised 'hm'. | O |
 | 2.3 | 00:44–00:49 | MED | Bruno nazikçe dokunur; top gökyüzüne fırlar | Music: rising slide whistle. Sound: whoosh. Voice: Bruno's 'oops' grunt. | O |
 | 2.4 | 00:49–00:54 | WIDE | Top adanın üstünden lagüne düşer | Music: descending whistle, a tiny splash note. Sound: distant plop. | O |
-| 2.5 | 00:54–00:59 | MED | Zip açıktaki Bruno'yu görmezden gelir, topu Minnoş'a kaptırır | Music: bongos stumble. Voice: Zip's annoyed squeak. | T |
-| 2.6 | 00:59–01:04 | MED | Bruno göğe bakarken Gak gol atar; 0–1 çakıllar | Music: gull fanfare. Sound: pebble click. Voice: Gak's victory honk. | O |
+| 2.5 | 00:54–00:59 | MED | Zip açıktaki Bruno'yu görmezden gelir, topu Pip'e kaptırır | Music: bongos stumble. Voice: Zip's annoyed squeak. | T |
+| 2.6 | 00:59–01:04 | MED | Bruno göğe bakarken Rex gol atar; 0–1 çakıllar | Music: gull fanfare. Sound: pebble click. Voice: Rex's victory honk. | O |
 | **P3** | | | **Half-time lesson** | | |
 | 3.1 | 01:04–01:09 | MED | Zip sinirle kum tekmeler | Music: grumpy bassoon. Sound: sand puff. Voice: Zip's huff. | O |
 | 3.2 | 01:09–01:14 | MED | Bruno yanına oturur, kuma pas veren iki çöp adam çizer | Music: gentle guitar. Sound: finger in sand. | O |
@@ -80,7 +80,7 @@ Dikey kodlar: **O** orta kırpma · **K** kaydırılmış pencere · **T** pence
 | 4.2 | 01:39–01:44 | CU | Zip açıktaki Bruno'yu görür; gözlük iner; pası seçer | Music: held string note. Sound: goggle click. | O |
 | 4.3 | 01:44–01:49 | MED | Bruno'nun nazik vuruşu; top yavaşça gol; 1–1 | Music: brass explosion. Sound: soft roll, pebble click. Voice: Zip's cheer. | O |
 | 4.4 | 01:49–01:54 | MED | Krank maç sonu düdüğü; iki kıskaç: berabere | Music: final whistle sting. Sound: whistle, toast pop. | O |
-| 4.5 | 01:54–01:59 | MED | Bruno kupayı iki eşit yarıya böler, birini Gak'a verir | Music: warm horn melody. Sound: clean crack. Voice: Gak's grudging honk. | O |
+| 4.5 | 01:54–01:59 | MED | Bruno kupayı iki eşit yarıya böler, birini Rex'e verir | Music: warm horn melody. Sound: clean crack. Voice: Rex's grudging honk. | O |
 | 4.6 | 01:59–02:04 | WIDE | Gün batımı; iki takım yarım kabuklardan su içer | Music: soft guitar island theme. Sound: waves, gentle slurps. | O |
 
 - **Hook:** 1.3'ün ilk 4 sn'si: Bruno kaleye geçer, kale kaybolur. Bütün bölümün en güçlü ölçek gag'i.
@@ -105,7 +105,7 @@ Medium static shot: [BRUNO] standing in a palm-leaf-stem goal on the sand, so bi
 
 **KF02 · Sahte sakatlık (P2 ilk kare)**
 ```
-Medium shot on the beach pitch: [GULLS] Gak lying on the sand clutching his wing in exaggerated fake agony; [KRANK] in his chrome toaster beside him, a slice of toast popping up; [ZIP] in the background throwing up his paws.
+Medium shot on the beach pitch: [GULLS] Rex lying on the sand clutching his wing in exaggerated fake agony; [KRANK] in his chrome toaster beside him, a slice of toast popping up; [ZIP] in the background throwing up his paws.
 ```
 
 **KF03 · Kumdaki çizim (P3 ilk kare)**
@@ -134,10 +134,10 @@ Medium tracking-style shot in low golden sunset light: [ZIP] dribbling a coconut
 ### PART 1 · 00:04–00:34 · Kick-off
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical beach football match; lagoon turquoise, warm sand, sunshine yellow, coral orange. Silent sports comedy. 16:9, key action in the central third. Bruno's goal always frame-left, the gulls' goal frame-right. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, upright, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Gulls (Image 5): Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Krank (Image 5): grumpy coral-orange hermit crab in a chrome toaster with a seashell whistle. Pitch and props: Image 6.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, upright, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Gulls (Image 5): Rex tall and smug, Biscuit round and chewing, Pip small and shy. Krank (Image 5): grumpy coral-orange hermit crab in a chrome toaster with a seashell whistle. Pitch and props: Image 6.
 SHOT 1 [00-05s] Wide: a beach pitch drawn with a stick, palm-leaf goalposts at each end, a coconut ball in the centre, lagoon sparkling. Music: drum-line intro. Sound: waves, gulls.
 HARD CUT.
-SHOT 2 [05-10s] The three gulls line up as a team; Gak stretches theatrically, Tombul chews, Minnoş copies Gak shyly. Music: pompous brass march. Voice: Gak's proud honk.
+SHOT 2 [05-10s] The three gulls line up as a team; Rex stretches theatrically, Biscuit chews, Pip copies Rex shyly. Music: pompous brass march. Voice: Rex's proud honk.
 HARD CUT.
 SHOT 3 [10-15s] Bruno steps into the left goal; his body completely hides both posts. He nods, satisfied. Music: one low tuba note. Sound: heavy thump. Voice: Bruno's content hum.
 HARD CUT.
@@ -145,7 +145,7 @@ SHOT 4 [15-20s] Referee Krank flips a flat shell, peers at it suspiciously, then
 HARD CUT.
 SHOT 5 [20-25s] Kick-off: Zip dribbles the coconut far too fast, circling every gull twice, dust trail behind. Music: fast bongos. Sound: patter feet. Voice: Zip's gleeful chitter.
 HARD CUT.
-SHOT 6 [25-30s] Zip shoots alone; Tombul in goal catches the coconut and tries to bite it, beak bonking. Music: comic plunk. Sound: bonk. Voice: Tombul's muffled honk.
+SHOT 6 [25-30s] Zip shoots alone; Biscuit in goal catches the coconut and tries to bite it, beak bonking. Music: comic plunk. Sound: bonk. Voice: Biscuit's muffled honk.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. Sports cues: drum line, whistles, gull cries as the crowd.
 CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; no on-screen text, numbers, subtitles, logos or watermark; score shown only with pebbles; no tournament logos, no jerseys with numbers; no extra characters.
 ```
@@ -153,18 +153,18 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 2 · 00:34–01:04 · 0–1
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical beach football match; lagoon turquoise, warm sand, sunshine yellow, coral orange. Silent sports comedy. 16:9, key action in the central third. Bruno's goal always frame-left, the gulls' goal frame-right. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, upright, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Gulls (Image 5): Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Krank (Image 5): grumpy coral-orange hermit crab in a chrome toaster with a seashell whistle. Pitch and props: Image 6.
-SHOT 1 [00-05s] Gak flops down clutching his wing in fake agony; Krank pops a slice of toast up: free kick to the gulls. Music: melodramatic violin. Sound: toast pop. Voice: Gak's tragic wail.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, upright, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Gulls (Image 5): Rex tall and smug, Biscuit round and chewing, Pip small and shy. Krank (Image 5): grumpy coral-orange hermit crab in a chrome toaster with a seashell whistle. Pitch and props: Image 6.
+SHOT 1 [00-05s] Rex flops down clutching his wing in fake agony; Krank pops a slice of toast up: free kick to the gulls. Music: melodramatic violin. Sound: toast pop. Voice: Rex's tragic wail.
 HARD CUT.
-SHOT 2 [05-10s] Gak's free kick: Bruno simply stands still; the coconut boings off his belly. Music: rubbery boing. Sound: belly bounce. Voice: Bruno's surprised 'hm'.
+SHOT 2 [05-10s] Rex's free kick: Bruno simply stands still; the coconut boings off his belly. Music: rubbery boing. Sound: belly bounce. Voice: Bruno's surprised 'hm'.
 HARD CUT.
 SHOT 3 [10-15s] Bruno gives the ball a gentle tap; it launches straight up into the sky. Music: rising slide whistle. Sound: whoosh. Voice: Bruno's 'oops' grunt.
 HARD CUT.
 SHOT 4 [15-20s] Wide: the coconut arcs high over the whole island and plops into the lagoon. Music: descending whistle, a tiny splash note. Sound: distant plop.
 HARD CUT.
-SHOT 5 [20-25s] With a new coconut, Zip ignores Bruno waving free and dribbles solo; little Minnoş steps in and steals the ball. Music: bongos stumble. Voice: Zip's annoyed squeak.
+SHOT 5 [20-25s] With a new coconut, Zip ignores Bruno waving free and dribbles solo; little Pip steps in and steals the ball. Music: bongos stumble. Voice: Zip's annoyed squeak.
 HARD CUT.
-SHOT 6 [25-30s] Gak scores past Bruno, who is still gazing at the sky; one shiny pebble is placed on the gulls' sand mound. Music: gull fanfare. Sound: pebble click. Voice: Gak's victory honk.
+SHOT 6 [25-30s] Rex scores past Bruno, who is still gazing at the sky; one shiny pebble is placed on the gulls' sand mound. Music: gull fanfare. Sound: pebble click. Voice: Rex's victory honk.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. Sports cues: drum line, whistles, gull cries as the crowd.
 CONSTRAINTS: hard cuts only; keep every character identical to the references; Zip always less than a quarter of Bruno's height; no words, no speech, no singing lyrics; no on-screen text, numbers, subtitles, logos or watermark; score shown only with pebbles; no tournament logos, no jerseys with numbers; no extra characters.
 ```
@@ -172,7 +172,7 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 3 · 01:04–01:34 · Half-time lesson
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical beach football match; lagoon turquoise, warm sand, sunshine yellow, coral orange. Silent sports comedy. 16:9, key action in the central third. Bruno's goal always frame-left, the gulls' goal frame-right. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, upright, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Gulls (Image 5): Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Krank (Image 5): grumpy coral-orange hermit crab in a chrome toaster with a seashell whistle. Pitch and props: Image 6.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, upright, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Gulls (Image 5): Rex tall and smug, Biscuit round and chewing, Pip small and shy. Krank (Image 5): grumpy coral-orange hermit crab in a chrome toaster with a seashell whistle. Pitch and props: Image 6.
 SHOT 1 [00-05s] Zip, frustrated, kicks the sand by the touchline, arms crossed. Music: grumpy bassoon. Sound: sand puff. Voice: Zip's huff.
 HARD CUT.
 SHOT 2 [05-10s] Bruno sits beside him and draws in the sand with a finger: two stick figures passing a ball. Pictures only. Music: gentle guitar. Sound: finger in sand.
@@ -191,7 +191,7 @@ CONSTRAINTS: hard cuts only; keep every character identical to the references; Z
 ### PART 4 · 01:34–02:04 · The pass
 ```
 OVERALL: Premium stylized 3D animated series, soft rounded forms, tactile fur with rim light, big expressive eyes. A tropical beach football match; lagoon turquoise, warm sand, sunshine yellow, coral orange. Silent sports comedy. 16:9, key action in the central third. Bruno's goal always frame-left, the gulls' goal frame-right. Six shots with hard cuts.
-CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, upright, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Gulls (Image 5): Gak tall and smug, Tombul round and chewing, Minnoş small and shy. Krank (Image 5): grumpy coral-orange hermit crab in a chrome toaster with a seashell whistle. Pitch and props: Image 6.
+CAST: Bruno (Image 1): big gentle dark brown-black gorilla, silver-grey mantle, round belly, bright yellow headband, amber eyes, expressive brow. Zip (Image 2): tiny grey raccoon inventor, upright, bandit mask, turquoise eyes, ringed tail, orange goggles on his forehead; less than a quarter of Bruno's height (Image 3). Gulls (Image 5): Rex tall and smug, Biscuit round and chewing, Pip small and shy. Krank (Image 5): grumpy coral-orange hermit crab in a chrome toaster with a seashell whistle. Pitch and props: Image 6.
 SHOT 1 [00-05s] Last minute, low golden sun: Zip dribbles with three gulls on him. Music: intense drum line. Sound: feet, flapping.
 HARD CUT.
 SHOT 2 [05-10s] Close: Zip sees Bruno free; his goggles snap down; he looks at the goal, then at Bruno, and chooses the pass. Music: held string note. Sound: goggle click.
@@ -200,7 +200,7 @@ SHOT 3 [10-15s] Bruno's gentle tap; the ball rolls slowly, slowly between the na
 HARD CUT.
 SHOT 4 [15-20s] Krank whistles full time and raises both claws: a draw. Toast pops up in celebration. Music: final whistle sting. Sound: whistle, toast pop.
 HARD CUT.
-SHOT 5 [20-25s] Bruno splits the coconut-shell cup into two perfect halves and offers one to Gak; Gak hesitates, then accepts. Music: warm horn melody. Sound: clean crack. Voice: Gak's grudging honk.
+SHOT 5 [20-25s] Bruno splits the coconut-shell cup into two perfect halves and offers one to Rex; Rex hesitates, then accepts. Music: warm horn melody. Sound: clean crack. Voice: Rex's grudging honk.
 HARD CUT.
 SHOT 6 [25-30s] Wide sunset: both teams sit together drinking coconut water from the two halves. Music: soft guitar island theme. Sound: waves, gentle slurps.
 AUDIO: lively orchestral cartoon score that follows every action beat, with brass stabs and timpani hits on impacts and sudden stops before gags; exaggerated cartoon sound effects. Voices are non-verbal only: Bruno deep soft grunts and hums, Zip quick high chirps and chitters. Sports cues: drum line, whistles, gull cries as the crowd.
