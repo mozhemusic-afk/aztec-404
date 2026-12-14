@@ -2,7 +2,7 @@
 
 **Kapsam ve sürümler:**
 - E01–E03 V2 olarak yayımlandı (CANON). Uzun hâlleri V3'te.
-- E04–E10 V4 olarak hazır, statüleri **PROPOSED** (V3'ün yerine önerilir).
+- E04–E10 V4 **CANON** (kullanıcı onayı, 14.12.2026). V3 arşiv.
 - Bağımsız bölümler (Universe L) bu tabloda yok. Tam tekrar denetimi yapılmadı (UNKNOWN).
 
 ## Özet tablo
@@ -12,13 +12,13 @@
 | S01E01 | Pankek Protokolü / Pancake Protocol | Invention Comedy + Food | Bruno'nun mükemmel pankeği | — | Krank tost makinesinde kızak | Bruno ve Zip | Paylaşma | CANON (yayında) |
 | S01E02 | Buz Gibi Ada / Freeze Island | Environmental Comedy | Sıcakta serinleme | Peanut kayak kiralar (V3) | Snooze donar | Bruno | Kendinden önce sevdiğin | CANON (yayında) |
 | S01E03 | Sessizlik Makinesi / The Silence Machine | Routine Disruption + Invention | Bruno'nun uykusu | — | Snooze'un horlaması | Zip (ninni) | Şefkat | CANON (yayında) |
-| S01E04 | Minik Misafir / The Tiny Guest | **Emotional Comedy + Transformation** | Bruno'nun böcek korkusu | **Krank daha büyük ev ister**, büyüteci çalar | Peanut'ın dev hindistancevizi tezgâhı | **Krank** (tersine çevirmeyi keşfeder); kriz: Bruno | Korkuya rağmen nezaket | PROPOSED (V4) |
-| S01E05 | Tertip Robotu / The Tidy Robot | **Role Reversal + Routine Disruption** | Bruno düzen için robot alır | **Zip'in gizli hediyesi** (kaşık çanı) | Krank'ın üç süpürülüşü → yeni ev | **Bruno** (rozeti kendisi söker) | Dağınıklık sevginin izi | PROPOSED (V4) |
-| S01E06 | Mıknatıs Günü / Magnet Day | **Repair Comedy + Domino Effect** | Zip hamak kancasını tamir eder | **Rex parlak kaşık yuvasıyla statü ister** | Snooze zincirle havada | **Rex** (kaşıklarını alırken mıknatısı düşürür) | Kusur değerlidir (göçük tava) | PROPOSED (V4) |
-| S01E07 | Lagün Kahramanı / Lagoon Hero | **Challenge Episode + Rescue Adventure** | Zip yüzmeyi öğrenir | **Krank güzel bir kabuk ister** | Peanut'ın yanlış şeyler çıkaran dalışları | **Zip** (kaskı verir, kendi yüzer) | Korkudan büyük sevgi | PROPOSED (V4) |
-| S01E08 | Duraklat / Pause | **Object Conflict + Competition** | Son pankek | **Rex kral olmak ister** | Snooze'un esnemesi | **Pip** (taraf seçer) | Paylaşmak kazanmaktan iyi | PROPOSED (V4) |
-| S01E09 | Gece Hayaleti / Night Ghost | **Mystery Comedy** | Hayalet avı | Kavanozun çerçeveye yolculuğu | Üç yanlış hayalet | **Bruno** (kalkan olur) | Birlikte cesaret | PROPOSED (V4) |
-| S01E10 | Spiral / Spiral | **Parallel Adventure + Emotional** | İkisi de ötekini eve göndermek ister | Gizli sallar ve aynı ip | Snooze'un veda el sallaması | **Herkes** (aynı ip + çete + Peanut) | Ev bir kişidir | PROPOSED (V4) |
+| S01E04 | Minik Misafir / The Tiny Guest | **Emotional Comedy + Transformation** | Bruno'nun böcek korkusu | **Krank daha büyük ev ister**, büyüteci çalar | Peanut'ın dev hindistancevizi tezgâhı | **Krank** (tersine çevirmeyi keşfeder); kriz: Bruno | Korkuya rağmen nezaket | CANON (V4) |
+| S01E05 | Tertip Robotu / The Tidy Robot | **Role Reversal + Routine Disruption** | Bruno düzen için robot alır | **Zip'in gizli hediyesi** (kaşık çanı) | Krank'ın üç süpürülüşü → yeni ev | **Bruno** (rozeti kendisi söker) | Dağınıklık sevginin izi | CANON (V4) |
+| S01E06 | Mıknatıs Günü / Magnet Day | **Repair Comedy + Domino Effect** | Zip hamak kancasını tamir eder | **Rex parlak kaşık yuvasıyla statü ister** | Snooze zincirle havada | **Rex** (kaşıklarını alırken mıknatısı düşürür) | Kusur değerlidir (göçük tava) | CANON (V4) |
+| S01E07 | Lagün Kahramanı / Lagoon Hero | **Challenge Episode + Rescue Adventure** | Zip yüzmeyi öğrenir | **Krank güzel bir kabuk ister** | Peanut'ın yanlış şeyler çıkaran dalışları | **Zip** (kaskı verir, kendi yüzer) | Korkudan büyük sevgi | CANON (V4) |
+| S01E08 | Duraklat / Pause | **Object Conflict + Competition** | Son pankek | **Rex kral olmak ister** | Snooze'un esnemesi | **Pip** (taraf seçer) | Paylaşmak kazanmaktan iyi | CANON (V4) |
+| S01E09 | Gece Hayaleti / Night Ghost | **Mystery Comedy** | Hayalet avı | Kavanozun çerçeveye yolculuğu | Üç yanlış hayalet | **Bruno** (kalkan olur) | Birlikte cesaret | CANON (V4) |
+| S01E10 | Spiral / Spiral | **Parallel Adventure + Emotional** | İkisi de ötekini eve göndermek ister | Gizli sallar ve aynı ip | Snooze'un veda el sallaması | **Herkes** (aynı ip + çete + Peanut) | Ev bir kişidir | CANON (V4) |
 
 ## Bölüm kayıtları (E04–E10 V4)
 

@@ -1,6 +1,6 @@
 # S01E08 — DURAKLAT · V4
 
-**Statü:** PROPOSED. V3 değişmedi.
+**Statü:** CANON (kullanıcı onayı, 14.12.2026). V3 sürümü arşiv olarak durur.
 
 **V3 QC:** 85. İki sorun vardı:
 - Rex'in krallık arzusu P4'te birden ortaya çıkıyordu (kurulum yoktu).
@@ -39,7 +39,7 @@
 | Final | Yarım pankek. Pip parçayı kavanoza bırakır. Fırtına bulutları gelir. |
 | Duygusal tema | Paylaşmak kazanmaktan iyidir. Saygı da zorla değil, verilerek kazanılır. |
 | Sezon bağlantısı | 8. parça. Fırtına E09'u kurar. |
-| Canon değişiklikleri | Sprout'un beyaz çiçeği, Zip'in kolluksuz yüzmesi (CANON). Yosun taç (PROPOSED). |
+| Canon değişiklikleri | Sprout'un beyaz çiçeği, Zip'in kolluksuz yüzmesi (CANON). Yosun taç (CANON). |
 | Hook | P2 Sahne 1: Bruno uzanırken donar, Zip pankeği alır. |
 | Üretim riskleri | Zaman efektleri CapCut'ta yapılır, prompt'a yazılmaz. Donmalar: LOW (poz). Spiral akıntı: MED. |
 

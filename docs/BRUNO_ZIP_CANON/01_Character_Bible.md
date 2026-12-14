@@ -23,7 +23,7 @@ Statü aksi yazılmadıkça CANON.
 | Kusur | Kontrol takıntısı. Düzen bozulunca gözü seğirir. |
 | Refleks | Panikte gücü kontrolsüz kullanır, sonra özür diler gibi her şeyi yerine koyar. Korkunca **minik Zip'in arkasına saklanır** (ölçek ironisi). |
 | Problem çözme | Yavaş, özenli, el işi. Teknolojiye değil sabra ve güce güvenir. |
-| Fiziksel komedi | Ağırlık, gecikmiş tepki, devasa elle minik iş, bayılma (sırtüstü, GÜM). |
+| Fiziksel komedi | Ağırlık, gecikmiş tepki, devasa elle minik iş, tahta gibi sırtüstü devrilme (gözler açık, GÜM; bayılma yok). |
 | İmza hareketleri | Tek kaş kalkması. Cımbız. "Hmm-MM" iki notalı homurtu. Göbeğini okşayarak memnun iç çekiş. |
 | İmza sesleri | Derin homurtu, 4 notalı ninni (mırıldanma). |
 | Nesne etkileşimi | Her nesneyi bebek tutar gibi tutar. Tavaları boy sırasına asar. |

@@ -1,6 +1,6 @@
 # S01E07 — LAGÜN KAHRAMANI · V4
 
-**Statü:** PROPOSED. V3 değişmedi.
+**Statü:** CANON (kullanıcı onayı, 14.12.2026). V3 sürümü arşiv olarak durur.
 
 **V3 QC:** 82 puan, onaya hazır değildi. Bunun üç nedeni vardı:
 - Bruno sahnede bilincini kaybetmeye yakın görünüyordu.

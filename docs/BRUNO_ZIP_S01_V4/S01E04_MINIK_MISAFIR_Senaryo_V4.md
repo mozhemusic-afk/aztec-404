@@ -1,6 +1,6 @@
 # S01E04 — MİNİK MİSAFİR · V4
 
-**Statü:** PROPOSED. V3'ün yerine önerilir; V3 değişmedi.
+**Statü:** CANON (kullanıcı onayı, 14.12.2026). V3 sürümü arşiv olarak durur.
 **Neden revize edildi:** V3 QC 79 puan aldı.
 - Rastgele "kaçak ışınlar" vardı.
 - Dev ayakkabının bir payoff'u yoktu.
@@ -33,13 +33,13 @@
 | Final | Böcek Bruno'nun burnunda. Krank küçük ayakkabısını okşar. Mercekte volkan kıvrımı (istisna). |
 | Duygusal tema | Korku nezaketi engellemez. Büyük her zaman daha iyi değildir. |
 | Sezon bağlantısı | Mercek halkası → kavanoz (4. parça). Volkan ekimi. |
-| Canon değişiklikleri | Uğur böceği Sprout'ta yaşar (CANON). Krank'ın dev ayakkabı arkı (PROPOSED). |
+| Canon değişiklikleri | Uğur böceği Sprout'ta yaşar (CANON). Krank'ın dev ayakkabı arkı (CANON). |
 | Hook (5 sn) | P3 Sahne 1: Bruno minik Zip'in arkasına saklanır, dev böcek başını eğer. |
 | Üretim riskleri | Dev böcek ve Bruno temas sahneleri (P7, P8): HIGH. Uçuş: HIGH. Ayrıntılar sahne notlarında. |
 
 ## BEAT SHEET
 
-1. Bruno Sprout'u sular. Uğur böceği konar ve Bruno bayılır.
+1. Bruno Sprout'u sular. Uğur böceği konar ve Bruno kaskatı sırtüstü devrilir (gözler açık).
 2. Krank, Bruno'nun dev terliğine taşınmaya çalışır, kaldıramaz. (B kurulumu)
 3. Zip büyüteci dener (çakıl kayaya döner) ve plan çizer: böcek büyük olursa sevimli görünür.
 4. Böcek büyür. Bruno minik Zip'in arkasına saklanır.
@@ -59,7 +59,7 @@
 
 | Gag | Teknik | İşlev |
 |---|---|---|
-| Böcek kanat açar, Bruno sırtüstü bayılır (P1B) | Exaggeration, Scale Contrast | Korkuyu kurar |
+| Böcek kanat açar, Bruno tahta gibi sırtüstü devrilir (P1B) | Exaggeration, Scale Contrast | Korkuyu kurar |
 | Krank dev terliği kaldıramaz (P1C) | Failed Attempt | B kurulumu |
 | Dev Bruno minik Zip'in arkasına saklanır (P3A) | Scale Contrast, Visual Irony | Hook, G05 |
 | Böcek köpek yavrusu gibi zıplar (P3A–P5) | Misdirection | Tehdit gibi görünen şey sevgi |
@@ -100,10 +100,10 @@ P3 Sahne 1'den kesilir.
 - **Aksiyon:**
   - 0–3 sn: Bruno'nun gözleri böceğe kayar ve şaşılaşır, iki kaşı titrer, kürkü kabarır.
   - 3–7 sn: Olabildiğince geriye yaslanıp kolunu uzatır, minik cımbızla böceği kovmaya çalışır.
-  - 7–10 sn: Böcek ona doğru kanat açar. Bruno sırtüstü bayılır, GÜM; tavalar duvarda sallanır.
+  - 7–10 sn: Böcek ona doğru kanat açar. Bruno tahta gibi kaskatı sırtüstü devrilir, GÜM; gözleri kocaman açık, tavalar duvarda sallanır.
 - **Ses:** Titreyen yaylılar, büyük komik timpani. Tava tıngırtısı.
 - **Bitiş:** Bruno yerde, kollar açık.
-- **Risk:** MED (bayılma düşüşü). **Alternatif:** Bayılma sahne dışında kalır, kadrajda yalnız titreyen tavalar.
+- **Risk:** MED (devrilme). **Alternatif:** Devrilme sahne dışında kalır, kadrajda yalnız titreyen tavalar.
 
 **1C — 00:25–00:35**
 - **Mekân / kadraj:** Merdiven dibi, kumsal · Krank, Bruno'nun dev hasır terliği · Alçak açı, kum seviyesi.
@@ -132,7 +132,7 @@ P3 Sahne 1'den kesilir.
 **2B — 00:45–00:55**
 - **Mekân / kadraj:** Veranda · Zip, Bruno · İkili plan.
 - **Aksiyon:**
-  - 0–3 sn: Zip GÜM sesine koşar, Bruno'yu kuyruğuyla yelpazeler. Bruno ayılır, titreyen parmağıyla böceği gösterir.
+  - 0–3 sn: Zip GÜM sesine koşar, Bruno'yu kuyruğuyla yelpazeler. Bruno doğrulup oturur, titreyen parmağıyla böceği gösterir.
   - 3–6 sn: Zip böceğe, sonra büyütece bakar; gözlüğü "klik" diye iner.
   - 6–10 sn: Tebeşirle döşemeye resim çizer: büyüteç + böcek = kalp.
 - **Mimik:** Bruno şüpheyle tek kaşını kaldırır.

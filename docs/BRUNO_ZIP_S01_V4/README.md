@@ -1,8 +1,8 @@
 # BRUNO & ZIP · S1 "SPİRAL" · V4 Senaryo Revizyonu (E04–E10)
 
-**Statü:** PROPOSED
+**Statü:** CANON (kullanıcı onayı, 14.12.2026)
 
-Bu klasördeki bölümler V3'ün yerine önerilmektedir. Onaylanana kadar canon V3'tür.
+Bu klasördeki bölümler V3'ün yerini aldı. V3 arşiv olarak durur.
 
 - **V3 dosyaları:** `../BRUNO_ZIP_S01_V3/`. Hiçbiri değiştirilmedi veya silinmedi.
 - **Bağlayıcı kurallar:** `../BRUNO_ZIP_MASTER_SYSTEM_PROMPT_V5.md`
@@ -47,6 +47,7 @@ V4 puanları senaryo düzeyindedir. Henüz HappyWan'da üretim testi yapılmadı
 - `S01E08_DURAKLAT_Senaryo_V4.md`
 - `S01E09_GECE_HAYALETI_Senaryo_V4.md`
 - `S01E10_SPIRAL_Senaryo_V4.md` (10 part, 5:05)
+- `PAKETLER/S01E04…E10_*_Uretim_Paketi_V4.md`: HappyWan üretim paketleri
 
 Her dosyanın yapısı V5 §30'a uyar:
 
@@ -56,10 +57,10 @@ Her dosyanın yapısı V5 §30'a uyar:
 - FULL SCRIPT. Her sahnede şunlar yer alır: mekân ve kadraj, başlangıç durumu, zamanlı aksiyon, ses, bitiş ve bağlantı, risk, kurgu notu.
 - QC puanı
 
-## Sonraki adım (V5 §31)
+## Onay ve üretim (V5 §31)
 
-1. Kullanıcı V4 senaryolarını onaylar veya düzeltme ister.
-2. Onaylanan bölümler için V4 HappyWan üretim paketleri oluşturulur. Paketler V3 builder'ı ile üretilir; her part 3 sahne × 10 sn.
-3. Canon dosyalarındaki PROPOSED kayıtları CANON'a çevrilir.
+1. Kullanıcı V4 senaryolarını onayladı (14.12.2026). **Yapıldı.**
+2. V4 HappyWan üretim paketleri `PAKETLER/` altında: her part 3 sahne × 10 sn, İngilizce ve yalnız ASCII prompt'lar. **Yapıldı.**
+3. Canon dosyalarındaki V4 kayıtları CANON'a çevrilir. **Yapıldı.**
 
-V3 üretim paketleri (`../BRUNO_ZIP_S01_V3/PAKETLER/`) bu süre boyunca kullanılabilir durumda kalır.
+V3 üretim paketleri (`../BRUNO_ZIP_S01_V3/PAKETLER/`) arşivdir; üretimde V4 paketleri kullanılır.

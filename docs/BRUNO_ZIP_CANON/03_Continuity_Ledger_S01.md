@@ -2,7 +2,7 @@
 
 **Statü:**
 - E01–E03: **CANON (yayımlandı, V2)**.
-- E04–E10: V3 CANON. **V4 değişiklikleri PROPOSED** olarak işaretli.
+- E04–E10: **V4 CANON** (kullanıcı onayı, 14.12.2026). V3 kayıtları arşiv.
 
 ## Kalıcı evren değişiklikleri (bölüm sonu durumları)
 
@@ -11,13 +11,13 @@
 | E01 | 1 | 0 → 1 (dişli) | tost makinesi | Bruno önlüklü pankek ritüeli; kule göbeğindeki boş spiral yuva arka planda | CANON |
 | E02 | 2 | 1 → 2 (krank kolu); parçalar birbirine dokunur | tost makinesi (arada külah) | Kırmızı acil kol; Sprout yeni yaprak | CANON |
 | E03 | 3 | 2 → 3 (halka) | çay fincanı | Çoraplı çekiç; Zip'in ninni mırıldanması | CANON |
-| E04 | 4 | 3 → 4 (mercek halkası) | eski ayakkabı | Uğur böceği Sprout'ta yaşar (sezon sonuna kadar); mercekte volkan kıvrımı (istisna) | CANON · V4: Krank'ın dev ayakkabı arkı eklendi (PROPOSED) |
-| E05 | 5 | 4 → 5 (rozet); parçalar spiral dizilir | robotun faraşı (robot yavaşça süpürür) | Zip köşesi; kaşık rüzgâr çanı veranda kirişinde | CANON · V4: robotu Bruno Peanut'tan takasla alır, rozeti Bruno söker (PROPOSED) |
-| E06 | 6 | 5 → 6 (nal mıknatıs); Zip yuvayı ilk kez fark eder | göçük teneke | Göçük tava pan duvarının ortasında | CANON · V4: hamak kancası tamiri, Rex'in kaşık yuvası, çözüm Rex (PROPOSED) |
-| E07 | 7 | 6 → 7 (cam çemberi) | tost makinesi (geri döner) | Zip kolluksuz yüzebilir; batık denizaltı görüldü; kolluklar duvarda | CANON · V4: kask Peanut'ın akvaryumu, kolluklar P9'da duvara asılır, Bruno bilinç kaybetmez (PROPOSED) |
-| E08 | 8 | 7 → 8 (tuş); parçalar döner | tost makinesi | Sprout'ta beyaz çiçek; sonda fırtına bulutları; Pip Bruno'ya yakın | CANON · V4: Rex'in krallık arzusu P1'de kurulur (PROPOSED) |
-| E09 | fırtına gecesi → 9. şafak | Kavanoz kırılır → çerçeve 8/9 | fener | Krank'ın feneri; şafakta minik parlayan kasa; volkan buharı (istisna) | CANON · V4: gündüz kurulumları (çamaşır, parlayan gözler) (PROPOSED) |
-| E10 | 10 | Çekirdek → 9/9 → kule göbeğinde | tost makinesi | Ada sonsuz güçte (pedal gerekmez); müzik kutusu; volkan spiral duman halkası (istisna) | CANON · V4: kolluklar ve aynı ip payoff'u; Bruno batmaz (PROPOSED) |
+| E04 | 4 | 3 → 4 (mercek halkası) | eski ayakkabı | Uğur böceği Sprout'ta yaşar (sezon sonuna kadar); mercekte volkan kıvrımı (istisna) | CANON · V4: Krank'ın dev ayakkabı arkı eklendi (CANON) |
+| E05 | 5 | 4 → 5 (rozet); parçalar spiral dizilir | robotun faraşı (robot yavaşça süpürür) | Zip köşesi; kaşık rüzgâr çanı veranda kirişinde | CANON · V4: robotu Bruno Peanut'tan takasla alır, rozeti Bruno söker (CANON) |
+| E06 | 6 | 5 → 6 (nal mıknatıs); Zip yuvayı ilk kez fark eder | göçük teneke | Göçük tava pan duvarının ortasında | CANON · V4: hamak kancası tamiri, Rex'in kaşık yuvası, çözüm Rex (CANON) |
+| E07 | 7 | 6 → 7 (cam çemberi) | tost makinesi (geri döner) | Zip kolluksuz yüzebilir; batık denizaltı görüldü; kolluklar duvarda | CANON · V4: kask Peanut'ın akvaryumu, kolluklar P9'da duvara asılır, Bruno bilinç kaybetmez (CANON) |
+| E08 | 8 | 7 → 8 (tuş); parçalar döner | tost makinesi | Sprout'ta beyaz çiçek; sonda fırtına bulutları; Pip Bruno'ya yakın | CANON · V4: Rex'in krallık arzusu P1'de kurulur (CANON) |
+| E09 | fırtına gecesi → 9. şafak | Kavanoz kırılır → çerçeve 8/9 | fener | Krank'ın feneri; şafakta minik parlayan kasa; volkan buharı (istisna) | CANON · V4: gündüz kurulumları (çamaşır, parlayan gözler) (CANON) |
+| E10 | 10 | Çekirdek → 9/9 → kule göbeğinde | tost makinesi | Ada sonsuz güçte (pedal gerekmez); müzik kutusu; volkan spiral duman halkası (istisna) | CANON · V4: kolluklar ve aynı ip payoff'u; Bruno batmaz (CANON) |
 
 ## Sabit görsel kurallar
 

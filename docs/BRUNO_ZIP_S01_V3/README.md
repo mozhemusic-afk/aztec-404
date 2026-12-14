@@ -1,5 +1,7 @@
 # BRUNO & ZIP · Sezon 1 "SPİRAL" · V3 (4–5 dakikalık bölümler)
 
+> **Not (14.12.2026):** E04–E10 için güncel sürüm V4'tür: `../BRUNO_ZIP_S01_V4/`. Bu klasördeki E04–E10 senaryo ve paketleri arşiv olarak durur.
+
 | Dosya | İçerik |
 |---|---|
 | `00_V3_Revizyon_Plani.md` | Yeni format, komedi kuralları, yeni karakterler (Peanut, Snooze), ada haritası, yeni referans sayfaları R15–R18 |

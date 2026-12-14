@@ -19,7 +19,7 @@
 | G13 | **Pip'in gizli iyiliği** | Pip | Çeteden ayrılıp Bruno'ya yardım | E08 | kanat çırpışı | E08 kumanda · E10 işaret çemberi | E10 | 3/sezon | CANON |
 | G14 | **Spiral çanı** | — | Spiral gücü anında | E01 | çan (CapCut) | E03 sessiz adadaki tek ses · E10 son kez | E10 | her bölüm 1–3 | CANON |
 | G15 | **Kavanoz klink** | Zip | Parça kavanoza girer | E01 | cam klink | V4: her bölümde farklı yer ve biçim | E09 (kırılır) | 8/10 | CANON |
-| G16 | **Rex kendini kral sanır** | Rex | Statü arzusu → gülünç düşüş | E04 (V3) | göğüs şişirme | E06 V4 kaşık yuvası · E08 kral | E10 | 4/10 | PROPOSED (V4) |
+| G16 | **Rex kendini kral sanır** | Rex | Statü arzusu → gülünç düşüş | E04 (V3) | göğüs şişirme | E06 V4 kaşık yuvası · E08 kral | E10 | 4/10 | CANON (V4) |
 
 ## Kullanılmaması gereken anlar
 

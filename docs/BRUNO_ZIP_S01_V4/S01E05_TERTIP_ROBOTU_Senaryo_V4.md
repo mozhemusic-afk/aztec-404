@@ -1,6 +1,6 @@
 # S01E05 — TERTİP ROBOTU · V4
 
-**Statü:** PROPOSED. V3 değişmedi.
+**Statü:** CANON (kullanıcı onayı, 14.12.2026). V3 sürümü arşiv olarak durur.
 
 **V3'te kalite puanı 79 idi. Nedenleri:**
 - Robotu Zip getiriyordu ve Bruno pasifti.
@@ -38,7 +38,7 @@
 | Final | Bruno bütün verandayı toplar, bir köşe hariç: Zip köşesi. |
 | Duygusal tema | Dağınıklık, sevdiğin birinin izidir. |
 | Sezon bağlantısı | Kavanozdaki parçalar kendiliğinden spiral şeklinde dizilir (G9). Rozet 5. parça olur. |
-| Canon değişiklikleri | Zip köşesi, kaşık çanı, Krank'ın faraşı (CANON). Robotun takasla alınması (PROPOSED). |
+| Canon değişiklikleri | Zip köşesi, kaşık çanı, Krank'ın faraşı (CANON). Robotun takasla alınması (CANON). |
 | Hook (5 sn) | P6 Sahne 1: Robot Bruno'nun perçemini yana tarar; Bruno'nun dehşet yüzü. |
 | Üretim riskleri | Katlanan Zip (P3C): HIGH. Martı dizisi: MED. Sahne notlarında. |
 

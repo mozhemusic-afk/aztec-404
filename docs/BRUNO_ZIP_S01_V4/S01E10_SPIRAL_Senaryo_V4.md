@@ -1,6 +1,6 @@
 # S01E10 — SPİRAL · V4 (Sezon finali)
 
-**Statü:** PROPOSED. V3 değişmedi.
+**Statü:** CANON (kullanıcı onayı, 14.12.2026). V3 sürümü arşiv olarak durur.
 
 ## V3'ten V4'e
 

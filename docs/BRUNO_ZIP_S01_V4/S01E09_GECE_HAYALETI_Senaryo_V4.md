@@ -1,6 +1,6 @@
 # S01E09 — GECE HAYALETİ · V4
 
-**Statü:** PROPOSED. V3 değişmedi.
+**Statü:** CANON (kullanıcı onayı, 14.12.2026). V3 sürümü arşiv olarak durur.
 
 **V3 QC: 85.** Üç sorun vardı:
 - Yanlış hayaletlerin (Snooze'un gözleri, çamaşır) kurulumu yoktu.
@@ -40,7 +40,7 @@
 | Final | Nefes alan ışıkta birlikte uyurlar. Şafakta kasa gelir. |
 | Duygusal tema | Cesaret korkmamak değil, birlikte korkmaktır. |
 | Sezon bağlantısı | Çerçeve 8/9. Son kasa gelir. |
-| Canon değişiklikleri | Krank'ın evi fener olur (PROPOSED: E10'da tost makinesine döner). Kavanoz kırılır (CANON). |
+| Canon değişiklikleri | Krank'ın evi fener olur (CANON; E10'da tost makinesine döner). Kavanoz kırılır (CANON). |
 | Hook | P7 Sahne 1: şimşek ışığında merdivende parlayan gözlü bir siluet. |
 | Üretim riskleri | Gece ışığı: MED (ışık kodu: mum turuncu, fener sarı, şimşek beyaz, yalnız spiral turkuaz). Parça spirali: MED. |
 

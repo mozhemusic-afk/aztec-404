@@ -2,7 +2,9 @@
 
 - Kullanıcıya her zaman **Türkçe** yanıt ver.
 - **BRUNO & ZIP** üzerindeki her yaratıcı, senaryo, revizyon, sezon ve üretim görevinde `docs/BRUNO_ZIP_MASTER_SYSTEM_PROMPT_V5.md` bağlayıcıdır (CANON).
-- Güncel sezon belgeleri: `docs/BRUNO_ZIP_S01_V3/` (E04–E10 V3). E01–E03 V2 olarak yayımlandı: `docs/BRUNO_ZIP_S01_V2/`.
+- Güncel sezon belgeleri: `docs/BRUNO_ZIP_S01_V4/` (E04–E10 V4, CANON; üretim paketleri `PAKETLER/`). V3 arşiv: `docs/BRUNO_ZIP_S01_V3/`. E01–E03 V2 olarak yayımlandı: `docs/BRUNO_ZIP_S01_V2/`.
+- Canon seti: `docs/BRUNO_ZIP_CANON/` (Character Bible, Running Gag Registry, Continuity Ledger, Invention Library, Episode Library).
+- Bruno hiçbir sahnede bilincini kaybetmez (bayılma yok; gözler açık).
 - Evren ve bağımsız bölümler: `docs/BRUNO_ZIP_UNIVERSE/` (L = Episode Library).
 - Karakter isimleri yalnız İngilizce. Örnekler: Peanut (su samuru), Snooze (tembel hayvan), Rex/Biscuit/Pip (martılar), Sprout (bonsai), Krank (keşiş yengeci).
 - Diyalogsuz anlatım. Ekranda yazı yok. İçerik aile dostu olmalı.

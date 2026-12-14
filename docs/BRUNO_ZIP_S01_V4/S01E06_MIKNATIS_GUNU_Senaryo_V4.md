@@ -1,6 +1,6 @@
 # S01E06 — MIKNATIS GÜNÜ · V4
 
-**Statü:** PROPOSED. V3 değişmedi.
+**Statü:** CANON (kullanıcı onayı, 14.12.2026). V3 sürümü arşiv olarak durur.
 
 **V3 QC 80. Sorunlar:**
 - Zip'in hedefi zayıftı.
@@ -37,7 +37,7 @@
 | Final | Bruno tamir edilmiş kancaya asılı hamağına yatar; kanca tutar. |
 | Duygusal tema | Kusur, değer verilen bir izdir. |
 | Sezon bağlantısı | Mıknatıs yuvayı gösterir. Zip yuvayı ilk kez fark eder. 6. parça. |
-| Canon değişiklikleri | Göçük tava, göçük teneke (CANON). Hamak kancası, Rex'in yuvası (PROPOSED). |
+| Canon değişiklikleri | Göçük tava, göçük teneke (CANON). Hamak kancası, Rex'in yuvası (CANON). |
 | Hook | P3 Sahne 1: tava topu merdivenden zıplayarak iner. |
 | Üretim riskleri | Tava topu ve metal top: HIGH (nesne çoğalması). Kule: MED. |
 
