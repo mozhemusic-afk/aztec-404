@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 
 SUDO=""; [ "$(id -u)" -ne 0 ] && SUDO="sudo"
 $SUDO apt-get update -qq
-$SUDO DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
+$SUDO env DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
   ffmpeg blender libcairo2-dev libpango1.0-dev pkg-config python3-venv
 
 [ -d .venv ] || python3 -m venv .venv
