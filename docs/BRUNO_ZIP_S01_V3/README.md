@@ -26,7 +26,7 @@ E01–E03 V2 olarak yayımlandı; V3 E04'ten başlar.
 
 | Bölüm | Paket | Süre | Part |
 |---|---|---|---|
-| E04 Sprout Misafir | `PAKETLER/S01E04_MINIK_MISAFIR_Uretim_Paketi_V3.md` | 4:35 | 9 |
+| E04 Minik Misafir | `PAKETLER/S01E04_MINIK_MISAFIR_Uretim_Paketi_V3.md` | 4:35 | 9 |
 | E05 Tertip Robotu | `PAKETLER/S01E05_TERTIP_ROBOTU_Uretim_Paketi_V3.md` | 4:35 | 9 |
 | E06 Mıknatıs Günü | `PAKETLER/S01E06_MIKNATIS_GUNU_Uretim_Paketi_V3.md` | 4:35 | 9 |
 | E07 Lagün Kahramanı | `PAKETLER/S01E07_LAGUN_KAHRAMANI_Uretim_Paketi_V3.md` | 4:35 | 9 |

@@ -131,7 +131,7 @@ SNOOZE (the sloth): a very slow, sleepy cartoon three-toed sloth, shaggy beige f
 | E01 Pankek Protokolü | 4:35 | Gemi-Ev, Kum Tepeleri, Palmiye Korusu, Yüzen Pazar, Muz Tepesi | Peanut ve Snooze tanıtılır | Kaçak pankek makinesi Krank'ı tost makinesinde kızak gibi sürükleyerek bütün adayı turlar |
 | E02 Buz Gibi Ada | 4:35 | Gemi-Ev, Palmiye Korusu, Şelale, Lagün, Muz Tepesi | Snooze donar (kimse fark etmez), Peanut kayak kiralar | Tropik adada kış; Biscuit'in dev kartopu |
 | E03 Sessizlik Makinesi | 4:35 | Gemi-Ev, Palmiye Korusu, Yankı Mağarası, Yüzen Pazar | Snooze'un horlaması, Peanut'ın zili | Bruno uyuyacak yer arar; ses balonu adanın üstünde şişer |
-| E04 Sprout Misafir | 4:35 | Gemi-Ev, Palmiye Korusu, Kum Tepeleri, Yüzen Pazar, kıyı | Peanut'ın pazarı dağılır | Dev böcek + dev hindistancevizi + dev ayakkabı |
+| E04 Minik Misafir | 4:35 | Gemi-Ev, Palmiye Korusu, Kum Tepeleri, Yüzen Pazar, kıyı | Peanut'ın pazarı dağılır | Dev böcek + dev hindistancevizi + dev ayakkabı |
 | E05 Tertip Robotu | 4:35 | Gemi-Ev, Palmiye Korusu, Yüzen Pazar, lagün | Robot Snooze'u tarar, Peanut'ın pazarını renge göre dizer | Robot bütün adayı düzene sokar, dalgaları bile tırmıkla düzeltmeye çalışır |
 | E06 Mıknatıs Günü | 4:35 | Gemi-Ev, Kum Tepeleri, Palmiye Korusu, Yüzen Pazar, kule | Peanut tavasıyla su kayağı yapar | Tava topu adadaki bütün metali toplayıp dev bir topa dönüşür |
 | E07 Lagün Kahramanı | 4:35 | Sığlık, iskele, resif, batık denizaltı | Peanut yüzme hocası olur | Komik yüzme dersi → gerçek su altı kurtarma |
