@@ -4,6 +4,7 @@
 - EVERY SCROLL 2. bölüm.
 - DEATH NOT FOUND 3. bölüme kaydı; videosu henüz üretilmedi.
 - Sezon 11 bölüm.
+- **Ana format 5 dakikalık 16:9 bölümler; Shorts devam ediyor** (kullanıcı kararı). Bölüm planları ve uzun format kuralları: `docs/S01_5dk_Sezon_Plani.md`.
 
 **Bu belgedeki diğer her şey öneri, onayını bekliyor.**
 

@@ -9,6 +9,8 @@ Bu belge, her bölümün üretim paketinden önce gelir. Bir bölüm paketi bu k
 - **XOLO dişi (she/her).** Kullanıcı kararı; önceki "Xolo erkek" kararının yerine geçer. Ses: pes, boğuk, yavaş, düz, sıkılmış yetişkin kadın sesi (alto); ince, çocuksu ya da tatlı ses değil. Prompt kilidi: `XOLO (female, she/her): small chubby pink female axolotl deity ...`. Bütün prompt'larda ve belgelerde güncellendi.
 - Teko erkek (genç), Sun God erkek (yaşlı). E03'teki ölüm otomatı erkek anons sesli; bölümlerde Xolo dışında kadın ses kullanılacaksa Xolo'nunkinden belirgin farklı olmalı.
 
+- **Format:** Ana seri 5 dk, 16:9; Shorts 9:16 devam ediyor. Uzun formatta değişen kurallar (dikey dünya yasasının gevşemesi, güvenli alanlar, klip uzunluğu): `docs/S01_5dk_Sezon_Plani.md`, 2. bölüm. SUN LOCK her iki formatta da aynen geçerli.
+
 ## 1 · SUN LOCK: Güneş her zaman kızarmış yumurta
 
 **Kural:** Bir sahnede güneş görünüyorsa, **her bölümde ve her planda** kızarmış yumurta şeklindedir. Bu kural B01 THE SUN DIDN'T RISE'tan beri kanon (sezon planı: "Güneş bütün sezon sahanda yumurta olarak kalıyor. Görsel tutarlılık için her sahne promptunda yazılıyor.").
