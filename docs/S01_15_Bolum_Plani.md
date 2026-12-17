@@ -2,7 +2,7 @@
 
 MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük plan (`S01_5dk_Sezon_Plani.md`) ve `Sezon1_Siralama.md` eski numaralarla kalıyor; numara çakışırsa bu belge geçerli. Format, yapı şablonu ve üretim kuralları değişmedi (`S01_5dk_Sezon_Plani.md` §1–3, `Seri_Kurallari.md`).
 
-**Durum:** E01, E03, E06 ve E08 tam paket (kanon). Geri kalan 11 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
+**Durum:** E01, E02, E03, E06 ve E08 tam paket (kanon). Geri kalan 10 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
 
 ---
 
@@ -43,7 +43,7 @@ MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük pla
 | Yeni | Bölüm | Eski (11'lik plan) | Durum |
 |---|---|---|---|
 | E01 | THE SUN DIDN'T RISE | E01 | **Tam paket, kanon** |
-| E02 | EVERY SCROLL | E02 | Shorts kanon; 5 dk yeniden kurgu önerisi |
+| E02 | EVERY SCROLL | E02 | Shorts kanon; **5 dk tam paket** |
 | E03 | DEATH NOT FOUND | E03 | **Tam paket, kanon** |
 | E04 | NEW FIRE UPDATE | E04 | Öneri |
 | E05 | SMOKING MIRROR | E05 | Öneri |
@@ -103,7 +103,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 `S01E01_THE_SUN_DIDNT_RISE_5dk_Paketi.md`. Güneş doğmuyor; Teko evreni kapatıp açıyor; bütçe yetmiyor; gökyüzüne Sun God'un kahvaltısı çıkıyor. **Punchline (XOLO):** "Welcome to the Fifth Sun. Sunny side up." **Referans:** Rick and Morty, "Rick Potion #9" (düzeltme, dünyayı kalıcı olarak değiştiriyor).
 
-### E02 · EVERY SCROLL · Shorts kanon, 5 dk yeniden kurgu
+### E02 · EVERY SCROLL · Shorts kanon, 5 dk tam paket
+
+`S01E02_EVERY_SCROLL_5dk_Paketi.md` (19 klip + başlık, 34 replik). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Teko, dünyasıyla izleyici arasındaki camı buluyor. Uzun formatta cam, izleyicinin oynatıcısı.
 - **Soğuk açılış:** Teko'nun yüzü camda buğu: "Don't skip. I can see you."
@@ -295,7 +298,7 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 ## 5 · Açık kararlar
 
 1. ~~Xolo'nun sırrı~~ → Onaylandı.
-2. **E02 yeniden kurgu** (oynatıcıyla oynayan Teko) uygun mu?
-3. ~~Sıradaki paket~~ → E08 ve E06 yazıldı. Sıradaki: yayın sırasıyla E02.
+2. ~~E02 yeniden kurgu~~ → Yazıldı.
+3. ~~Sıradaki paket~~ → E08, E06 ve E02 yazıldı. Sıradaki: yayın sırasıyla E04.
 4. E09 GODGPT punchline'ı: ORA ("No.") önerim.
 5. E05 TEZCA'nın kameraya repliği henüz yazılmadı.
