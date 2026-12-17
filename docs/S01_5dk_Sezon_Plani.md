@@ -91,7 +91,7 @@ Her bölüm için: logline, soğuk açılış, perde beat'leri, punchline, mekâ
 
 ### E01 · THE SUN DIDN'T RISE
 
-**Tam paket:** `S01E01_THE_SUN_DIDNT_RISE_5dk_Paketi.md` (18 klip + başlık, 38 replik; hikâye öneri, B01'e göre düzeltilecek).
+**Tam paket:** `S01E01_THE_SUN_DIDNT_RISE_5dk_Paketi.md` (18 klip + başlık, 38 replik). **Onaylandı: E01'in 5 dk kanonu bu paket.** Punchline: "Welcome to the Fifth Sun. Sunny side up." Aşağıdaki iskelet ilk taslak; paketle çelişen yerlerde paket geçerli.
 
 - **Durum:** Kanon (B01). 5 dk hâli B01 videosuna göre yeniden yazılmalı; aşağıdaki iskelet bildiğim kanon noktalarından.
 - **Logline:** Bir sabah güneş doğmuyor. Evren yeniden başlatılıyor, ama bütçe yetmiyor ve güneş kil bir sahanda yumurta olarak geri geliyor.
@@ -204,7 +204,7 @@ Her bölüm için: logline, soğuk açılış, perde beat'leri, punchline, mekâ
 
 ## 6 · Açık kararlar
 
-1. **E01:** B01 videosunu ya da senaryosunu gönder; 5 dk hâlini ona göre yazayım.
+1. ~~**E01:** B01'e göre yaz~~ → Kapandı: önerilen paket 5 dk kanonu olarak onaylandı.
 2. **E02:** Uzun format yeniden kurgusu (oynatıcıyla oynayan Teko) uygun mu, yoksa E02 yalnızca Shorts olarak mı kalsın?
-3. **Sırada hangi tam paket:** E01 mi (yayın sırası), E04 mü (senaryosu ilk yazılacak olan)?
+3. **Sırada hangi tam paket:** E02 (yayın sırası; önce 2. maddedeki karar) mı, E04 mü?
 4. **Önceki sıralama soruları** (`Sezon1_Siralama.md`): GODGPT punchline'ı, dördüncü duvar bütçesi, ORA'nın kalıcılığı, EVERY SCROLL'da düğme.

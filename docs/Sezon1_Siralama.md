@@ -14,7 +14,7 @@
 
 | Bölüm | Başlık | Eski numara | Punchline'ı söyleyen | Not |
 |---|---|---|---|---|
-| E01 | THE SUN DIDN'T RISE | B01 | XOLO | Kanon |
+| E01 | THE SUN DIDN'T RISE | B01 (Shorts) · 5 dk paketi | XOLO: "Sunny side up." (5 dk) | Kanon |
 | E02 | EVERY SCROLL | Yeni | XOLO | Bölümün tamamı dördüncü duvarı yıkıyor |
 | E03 | DEATH NOT FOUND | B02 | XOLO | **Senaryo kullanıcıdan geldi (60 sn):** Teko son altınıyla ölümü satın alıyor, ölüm bulunamıyor, Xolo yeni ölüm tanrısı oluyor. Abonelik yok; E08 bağı **Teko'nun iade talebi** (öneri). Paket: `docs/S01E03_DEATH_NOT_FOUND_Uretim_Paketi.md` |
 | E04 | NEW FIRE UPDATE | B04 | SUN GOD | |

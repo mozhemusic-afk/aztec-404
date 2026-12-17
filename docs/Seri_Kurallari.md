@@ -46,7 +46,7 @@ Video ve görsel modelleri "sunny", "sunlight" ya da "sky" kelimelerini gördü�
 
 | Bölüm | Sahne | Güneşe ne oluyor | Kural |
 |---|---|---|---|
-| E01 THE SUN DIDN'T RISE (5 dk) | C04, C13 · C01–C11 | Güneş henüz doğmamış: gökte güneş yok. C04 ve C13'te Sun God'un tabağında kahvaltı olarak küçük bir kil sahanda yumurta var; C13'te pencereden yükseliyor, C14'te güneş oluyor (öneri, B01 doğrulanmalı) | "Yüzeyde yumurta yok" negatifinin tek istisnası; C14'ten sonra normal SUN LOCK |
+| E01 THE SUN DIDN'T RISE (5 dk) | C04, C13 · C01–C11 | Güneş henüz doğmamış: gökte güneş yok. C04 ve C13'te Sun God'un tabağında kahvaltı olarak küçük bir kil sahanda yumurta var; C13'te pencereden yükseliyor, C14'te güneş oluyor (5 dk kanonu) | "Yüzeyde yumurta yok" negatifinin tek istisnası; C14'ten sonra normal SUN LOCK |
 | E02 EVERY SCROLL | Sahne 9 | Xolo güneşi söndürüyor, ekran tamamen kararıyor | Söndükten sonra görüntü yok; sönmeden önceki kare yumurta |
 | E04 NEW FIRE UPDATE | Güncelleme anı | Yumurta güneş %99'da takılı bir yükleme halkasına dönüşüyor (sezon planı) | Bölüm sonunda yine aynı yumurta |
 | E07 GODGPT | Sahne 9–13 | Yumurta güneş mantar gibi fırlıyor, yerine ORA geçiyor | Sahne 14'te yumurta güneş yerine dönüyor |

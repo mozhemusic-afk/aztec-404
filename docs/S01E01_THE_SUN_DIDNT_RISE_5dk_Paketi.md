@@ -14,7 +14,7 @@ Sezon planı ve uzun format kuralları: `docs/S01_5dk_Sezon_Plani.md` · Karakte
 | Evren yetersiz bir bütçeyle yeniden başlatılıyor | Sezon planı (EP02 paketinde aktarılan) | Kanon |
 | Güneş sahanda yumurta olarak geri geliyor ve sezon boyu öyle kalıyor | SUN LOCK, sezon planı | Kanon |
 | Punchline Xolo'nun | Sezon sıralaması | Kanon |
-| **Hikâyenin geri kalanı** (Teko'nun "kapat aç" hatası, kök kablo, gri dünya, yumurtanın Sun God'un kahvaltısı olması, "Sunny side up" punchline'ı) | Bu paket | **Öneri.** B01 videosunu ya da senaryosunu görmedim. B01'de farklıysa gönder, paketi ona göre düzeltirim; özellikle punchline B01'deki replik olmalı. |
+| **Hikâyenin geri kalanı** (Teko'nun "kapat aç" hatası, kök kablo, gri dünya, yumurtanın Sun God'un kahvaltısı olması, "Sunny side up" punchline'ı) | Bu paket | **Onaylandı: 5 dk kanonu.** Öneri, B01 beklenmeden kabul edildi. B01 (Shorts) ayrı bir versiyon olarak kalır; ikisi çelişirse uzun formatta bu paket geçerli. |
 
 **Bu pakette kurulan sezon iplikleri:**
 - **Basılmayan obsidyen düğme:** C05'te Xolo "Not that one." diyor; C19'da Teko gece tek başına uzanıyor, Xolo "No." diyor. Düğme E11'e kadar basılmıyor.
