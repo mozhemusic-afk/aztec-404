@@ -51,8 +51,8 @@ Bölüm numaraları 15 bölümlük listeye göre (`S01_15_Bolum_Plani.md`).
 | E01 THE SUN DIDN'T RISE (5 dk) | C04, C13 · C01–C11 | Güneş henüz doğmamış: gökte güneş yok. C04 ve C13'te Sun God'un tabağında kahvaltı olarak küçük bir kil sahanda yumurta var; C13'te pencereden yükseliyor, C14'te güneş oluyor (5 dk kanonu) | "Yüzeyde yumurta yok" negatifinin tek istisnası; C14'ten sonra normal SUN LOCK |
 | E02 EVERY SCROLL | Sahne 9 | Xolo güneşi söndürüyor, ekran tamamen kararıyor | Söndükten sonra görüntü yok; sönmeden önceki kare yumurta |
 | E04 NEW FIRE UPDATE | Güncelleme anı | Yumurta güneş %99'da takılı bir yükleme halkasına dönüşüyor (sezon planı) | Bölüm sonunda yine aynı yumurta |
-| E10 ROLLBACK | Bölümün ortası | Teko dört önceki güneşe geri dönüyor: su, ateş yağmuru, rüzgâr, jaguar güneşi (Aztek "Beş Güneş" efsanesi; öneri) | Dördü de kil; her biri sağ üstte, tek; bölüm sonunda yumurta geri geliyor. Tasarımlar onaydan sonra föye eklenir |
 | E09 GODGPT | Sahne 9–13 | Yumurta güneş mantar gibi fırlıyor, yerine ORA geçiyor | Sahne 14'te yumurta güneş yerine dönüyor |
+| E10 ROLLBACK | Bölümün ortası | Teko dört önceki güneşe geri dönüyor: su, ateş yağmuru, rüzgâr, jaguar güneşi (Aztek "Beş Güneş" efsanesi; öneri) | Dördü de kil; her biri sağ üstte, tek; bölüm sonunda yumurta geri geliyor. Tasarımlar onaydan sonra föye eklenir |
 | E13 OUT OF OFFICE | Gün boyu | Günde üç gün doğumu, sonunda üç güneş aynı anda batıyor (sezon planı) | Üç güneşin üçü de yumurta |
 | E15 END OF SUPPORT | Final | SOL-6 yeni güneş olarak geliyor (beyaz-krom, pürüzsüz küre) | SOL-6 ayrı bir karakter; Beşinci Güneş yumurtası ve hatalarıyla birlikte hayatta kalıyor |
 
