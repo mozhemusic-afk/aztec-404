@@ -2,7 +2,7 @@
 
 MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük plan (`S01_5dk_Sezon_Plani.md`) ve `Sezon1_Siralama.md` eski numaralarla kalıyor; numara çakışırsa bu belge geçerli. Format, yapı şablonu ve üretim kuralları değişmedi (`S01_5dk_Sezon_Plani.md` §1–3, `Seri_Kurallari.md`).
 
-**Durum:** E01, E03 ve E08 tam paket (kanon). Geri kalan 12 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
+**Durum:** E01, E03, E06 ve E08 tam paket (kanon). Geri kalan 11 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
 
 ---
 
@@ -47,7 +47,7 @@ MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük pla
 | E03 | DEATH NOT FOUND | E03 | **Tam paket, kanon** |
 | E04 | NEW FIRE UPDATE | E04 | Öneri |
 | E05 | SMOKING MIRROR | E05 | Öneri |
-| E06 | **CTRL+C** | yeni | Öneri |
+| E06 | **CTRL+C** | yeni | **Tam paket** |
 | E07 | SWIPE OF THE GODS | E06 | Öneri |
 | E08 | **MUTED** | yeni | **Tam paket** (diyalogsuz) |
 | E09 | GODGPT | E07 | Sanat yönetimi var (9:16) |
@@ -144,7 +144,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Referans:** Black Mirror, "Nosedive" (puana dayalı toplum). Bizde puan yerine ışık: fikir görsel, diyalogsuz okunuyor.
 - **Yeni tasarım:** TEZCA föyü (tüyler mat sıcak macenta-pembe, neon değil), obsidyen ayna.
 
-### E06 · CTRL+C (yeni)
+### E06 · CTRL+C · tam paket
+
+`S01E06_CTRL_C_5dk_Paketi.md` (19 klip + başlık, 33 replik; kopya föyü dahil). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** İşten bunalan Teko kendini kopyalıyor. Her kopya bir öncekinden biraz daha bulanık; sonunda şehir, "Got it." diyen hamur yığınlarıyla doluyor.
 - **Soğuk açılış:** Sun God Teko'ya üst üste iş yığıyor; her işte SUN GOD: "Not in my job description." Teko'nun kollarındaki kodeksler tavana değiyor.
@@ -293,6 +296,6 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 1. ~~Xolo'nun sırrı~~ → Onaylandı.
 2. **E02 yeniden kurgu** (oynatıcıyla oynayan Teko) uygun mu?
-3. ~~Sıradaki paket~~ → E08 MUTED yazıldı. Sıradaki: yayın sırasıyla E02, ya da BLOB'u tanıtan E06 (E08 BLOB'a dayanıyor).
+3. ~~Sıradaki paket~~ → E08 ve E06 yazıldı. Sıradaki: yayın sırasıyla E02.
 4. E09 GODGPT punchline'ı: ORA ("No.") önerim.
 5. E05 TEZCA'nın kameraya repliği henüz yazılmadı.
