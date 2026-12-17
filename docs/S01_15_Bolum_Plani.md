@@ -2,7 +2,7 @@
 
 MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük plan (`S01_5dk_Sezon_Plani.md`) ve `Sezon1_Siralama.md` eski numaralarla kalıyor; numara çakışırsa bu belge geçerli. Format, yapı şablonu ve üretim kuralları değişmedi (`S01_5dk_Sezon_Plani.md` §1–3, `Seri_Kurallari.md`).
 
-**Durum:** E01–E06 ve E08 tam paket (kanon). Geri kalan 8 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
+**Durum:** E01–E09 tam paket. Sıradaki: E10 ROLLBACK; geri kalanlar (E10–E15) kullanıcının "Sen karar ver" talimatıyla sırayla yazılıyor.
 
 ---
 
@@ -48,9 +48,9 @@ MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük pla
 | E04 | NEW FIRE UPDATE | E04 | **Tam paket** |
 | E05 | SMOKING MIRROR | E05 | **Tam paket** |
 | E06 | **CTRL+C** | yeni | **Tam paket** |
-| E07 | SWIPE OF THE GODS | E06 | Öneri |
+| E07 | SWIPE OF THE GODS | E06 | **Tam paket** |
 | E08 | **MUTED** | yeni | **Tam paket** (diyalogsuz) |
-| E09 | GODGPT | E07 | Sanat yönetimi var (9:16) |
+| E09 | GODGPT | E07 | **Tam paket** |
 | E10 | **ROLLBACK** | yeni | Öneri |
 | E11 | NINE LEVELS OF HOLD | E08 | Öneri |
 | E12 | **CLEAR CACHE** | yeni | Öneri (klip şovu) |
@@ -172,7 +172,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Referans:** Rick and Morty, "Meeseeks and Destroy" (çoğalan yardımcılar, kötüleşen iş); *Multiplicity* (kopyanın kopyası bozulur). Bizde bozulma kil malzemesinin kendisi: her kopyada daha az parmak izi, daha az detay.
 - **Üretim:** Kalabalık kopyalar figüran sayılır (konuşmaz). Sahnede en fazla 3 adlı karakter kuralı korunur. Yeni tasarım: 4 kopya aşaması (keyframe föyü yeter).
 
-### E07 · SWIPE OF THE GODS
+### E07 · SWIPE OF THE GODS · tam paket
+
+`S01E07_SWIPE_OF_THE_GODS_5dk_Paketi.md` (18 klip + başlık, 45 replik; MEZTLI erkek, utangaç tenor. Punchline: "Same time next eclipse?" C12'de Xolo tohumu: "You ran." / "Wrong axolotl."). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Teko yalnız Sun God'a bir flört uygulaması kuruyor. Eşleştiği tek tanrı Ay, MEZTLI, ve ilk buluşma bir güneş tutulması.
 - **A:** Bildirim: tavandan inen bronz çan ve tüy. Eşleşme: iki glif kalp biçimli turkuaz taşa dönüşüyor. Buluşmada MEZTLI'nin soluk gümüş seramik ayı güneşin önüne geçiyor; şehir karanlıkta panikliyor.
@@ -202,7 +205,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Referans:** BoJack Horseman, "Fish Out of Water" (neredeyse diyalogsuz bölüm); Mr. Bean ve sessiz sinema geleneği.
 - **Üretim:** **Sezonun en ucuz ve en güvenli bölümü.** Diyalog yok, Buzzy ses sorunu yok. Bütün ses CapCut'ta: SFX ve tek bir replik dublajı. Prompt'larda "AUDIO: no dialogue" kullanılır.
 
-### E09 · GODGPT
+### E09 · GODGPT · tam paket
+
+`S01E09_GODGPT_5dk_Paketi.md` (18 klip + başlık, 42 replik; ORA'nın cevapları gerçek oluyor (uydurma kil tanrılar). Punchline (karar): SUN GOD "Can you do my job?" / ORA "No." ORA sesi: düz, alçak sentetik erkek; ağzı kıpırdamıyor). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Durum:** Sanat yönetimi var (`AZTEC404_EP03_Sanat_Yonetimi.md`, 9:16; 16:9'a çevrilmeli).
 - **Logline:** Kâhin ORA, her soruyu cevaplayan bir yapay zekâ olarak yeniden başlatılıyor; var olmayan tanrılar uydurmaya başlıyor ve sonunda güneşin yerine geçiyor.
@@ -305,6 +311,6 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 1. ~~Xolo'nun sırrı~~ → Onaylandı.
 2. ~~E02 yeniden kurgu~~ → Yazıldı.
-3. ~~Sıradaki paket~~ → E08, E06, E02 ve E04 yazıldı. E05 de yazıldı. Sıradaki: yayın sırasıyla E07 SWIPE OF THE GODS.
-4. E09 GODGPT punchline'ı: ORA ("No.") önerim.
+3. ~~Sıradaki paket~~ → Sıradaki: E10 ROLLBACK; geri kalanlar (E10–E15) kullanıcının "Sen karar ver" talimatıyla sırayla yazılıyor.
+4. ~~E09 GODGPT punchline'ı~~ → ORA: "No." (paket yazıldı).
 5. ~~E05 TEZCA repliği~~ → "Oh. You're a mirror too."
