@@ -2,7 +2,7 @@
 
 MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük plan (`S01_5dk_Sezon_Plani.md`) ve `Sezon1_Siralama.md` eski numaralarla kalıyor; numara çakışırsa bu belge geçerli. Format, yapı şablonu ve üretim kuralları değişmedi (`S01_5dk_Sezon_Plani.md` §1–3, `Seri_Kurallari.md`).
 
-**Durum:** E01, E02, E03, E04, E06 ve E08 tam paket (kanon). Geri kalan 9 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
+**Durum:** E01–E06 ve E08 tam paket (kanon). Geri kalan 8 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
 
 ---
 
@@ -46,7 +46,7 @@ MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük pla
 | E02 | EVERY SCROLL | E02 | Shorts kanon; **5 dk tam paket** |
 | E03 | DEATH NOT FOUND | E03 | **Tam paket, kanon** |
 | E04 | NEW FIRE UPDATE | E04 | **Tam paket** |
-| E05 | SMOKING MIRROR | E05 | Öneri |
+| E05 | SMOKING MIRROR | E05 | **Tam paket** |
 | E06 | **CTRL+C** | yeni | **Tam paket** |
 | E07 | SWIPE OF THE GODS | E06 | Öneri |
 | E08 | **MUTED** | yeni | **Tam paket** (diyalogsuz) |
@@ -138,7 +138,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Referans:** Gerçek Aztek Yeni Ateş töreni (52 yıllık döngü) ve herkesin bildiği zorunlu yazılım güncellemesi. Diziden doğrudan referans yok.
 - **Yeni tasarım:** Ertele taşı, sürüm notları kodeksi, yükleme halkalı güneş varyantı.
 
-### E05 · SMOKING MIRROR
+### E05 · SMOKING MIRROR · tam paket
+
+`S01E05_SMOKING_MIRROR_5dk_Paketi.md` (19 klip + başlık, 33 replik; TEZCA föyü dahil). Takipçiler artık tüy değil, arkadan yürüyen kil kasabalılar. Punchline (TEZCA, kameraya): "Oh. You're a mirror too." Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Yeni tanrı TEZCA şehre geliyor: güneş artık yalnızca takipçisi olanların üstüne parlıyor.
 - **Soğuk açılış:** Meydanda ışık huzmeleri yalnızca turkuaz tüy taşıyanlara düşüyor; geri kalanlar gölgede titriyor.
@@ -302,6 +305,6 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 1. ~~Xolo'nun sırrı~~ → Onaylandı.
 2. ~~E02 yeniden kurgu~~ → Yazıldı.
-3. ~~Sıradaki paket~~ → E08, E06, E02 ve E04 yazıldı. Sıradaki: yayın sırasıyla E05 (TEZCA'nın kameraya repliği yazılacak).
+3. ~~Sıradaki paket~~ → E08, E06, E02 ve E04 yazıldı. E05 de yazıldı. Sıradaki: yayın sırasıyla E07 SWIPE OF THE GODS.
 4. E09 GODGPT punchline'ı: ORA ("No.") önerim.
-5. E05 TEZCA'nın kameraya repliği henüz yazılmadı.
+5. ~~E05 TEZCA repliği~~ → "Oh. You're a mirror too."
