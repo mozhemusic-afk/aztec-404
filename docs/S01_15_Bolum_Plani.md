@@ -2,7 +2,7 @@
 
 MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük plan (`S01_5dk_Sezon_Plani.md`) ve `Sezon1_Siralama.md` eski numaralarla kalıyor; numara çakışırsa bu belge geçerli. Format, yapı şablonu ve üretim kuralları değişmedi (`S01_5dk_Sezon_Plani.md` §1–3, `Seri_Kurallari.md`).
 
-**Durum:** E01 ve E03 tam paket (kanon). Geri kalan 13 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
+**Durum:** E01, E03 ve E08 tam paket (kanon). Geri kalan 12 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
 
 ---
 
@@ -49,7 +49,7 @@ MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük pla
 | E05 | SMOKING MIRROR | E05 | Öneri |
 | E06 | **CTRL+C** | yeni | Öneri |
 | E07 | SWIPE OF THE GODS | E06 | Öneri |
-| E08 | **MUTED** | yeni | Öneri (diyalogsuz) |
+| E08 | **MUTED** | yeni | **Tam paket** (diyalogsuz) |
 | E09 | GODGPT | E07 | Sanat yönetimi var (9:16) |
 | E10 | **ROLLBACK** | yeni | Öneri |
 | E11 | NINE LEVELS OF HOLD | E08 | Öneri |
@@ -78,7 +78,7 @@ Aztek mitinde (Sahagún'un aktardığı biçimiyle), Beşinci Güneş'i harekete
 - Önceki dört güneşin sonunu gördü (E10). Her şeyi hatırlıyor (E12). Beşinci de bitecek diye korkuyor (E14).
 - **Kural:** Kurban hiçbir zaman görselleştirilmez. Sır yalnızca glif, gölge ve tek bir replikle anlatılır.
 
-Bu benim önerim ve sezonun tonunu değiştirir; onaylamazsan E10, E12 ve E14'teki ipuçları çıkarılır, bölümler bağımsız çalışır.
+**Onaylandı.** Bütün paketler bu omurgaya göre yazılır.
 
 ### Sezon boyu iplikler
 
@@ -167,11 +167,14 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **B:** Xolo, Teko'ya profil fotoğrafı için poz veriyor gibi yapıyor ama hiç kıpırdamıyor.
 - **3. perde:** Buluşma kötü bitiyor; ama Sun God yıllardır ilk kez dinlenmiş görünüyor.
 - **Punchline (SUN GOD):** "Same time next eclipse?"
-- **Kalıcı iz:** Gökyüzünde, gündüz bile, uzakta soluk bir ay (E15'e kadar).
+- **Kalıcı iz:** Sun God'un masasında kalp biçimli turkuaz eşleşme taşı (E15'e kadar). (Gökyüzüne ay konmuyor: model ikinci bir güneş çizebilir.)
 - **Referans:** Rick and Morty, "Auto Erotic Assimilation" (kozmik bir varlığın romansı yalnızlığı açığa çıkarıyor). Bizimki daha yumuşak: buluşma kötü, ama sonuç iyi.
 - **Yeni tasarım:** MEZTLI föyü, bildirim çanı, eşleşme taşı, tutulma güneş varyantı.
 
-### E08 · MUTED (yeni, diyalogsuz)
+### E08 · MUTED · tam paket
+
+`S01E08_MUTED_5dk_Paketi.md` (19 klip + başlık, tek replik). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Sun God "biraz sessizlik" istiyor. Teko evrenin sesini kapatıyor ve tam o sırada yanardağ uyanıyor.
 - **Soğuk açılış:** Sabah gürültüsü üst üste biniyor: horoz, pazar, davullar, BLOB'un "Got it."'i. Sun God yastığı kafasına bastırıyor. Teko ses glifine dokunuyor. Tam sessizlik.
@@ -288,8 +291,8 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 ## 5 · Açık kararlar
 
-1. **Xolo'nun sırrı** (Xolotl miti, E10/E12/E14): sezonun duygusal omurgası olarak onaylıyor musun?
+1. ~~Xolo'nun sırrı~~ → Onaylandı.
 2. **E02 yeniden kurgu** (oynatıcıyla oynayan Teko) uygun mu?
-3. **Sıradaki tam paket:** E08 MUTED mı (en ucuz, ses sorunu yok) yoksa yayın sırasıyla E02 mi?
+3. ~~Sıradaki paket~~ → E08 MUTED yazıldı. Sıradaki: yayın sırasıyla E02, ya da BLOB'u tanıtan E06 (E08 BLOB'a dayanıyor).
 4. E09 GODGPT punchline'ı: ORA ("No.") önerim.
 5. E05 TEZCA'nın kameraya repliği henüz yazılmadı.
