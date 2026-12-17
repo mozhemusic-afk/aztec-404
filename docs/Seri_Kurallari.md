@@ -54,7 +54,8 @@ Bölüm numaraları 15 bölümlük listeye göre (`S01_15_Bolum_Plani.md`).
 | E07 SWIPE OF THE GODS (5 dk) | C08–C15 | Tutulma: soluk gümüş seramik ay diski yumurtanın önünde; yalnızca yumurtanın krem-beyaz kenarı ince bir hilal | C16'da ay çekiliyor; gökte ay kalmıyor |
 | E09 GODGPT (5 dk) | C10–C15 | Yumurta güneş mantar gibi fırlıyor, yerine yeşil ORA geçiyor; C15'te ORA altına dönüyor | C16'da yumurta yerine dönüyor |
 | E10 ROLLBACK (5 dk) | C04–C13 | Dört önceki güneş, her biri sağ üstte ve tek: su damlası (C04–C05), damlayan kor topu (C06–C07), pamuk sarmal (C08–C09), kıvrılmış jaguar topu (C10–C12); C13'te hızlı kesmelerle ileri sarma | C13 yumurtada bitiyor; C14'ten sonra normal SUN LOCK |
-| E13 OUT OF OFFICE | Gün boyu | Günde üç gün doğumu, sonunda üç güneş aynı anda batıyor (sezon planı) | Üç güneşin üçü de yumurta |
+| E12 CLEAR CACHE (5 dk) | C05, C10 (anılar) | C05: Sun God yumurtayı elleriyle göğe fırlatıyor; C10: tabaktaki yumurta pencereden yükseliyor (E01 C13–C14'ün yeniden kullanımı tercih) | Anı görünümünde; şimdiki zamanda normal SUN LOCK. Plaza duvarındaki kabartmanın dairesi boyasız gri taş, güneş sayılmaz |
+| E13 OUT OF OFFICE (5 dk) | C05–C18 | Tam olarak üç yumurta güneş, sağ üstten ortaya doğru bir sırada; C08'de öğlen birlikte batıyor, C15'te gün batımında birlikte batıyor, C16–C18 şafakta birlikte doğuyor | C19'da ikisi Sun God'un tabağına dönüyor; gökte tek yumurta |
 | E15 END OF SUPPORT | Final | SOL-6 yeni güneş olarak geliyor (beyaz-krom, pürüzsüz küre) | SOL-6 ayrı bir karakter; Beşinci Güneş yumurtası ve hatalarıyla birlikte hayatta kalıyor |
 
 Yeni bir bölüm güneşi değiştirecekse önce bu listeye eklenir.

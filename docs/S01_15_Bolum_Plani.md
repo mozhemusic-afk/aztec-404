@@ -2,7 +2,7 @@
 
 MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük plan (`S01_5dk_Sezon_Plani.md`) ve `Sezon1_Siralama.md` eski numaralarla kalıyor; numara çakışırsa bu belge geçerli. Format, yapı şablonu ve üretim kuralları değişmedi (`S01_5dk_Sezon_Plani.md` §1–3, `Seri_Kurallari.md`).
 
-**Durum:** E01–E11 tam paket. Sıradaki: E12 CLEAR CACHE; geri kalanlar (E12–E15) kullanıcının "Sen karar ver" talimatıyla sırayla yazılıyor.
+**Durum:** E01–E13 tam paket. Sıradaki: E14 XOLO.EXE HAS STOPPED; ardından E15 END OF SUPPORT.
 
 ---
 
@@ -53,8 +53,8 @@ MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük pla
 | E09 | GODGPT | E07 | **Tam paket** |
 | E10 | **ROLLBACK** | yeni | **Tam paket** |
 | E11 | NINE LEVELS OF HOLD | E08 | **Tam paket** |
-| E12 | **CLEAR CACHE** | yeni | Öneri (klip şovu) |
-| E13 | OUT OF OFFICE | E09 | Öneri |
+| E12 | **CLEAR CACHE** | yeni | **Tam paket** |
+| E13 | OUT OF OFFICE | E09 | **Tam paket** |
 | E14 | XOLO.EXE HAS STOPPED | E10 | Öneri |
 | E15 | END OF SUPPORT | E11 | Öneri |
 
@@ -252,7 +252,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Referans:** Futurama, "How Hermes Requisitioned His Groove Back" (Merkez Bürokrasi).
 - **Üretim:** Tek mekân varyasyonları (merdiven + kat kapısı); ucuz bölüm.
 
-### E12 · CLEAR CACHE (yeni, klip şovu)
+### E12 · CLEAR CACHE · tam paket
+
+`S01E12_CLEAR_CACHE_5dk_Paketi.md` (18 klip + başlık, 42 replik + 5 anı VO'su (CapCut); C10 ve C11 tercihen E01 ve E09 kliplerinin yeniden kullanımı. Punchline: "I remember everything. That's the problem."). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Teko evrenin önbelleğini temizliyor. Herkes dünü unutuyor ve dünya boşlukları "otomatik tamamlama"yla dolduruyor: geçmiş bölümler yanlış hatırlanıyor.
 - **Soğuk açılış:** Teko bir sabah ödünç verdiği kakaoyu sorduğunda herkes onu tanımıyor. Teko temizleme glifine yeni basmış.
@@ -268,7 +271,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Referans:** Community, "Paradigms of Human Memory" (hiç görülmemiş maceraların klip şovu); Rick and Morty, "Total Rickall" (yanlış anılar). Bizde anılar uydurma değil, var olan bölümlerin yanlış hâli.
 - **Üretim:** **Ucuz bölüm.** Flashback'lerin büyük kısmı E01–E11'in mevcut klipleri; CapCut'ta yeniden dublajlanıyor ve "anı" efektiyle (yumuşak vinyet, sepya) işleniyor. Yeni klipler yalnızca bugünkü sahneler.
 
-### E13 · OUT OF OFFICE
+### E13 · OUT OF OFFICE · tam paket
+
+`S01E13_OUT_OF_OFFICE_5dk_Paketi.md` (18 klip + başlık, 33 replik; kolun her çekişi Sun God'un sepetinden bir kahvaltı yumurtasını göğe gönderiyor. C13 diyalogsuz kırılma. Punchline: "Who left three suns on?" Etiket: "Spare."). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Sun God ilk kez tatile çıkıyor; evren Teko'ya kalıyor. Teko yanlışlıkla üç güneş doğuruyor.
 - **A:** Üç yumurta güneş üç farklı yükseklikte; dünya fazla aydınlık. Teko herkesi memnun etmeye çalışırken çöküyor.
@@ -317,6 +323,6 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 1. ~~Xolo'nun sırrı~~ → Onaylandı.
 2. ~~E02 yeniden kurgu~~ → Yazıldı.
-3. ~~Sıradaki paket~~ → Sıradaki: E12 CLEAR CACHE; geri kalanlar (E12–E15) kullanıcının "Sen karar ver" talimatıyla sırayla yazılıyor.
+3. ~~Sıradaki paket~~ → Sıradaki: E14 XOLO.EXE HAS STOPPED; ardından E15 END OF SUPPORT.
 4. ~~E09 GODGPT punchline'ı~~ → ORA: "No." (paket yazıldı).
 5. ~~E05 TEZCA repliği~~ → "Oh. You're a mirror too."
