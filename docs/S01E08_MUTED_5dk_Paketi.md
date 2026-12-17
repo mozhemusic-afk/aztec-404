@@ -13,7 +13,7 @@ Sezon listesi: `docs/S01_15_Bolum_Plani.md` · Kurallar: `docs/Seri_Kurallari.md
 - **Ses glifi:** Sun Stone odasındaki taş kadran, Aztek kodekslerindeki **konuşma kıvrımı** (ağızdan çıkan kıvrık nefes işareti) biçiminde. Gerçek bir Aztek görsel öğesi; yazı değil, glif kuralına uyuyor.
 - **Yanardağ:** Ufukta karla kaplı kil yanardağ (Tenochtitlan'dan görünen Popocatépetl'den esinli; adı geçmiyor).
 - **Süreklilik (sezon sırası):** Bölüm E06'dan sonra geliyor, bu yüzden **BLOB** var. BLOB'un föyü henüz yok: prompt'taki tanım geçici; E06 üretilince ona göre güncellenir. BLOB bu bölümde konuşmuyor.
-- **E04 ve E07'nin kalıcı izleri gökyüzüne konmadı.** E04'ün "güneşin yanındaki glif karosu" ve E07'nin "soluk ay"ı modelin ikinci bir güneş çizmesine yol açabilir. E07'nin izini sezon planında masadaki eşleşme taşı olarak değiştirdim; E04 karosu bu bölümde yok (E04 paketi yazılırken karar verilecek).
+- **E04 ve E07'nin kalıcı izleri gökyüzüne konmadı.** E04'ün "güneşin yanındaki glif karosu" ve E07'nin "soluk ay"ı modelin ikinci bir güneş çizmesine yol açabilir. E07'nin izini sezon planında masadaki eşleşme taşı olarak değiştirdim; E04 paketi de gökyüzüne kalıcı bir karo koymadı; E04'ün kalıcı izi piramit tepesindeki erteleme taşı.
 - **Xolo'nun sırrı (onaylandı):** Bu bölüm sırrı açmıyor, ama Xolo'nun ilk gerçek gülümsemesi (1:35) ve sesi geri vermeden önceki tereddüdü (3:48) E14'e zemin. Xolo, sessizliği dünyanın bitmesinden önceki tek huzur gibi yaşıyor.
 - **Basılmayan düğme:** Sun Stone sahnelerinde arka planda (C04, C05, C13, C16, C17).
 - **Test:** Hiçbir prompt Buzzy'de denenmedi.

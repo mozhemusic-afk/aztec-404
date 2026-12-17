@@ -2,7 +2,7 @@
 
 MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük plan (`S01_5dk_Sezon_Plani.md`) ve `Sezon1_Siralama.md` eski numaralarla kalıyor; numara çakışırsa bu belge geçerli. Format, yapı şablonu ve üretim kuralları değişmedi (`S01_5dk_Sezon_Plani.md` §1–3, `Seri_Kurallari.md`).
 
-**Durum:** E01, E02, E03, E06 ve E08 tam paket (kanon). Geri kalan 10 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
+**Durum:** E01, E02, E03, E04, E06 ve E08 tam paket (kanon). Geri kalan 9 bölüm **öneri**; her biri tam paket yazılmadan önce onaylanır.
 
 ---
 
@@ -45,7 +45,7 @@ MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük pla
 | E01 | THE SUN DIDN'T RISE | E01 | **Tam paket, kanon** |
 | E02 | EVERY SCROLL | E02 | Shorts kanon; **5 dk tam paket** |
 | E03 | DEATH NOT FOUND | E03 | **Tam paket, kanon** |
-| E04 | NEW FIRE UPDATE | E04 | Öneri |
+| E04 | NEW FIRE UPDATE | E04 | **Tam paket** |
 | E05 | SMOKING MIRROR | E05 | Öneri |
 | E06 | **CTRL+C** | yeni | **Tam paket** |
 | E07 | SWIPE OF THE GODS | E06 | Öneri |
@@ -122,7 +122,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 `S01E03_DEATH_NOT_FOUND_5dk_Paketi.md`. Teko son altınıyla ölümü satın alıyor; ölüm bulunamıyor; makam Xolo'ya kalıyor. **Punchline (XOLO):** "The universe was a mistake anyway." **Etiket:** "Inflation."
 
-### E04 · NEW FIRE UPDATE
+### E04 · NEW FIRE UPDATE · tam paket
+
+`S01E04_NEW_FIRE_UPDATE_5dk_Paketi.md` (19 klip + başlık, 36 replik). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Evrenin 52 yıllık "Yeni Ateş" güncellemesi geldi. Sun God her gün erteliyor; Teko bir gün "şimdi yükle"ye basıyor.
 - **Soğuk açılış:** Sun God'un parmağı her sabah cilalı "ertele" taşına basıyor; hızlı bir dizi, günler geçiyor, taş her gün biraz daha aşınıyor.
@@ -131,7 +134,7 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **3. perde:** Sürüm notları kodeksi açılıyor, sonsuz bir akordeon. Sun God okuyor: tek yeni özellik, ertele taşının artık daha uzakta olması.
 - **Punchline (SUN GOD):** "Remind me in fifty-two years."
 - **Etiket:** Xolo'nun gözü yuvarlak hâline dönüyor; Xolo fark etmiyor bile.
-- **Kalıcı iz:** Güneşin yanında takılı kalan tek bir glif karosu.
+- **Kalıcı iz:** Erteleme taşı artık piramidin tepesinde; Sun God her sabah tırmanıyor. (Gökyüzüne karo konmadı: ikinci gök cismi riski.)
 - **Referans:** Gerçek Aztek Yeni Ateş töreni (52 yıllık döngü) ve herkesin bildiği zorunlu yazılım güncellemesi. Diziden doğrudan referans yok.
 - **Yeni tasarım:** Ertele taşı, sürüm notları kodeksi, yükleme halkalı güneş varyantı.
 
@@ -299,6 +302,6 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 1. ~~Xolo'nun sırrı~~ → Onaylandı.
 2. ~~E02 yeniden kurgu~~ → Yazıldı.
-3. ~~Sıradaki paket~~ → E08, E06 ve E02 yazıldı. Sıradaki: yayın sırasıyla E04.
+3. ~~Sıradaki paket~~ → E08, E06, E02 ve E04 yazıldı. Sıradaki: yayın sırasıyla E05 (TEZCA'nın kameraya repliği yazılacak).
 4. E09 GODGPT punchline'ı: ORA ("No.") önerim.
 5. E05 TEZCA'nın kameraya repliği henüz yazılmadı.
