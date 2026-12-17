@@ -91,6 +91,8 @@ Her bölüm için: logline, soğuk açılış, perde beat'leri, punchline, mekâ
 
 ### E01 · THE SUN DIDN'T RISE
 
+**Tam paket:** `S01E01_THE_SUN_DIDNT_RISE_5dk_Paketi.md` (18 klip + başlık, 38 replik; hikâye öneri, B01'e göre düzeltilecek).
+
 - **Durum:** Kanon (B01). 5 dk hâli B01 videosuna göre yeniden yazılmalı; aşağıdaki iskelet bildiğim kanon noktalarından.
 - **Logline:** Bir sabah güneş doğmuyor. Evren yeniden başlatılıyor, ama bütçe yetmiyor ve güneş kil bir sahanda yumurta olarak geri geliyor.
 - **Soğuk açılış:** Karanlık şehir, horoz kil bir sesle ötüyor, hiçbir şey olmuyor. Herkes gökyüzüne bakıyor.
