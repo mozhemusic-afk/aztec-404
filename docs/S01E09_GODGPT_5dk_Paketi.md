@@ -300,7 +300,7 @@ Stylized 3D clay-puppet stop-motion animation, horizontal 16:9 widescreen frame,
 CHARACTERS:
 TEKO: skinny teen apprentice, oversized head, huge bulging bloodshot eyes, buck teeth, turquoise paint on the forehead and both cheeks, gold skull plaque headband with a tall fan of turquoise feathers, crimson step-fret poncho, leather satchel.
 XOLO (female, she/her): small chubby pink female axolotl deity speckled with orange and magenta dots, floating cross-legged, three magenta feathery gills on each side, half-lidded bored yellow eyes, a vertical third eye with a spinning purple-pink galaxy, stepped turquoise-and-gold crown, crimson-and-purple poncho.
-PYR
+SETTING: the flat stone top of a stepped Aztec pyramid with no ornaments, the city below, blue sky; a round polished stone on a carved pedestal in the middle of the pyramid top. High in the upper right of the sky, far away, the only sun: a giant clay fried egg, cream-white wobbly rim, plump glossy antique-gold yolk, no face, no rays, no halo.
 VOICE CAST (each voice fixed, never swapped):
 TEKO = high-pitched, fast, squeaky nervous teenage boy.
 XOLO = she is female: a low, husky adult woman's alto voice, slow, flat and bored; never a child voice, never squeaky.

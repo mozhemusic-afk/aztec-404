@@ -2,7 +2,7 @@
 
 MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük plan (`S01_5dk_Sezon_Plani.md`) ve `Sezon1_Siralama.md` eski numaralarla kalıyor; numara çakışırsa bu belge geçerli. Format, yapı şablonu ve üretim kuralları değişmedi (`S01_5dk_Sezon_Plani.md` §1–3, `Seri_Kurallari.md`).
 
-**Durum:** E01–E13 tam paket. Sıradaki: E14 XOLO.EXE HAS STOPPED; ardından E15 END OF SUPPORT.
+**Durum:** 15 bölümün hepsi tam paket (E01–E15). Paketler bu özetlerle çelişirse paket geçerli. Hiçbir prompt Buzzy'de denenmedi.
 
 ---
 
@@ -55,8 +55,8 @@ MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük pla
 | E11 | NINE LEVELS OF HOLD | E08 | **Tam paket** |
 | E12 | **CLEAR CACHE** | yeni | **Tam paket** |
 | E13 | OUT OF OFFICE | E09 | **Tam paket** |
-| E14 | XOLO.EXE HAS STOPPED | E10 | Öneri |
-| E15 | END OF SUPPORT | E11 | Öneri |
+| E14 | XOLO.EXE HAS STOPPED | E10 | **Tam paket** |
+| E15 | END OF SUPPORT | E11 | **Tam paket** |
 
 ---
 
@@ -284,7 +284,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Kalıcı iz:** Sun God'un bronzluğu (E14'e kadar).
 - **Referans:** *Bruce Almighty* (2003, film: tanrının işi bir insana kalıyor).
 
-### E14 · XOLO.EXE HAS STOPPED
+### E14 · XOLO.EXE HAS STOPPED · tam paket
+
+`S01E14_XOLO_EXE_HAS_STOPPED_5dk_Paketi.md` (18 klip + başlık, 28 replik; sır C11–C13'te Xolo'nun gözünde yalnızca silüet: ateşin çevresindeki tanrılardan biri göle kaçıp aksolotla dönüşüyor, kimse ateşe atlamıyor. Sun God kolu kendi kaldırıyor. Xolo ilk kez "Teko." diyor. Punchline: "Still here." / "Unfortunately."). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Xolo'nun ölüm tanrılığı, evrenin bütün hataları ve hatırladığı her şey üst üste biniyor; Xolo donuyor.
 - **A:** Xolo yanıt vermiyor; galaksi gözü dönmeyi bırakıyor; dünyanın renkleri soluyor. Teko, E01'deki gibi, Xolo'yu kapatıp açmaya çalışıyor; bu kez işe yaramıyor.
@@ -295,7 +298,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Kalıcı iz:** Xolo ilk kez Teko'nun adını söylüyor.
 - **Referans:** Futurama, "Jurassic Bark" (komedinin içinden gelen yıkıcı bir son); BoJack Horseman'ın geç sezon bölümleri.
 
-### E15 · END OF SUPPORT
+### E15 · END OF SUPPORT · tam paket
+
+`S01E15_END_OF_SUPPORT_5dk_Paketi.md` (18 klip + başlık, 40 replik; düğme bir "hâlâ burada mısın" kontrolü. Xolo: "That one." / "I was scared." Teko basıyor; herkes "Still here." Mictlan altını iade ediyor. Punchline (kameraya): "Same bugs. New season." Etiket: yeni turkuaz düğme, "Not that one."). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Evren destek sonuna geliyor. Yerine pürüzsüz, kusursuz SOL-6 bir lansmanla tanıtılıyor; yatırımcı sırasında TEZCA.
 - **A:** Glifler birer birer sönüyor; MICTLAN kovuluyor; BLOB ve E11'deki bekleme numarası taşı dahil sezonun bütün kalıcı izleri kalabalıkta. Teko dünyayı kurtarmanın tek yolunun hiç basmadığı düğme olduğunu anlıyor.
@@ -323,6 +329,6 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 1. ~~Xolo'nun sırrı~~ → Onaylandı.
 2. ~~E02 yeniden kurgu~~ → Yazıldı.
-3. ~~Sıradaki paket~~ → Sıradaki: E14 XOLO.EXE HAS STOPPED; ardından E15 END OF SUPPORT.
+3. ~~Sıradaki paket~~ → Hepsi yazıldı. Kullanıcının "Sen karar ver hepsine" talimatıyla E07 ve E09–E15'teki açık sorular kapatıldı (kararlar her paketin §0 Notlar bölümünde).
 4. ~~E09 GODGPT punchline'ı~~ → ORA: "No." (paket yazıldı).
 5. ~~E05 TEZCA repliği~~ → "Oh. You're a mirror too."
