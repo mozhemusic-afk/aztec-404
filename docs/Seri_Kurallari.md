@@ -53,7 +53,7 @@ Bölüm numaraları 15 bölümlük listeye göre (`S01_15_Bolum_Plani.md`).
 | E04 NEW FIRE UPDATE (5 dk) | C07–C17 | Yumurtanın çevresinde küçük kare turkuaz kil karolardan bir halka; tek karo eksik (%99). Yumurta değişmiyor | C17'de halka toz olup dağılıyor; gökte kalıcı bir şey kalmıyor |
 | E07 SWIPE OF THE GODS (5 dk) | C08–C15 | Tutulma: soluk gümüş seramik ay diski yumurtanın önünde; yalnızca yumurtanın krem-beyaz kenarı ince bir hilal | C16'da ay çekiliyor; gökte ay kalmıyor |
 | E09 GODGPT (5 dk) | C10–C15 | Yumurta güneş mantar gibi fırlıyor, yerine yeşil ORA geçiyor; C15'te ORA altına dönüyor | C16'da yumurta yerine dönüyor |
-| E10 ROLLBACK | Bölümün ortası | Teko dört önceki güneşe geri dönüyor: su, ateş yağmuru, rüzgâr, jaguar güneşi (Aztek "Beş Güneş" efsanesi; öneri) | Dördü de kil; her biri sağ üstte, tek; bölüm sonunda yumurta geri geliyor. Tasarımlar onaydan sonra föye eklenir |
+| E10 ROLLBACK (5 dk) | C04–C13 | Dört önceki güneş, her biri sağ üstte ve tek: su damlası (C04–C05), damlayan kor topu (C06–C07), pamuk sarmal (C08–C09), kıvrılmış jaguar topu (C10–C12); C13'te hızlı kesmelerle ileri sarma | C13 yumurtada bitiyor; C14'ten sonra normal SUN LOCK |
 | E13 OUT OF OFFICE | Gün boyu | Günde üç gün doğumu, sonunda üç güneş aynı anda batıyor (sezon planı) | Üç güneşin üçü de yumurta |
 | E15 END OF SUPPORT | Final | SOL-6 yeni güneş olarak geliyor (beyaz-krom, pürüzsüz küre) | SOL-6 ayrı bir karakter; Beşinci Güneş yumurtası ve hatalarıyla birlikte hayatta kalıyor |
 

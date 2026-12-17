@@ -2,7 +2,7 @@
 
 MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük plan (`S01_5dk_Sezon_Plani.md`) ve `Sezon1_Siralama.md` eski numaralarla kalıyor; numara çakışırsa bu belge geçerli. Format, yapı şablonu ve üretim kuralları değişmedi (`S01_5dk_Sezon_Plani.md` §1–3, `Seri_Kurallari.md`).
 
-**Durum:** E01–E09 tam paket. Sıradaki: E10 ROLLBACK; geri kalanlar (E10–E15) kullanıcının "Sen karar ver" talimatıyla sırayla yazılıyor.
+**Durum:** E01–E11 tam paket. Sıradaki: E12 CLEAR CACHE; geri kalanlar (E12–E15) kullanıcının "Sen karar ver" talimatıyla sırayla yazılıyor.
 
 ---
 
@@ -51,8 +51,8 @@ MOZHE STUDIO · Bu belge sezonun **güncel bölüm listesi.** 11 bölümlük pla
 | E07 | SWIPE OF THE GODS | E06 | **Tam paket** |
 | E08 | **MUTED** | yeni | **Tam paket** (diyalogsuz) |
 | E09 | GODGPT | E07 | **Tam paket** |
-| E10 | **ROLLBACK** | yeni | Öneri |
-| E11 | NINE LEVELS OF HOLD | E08 | Öneri |
+| E10 | **ROLLBACK** | yeni | **Tam paket** |
+| E11 | NINE LEVELS OF HOLD | E08 | **Tam paket** |
 | E12 | **CLEAR CACHE** | yeni | Öneri (klip şovu) |
 | E13 | OUT OF OFFICE | E09 | Öneri |
 | E14 | XOLO.EXE HAS STOPPED | E10 | Öneri |
@@ -217,7 +217,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Kalıcı iz:** Kapalı ORA arka planda.
 - **Referans:** Futurama, "Godfellas" (küçük bir halkın tanrısı olmak ve yanlış cevaplar).
 
-### E10 · ROLLBACK (yeni)
+### E10 · ROLLBACK · tam paket
+
+`S01E10_ROLLBACK_5dk_Paketi.md` (18 klip + başlık, 40 replik; sıra su → ateş yağmuru → rüzgâr → jaguar, C13'te ileri sarma. Her eski dünyada halk Xolo'yu tanıyor. Punchline: "I liked the flood."). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Teko, Sun Stone'un çevresindeki dört eski glifin "önceki sürümler" olduğunu keşfediyor ve evreni geri yüklüyor. Her önceki güneş bir öncekinden kötü.
 - **Soğuk açılış:** Yumurta güneşe şikâyet eden kasabalı. TEKO: "It can't be worse than this." Teko sağ alttaki glife dokunuyor.
@@ -234,7 +237,10 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 - **Referans:** Futurama, "The Late Philip J. Fry" (çağlar arası atlama ve döngüye dönüş); Rick and Morty'nin "başka bir dünyaya geç" yapısı. Bizim kaynağımız gerçek Aztek "Beş Güneş" efsanesi.
 - **Yeni tasarım:** Dört önceki güneş varyantı (SUN LOCK istisnası, `Seri_Kurallari.md`), her dünya için bir mekân plakası. **Sezonun en pahalı bölümü.**
 
-### E11 · NINE LEVELS OF HOLD
+### E11 · NINE LEVELS OF HOLD · tam paket
+
+`S01E11_NINE_LEVELS_OF_HOLD_5dk_Paketi.md` (18 klip + başlık, 47 replik; World Sheets §7.6'daki dokuz kat. Altın Mictlan'ın boynunda, E15'te iade. Obsidyen düğme dokuzuncu katın tavanında. Punchline: "Refunds are processed in the next life."). Aşağıdaki özet paketle çelişirse paket geçerli.
+
 
 - **Logline:** Teko altınını geri almak için ölüler diyarının dokuz katlı müşteri hizmetlerini arıyor.
 - **Soğuk açılış:** Kil flüt bekleme müziği; Teko yeraltı merdiveninde bekliyor, örümcek ağı tutmuş.
@@ -311,6 +317,6 @@ Her bölüm: logline, soğuk açılış, A ve B hikâyesi, 3. perde, punchline, 
 
 1. ~~Xolo'nun sırrı~~ → Onaylandı.
 2. ~~E02 yeniden kurgu~~ → Yazıldı.
-3. ~~Sıradaki paket~~ → Sıradaki: E10 ROLLBACK; geri kalanlar (E10–E15) kullanıcının "Sen karar ver" talimatıyla sırayla yazılıyor.
+3. ~~Sıradaki paket~~ → Sıradaki: E12 CLEAR CACHE; geri kalanlar (E12–E15) kullanıcının "Sen karar ver" talimatıyla sırayla yazılıyor.
 4. ~~E09 GODGPT punchline'ı~~ → ORA: "No." (paket yazıldı).
 5. ~~E05 TEZCA repliği~~ → "Oh. You're a mirror too."
