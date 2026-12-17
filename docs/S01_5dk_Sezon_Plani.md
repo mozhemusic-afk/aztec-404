@@ -1,5 +1,7 @@
 # AZTEC 404 · Sezon 1 · 5 dakikalık bölümler · Sezon planı
 
+> **Not:** Sezon 15 bölüme çıktı. Bu belgedeki E06 ve sonrası numaralar eski; güncel liste ve numaralar: `S01_15_Bolum_Plani.md`.
+
 **Kararlar (kullanıcı, kesin):**
 - Ana seri **5 dakikalık, 16:9 yatay** normal YouTube bölümleri.
 - **Shorts devam ediyor.** Her bölümden kesilen ya da ayrı üretilen 9:16 kancalar ve tanıtımlar. EVERY SCROLL ve DEATH NOT FOUND Shorts'ları kanon.

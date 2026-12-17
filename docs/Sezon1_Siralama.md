@@ -1,5 +1,7 @@
 # AZTEC 404 · Sezon 1 · Bölüm Sıralaması (öneri, 11 bölüm)
 
+> **Not:** Sezon 15 bölüme çıktı. Bu belgedeki E06 ve sonrası numaralar eski; güncel liste ve numaralar: `S01_15_Bolum_Plani.md`.
+
 **Kesinleşen kararlar:**
 - EVERY SCROLL 2. bölüm.
 - DEATH NOT FOUND 3. bölüme kaydı; videosu henüz üretilmedi.
